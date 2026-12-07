@@ -1,0 +1,131 @@
+trade_time,ticker,market_title,side,price_cents,contracts,role,result
+2025-03-06 03:14:28,will-the-price-of-bitcoin-be-between-84000-and-86000-on-mar-7,Will the price of Bitcoin be between $84000 and $86000 on Mar 7?,Yes,4.1,58.77,taker,No
+2025-04-17 22:29:35,israel-x-hamas-ceasefire-before-may-2025,Israel x Hamas ceasefire before May?,Yes,7.0,135.68,taker,No
+2025-05-02 16:14:25,will-the-golden-state-warriors-win-the-2025-nba-finals,Will the Golden State Warriors win the 2025 NBA Finals?,Yes,4.9,399.0,taker,No
+2025-05-08 15:34:42,will-israel-win-eurovision-2025,Will Israel win Eurovision 2025?,Yes,4.6,43.96,taker,No
+2025-05-09 17:14:05,will-xai-have-the-top-ai-model-on-may-31,Will xAI have the top AI model on May 31?,Yes,19.0,30.0,taker,No
+2025-05-18 17:18:02,will-george-simion-win-by-1218,Will George Simion win by 12–18%?,Yes,3.4,500.0,taker,No
+2025-05-28 07:08:43,bitcoin-up-or-down-on-may-28,Bitcoin Up or Down on May 28?,Up,19.0,58.8,taker,Down
+2025-06-12 13:45:13,will-elon-tweet-150174-times-june-613,Will Elon tweet 150–174 times June 6–13?,Yes,18.6,11.0,taker,No
+2025-06-21 10:05:14,xrp-up-or-down-on-june-21,XRP Up or Down on June 21?,Up,60.0,10.0,taker,Down
+2025-06-24 06:57:45,will-chelsea-win-the-fifa-club-world-cup,Will Chelsea win the FIFA Club World Cup?,Yes,3.8,952.48,taker,Yes
+2025-06-24 07:30:53,israel-strike-on-iran-on-june-25,Israel strike on Iran on June 25?,Yes,14.0,47.13,taker,No
+2025-06-25 14:35:11,will-iranian-officials-visit-the-white-house-in-june,Will Iranian officials visit the White House in June?,Yes,3.3,201.0,taker,No
+2025-06-30 22:05:32,ai-wins-math-olympiad-in-2025,AI wins IMO gold medal in 2025?,Yes,10.0,42.0,taker,No
+2025-07-01 00:35:12,will-zelenskyy-wear-a-suit-before-july,Will Zelenskyy wear a suit before July?,Yes,2.2,192.87,taker,No
+2025-07-01 13:43:49,will-ethereum-dip-to-1700-in-july-764-657-195-381-479-858-917,Will Ethereum dip to $1700 in July?,Yes,7.0,101.0,taker,No
+2025-07-27 11:39:09,ethereum-up-or-down-july-27-7am-et,"Ethereum Up or Down - July 27, 7AM ET",Up,36.0,15.0,taker,Down
+2025-08-05 07:45:55,solana-up-or-down-august-5-3am-et,"Solana Up or Down - August 5, 3AM ET",Up,11.0,18.27,taker,Down
+2025-08-10 01:42:47,will-elon-tweet-470-or-more-times-august-8august-15,Will Elon tweet 470 or more times August 8–August 15?,Yes,7.9,50.0,taker,Yes
+2025-08-10 02:05:07,will-elon-tweet-455469-times-august-8august-15,Will Elon tweet 455–469 times August 8–August 15?,Yes,3.0,132.0,taker,No
+2025-08-10 14:45:33,bitcoin-up-or-down-august-10-10am-et,"Bitcoin Up or Down - August 10, 10AM ET",Down,2.0,100.0,taker,Up
+2025-08-22 17:33:18,will-donald-trump-win-nobel-peace-prize-in-2025-635,Will Donald Trump win Nobel Peace Prize in 2025?,Yes,9.1,39.71,taker,No
+2025-08-23 13:08:39,epl-mac-tot-2025-08-23-draw,Will Manchester City vs. Tottenham end in a draw?,Yes,12.0,250.0,taker,No
+2025-09-14 17:26:44,bitcoin-above-112k-on-september-16,"Will the price of Bitcoin be above $112,000 on September 16?",No,5.5,500.0,taker,Yes
+2025-09-15 01:06:16,gpt-5-scores-above-40-on-humanitys-last-exam,GPT-5 scores above 40% on Humanity’s Last Exam?,Yes,6.0,166.67,taker,No
+2025-09-16 13:45:03,will-the-kansas-city-chiefs-win-super-bowl-2026,Will the Kansas City Chiefs win Super Bowl 2026?,Yes,7.0,70.0,maker,No
+2025-09-21 01:42:56,solana-up-or-down-september-20-9pm-et,"Solana Up or Down - September 20, 9PM ET",Up,12.0,23.05,taker,Down
+2025-09-22 17:52:47,will-lamine-yamal-win-the-2025-ballon-dor,Will Lamine Yamal win the 2025 Ballon d'Or?,Yes,12.9,177.4,taker,No
+2025-09-22 18:01:16,will-raphinha-win-the-2025-ballon-dor,Will Raphinha win the 2025 Ballon d'Or?,Yes,3.0,400.0,taker,No
+2025-10-03 11:53:02,btc-up-or-down-15m-1759491900,"Bitcoin Up or Down - October 3, 7:45AM-8:00AM ET",Down,9.0,83.52,maker,Down
+2025-10-05 15:46:29,will-anthropic-have-a-1-ai-model-this-year,Will Anthropic have a #1 AI model this year?,Yes,10.0,53.0,taker,No
+2025-10-07 02:53:46,ethereum-up-or-down-october-6-10pm-et,"Ethereum Up or Down - October 6, 10PM ET",Down,12.0,41.1,taker,Up
+2025-10-09 19:07:51,will-donald-trump-win-the-nobel-peace-prize-in-2025,Will Donald Trump win the Nobel Peace Prize in 2025?,Yes,4.4,454.47,taker,No
+2025-10-09 19:45:31,will-donald-trump-win-nobel-peace-prize-in-2025-635,Will Donald Trump win Nobel Peace Prize in 2025?,Yes,4.1,401.79,taker,No
+2025-10-12 18:08:19,btc-updown-15m-1760292000,"Bitcoin Up or Down - October 12, 2:00PM-2:15PM ET",Down,12.0,120.88,taker,Up
+2025-10-22 17:18:40,ethereum-above-3400-on-october-23,"Will the price of Ethereum be above $3,400 on October 23?",No,1.3,301.54,taker,Yes
+2025-11-04 05:51:15,will-zohran-mamdani-win-the-2025-nyc-mayoral-election,Will Zohran Mamdani win the 2025 NYC mayoral election?,No,10.9,56.72,taker,Yes
+2025-11-04 21:30:57,bitcoin-up-or-down-november-4-4pm-et,"Bitcoin Up or Down - November 4, 4PM ET",Up,10.0,28.57,taker,Down
+2025-11-05 03:35:35,nba-bkn-ind-2025-11-06,Nets vs. Pacers,Nets,30.0,50.85,taker,Nets
+2025-11-07 12:34:33,btc-updown-15m-1762518600,"Bitcoin Up or Down - November 7, 7:30AM-7:45AM ET",Up,33.0,20.0,taker,Down
+2025-11-09 01:24:43,cfb-navy-nd-2025-11-08,Navy vs. Notre Dame,Navy,5.0,64.47,maker,Notre Dame
+2025-11-10 06:54:52,will-trump-and-ahmed-al-sharaa-shake-hands-for-between-10-and-15-seconds-on-november-10-2025,Will Trump and Ahmed al-Sharaa shake hands for between 10 and 15 seconds on November 10 2025?,Yes,11.0,92.77,taker,No
+2025-11-12 09:58:07,btc-updown-15m-1762943400,"Bitcoin Up or Down - November 12, 5:30AM-5:45AM ET",Up,50.0,15.0,taker,Up
+2025-11-14 13:14:12,will-trump-say-the-n-word-in-november,"Will Trump say the ""N word"" in November?",Yes,8.0,25.0,taker,No
+2025-11-14 22:12:56,btc-updown-15m-1763157600,"Bitcoin Up or Down - November 14, 5:00PM-5:15PM ET",Up,32.0,7.0,taker,Down
+2025-11-16 15:31:01,nba-dal-min-2025-11-17,Mavericks vs. Timberwolves,Mavericks,13.0,25.84,maker,Timberwolves
+2025-11-16 15:31:07,bitcoin-up-or-down-november-16-10am-et,"Bitcoin Up or Down - November 16, 10AM ET",Up,30.0,9.0,maker,Down
+2025-11-16 16:40:31,will-bitcoin-dip-to-80k-in-november-2025-899,"Will Bitcoin dip to $80,000 in November?",Yes,9.0,100.0,taker,No
+2025-11-20 16:16:05,btc-updown-15m-1763655300,"Bitcoin Up or Down - November 20, 11:15AM-11:30AM ET",Down,51.0,10.0,taker,Up
+2025-11-21 10:52:33,bitcoin-up-or-down-november-21-5am-et,"Bitcoin Up or Down - November 21, 5AM ET",Down,5.0,112.61,taker,Up
+2025-11-23 11:54:19,monad-market-cap-fdv-2b-one-day-after-launch,Monad market cap (FDV) >$2B one day after launch?,No,6.9,93.9,taker,Yes
+2025-11-23 14:28:15,will-russia-capture-rodynske-by-november-30,Will Russia capture Rodynske by November 30?,Yes,30.0,34.0,taker,No
+2025-11-23 14:30:37,btc-updown-15m-1763908200,"Bitcoin Up or Down - November 23, 9:30AM-9:45AM ET",Up,43.0,68.53,taker,Down
+2025-11-25 10:55:01,btc-updown-15m-1764067500,"Bitcoin Up or Down - November 25, 5:45AM-6:00AM ET",Down,6.0,50.0,taker,Up
+2025-11-25 11:01:15,will-metamask-launch-a-token-in-2025,Will MetaMask launch a token in 2025?,Yes,3.4,138.95,taker,No
+2025-11-25 11:12:59,elon-musk-of-tweets-november-28-december-5-180-199,"Will Elon Musk post 180-199 tweets from November 28 to December 5, 2025?",Yes,20.0,198.63,taker,No
+2025-11-26 07:04:33,btc-updown-15m-1764143100,"Bitcoin Up or Down - November 26, 2:45AM-3:00AM ET",Down,50.0,49.0,taker,Up
+2025-11-26 11:40:57,eth-updown-15m-1764156600,"Ethereum Up or Down - November 26, 6:30AM-6:45AM ET",Down,12.0,100.0,taker,Up
+2025-11-27 12:07:29,btc-updown-15m-1764244800,"Bitcoin Up or Down - November 27, 7:00AM-7:15AM ET",Up,37.0,10.0,taker,Up
+2025-12-03 15:38:13,btc-updown-15m-1764775800,"Bitcoin Up or Down - December 3, 10:30AM-10:45AM ET",Down,16.0,20.0,taker,Up
+2025-12-03 18:25:31,bitcoin-above-94k-on-december-4,"Will the price of Bitcoin be above $94,000 on December 4?",Yes,33.0,46.11,taker,No
+2025-12-05 14:41:15,btc-updown-15m-1764945000,"Bitcoin Up or Down - December 5, 9:30AM-9:45AM ET",Up,7.0,107.0,taker,Down
+2025-12-06 16:19:09,us-x-venezuela-military-engagement-by-december-15-551-648-183-397-889,US x Venezuela military engagement by December 15?,Yes,13.0,23.0,taker,No
+2025-12-06 22:39:27,nba-nop-bkn-2025-12-06,Pelicans vs. Nets,Pelicans,24.0,10.0,taker,Nets
+2025-12-07 11:35:27,btc-updown-15m-1765107000,"Bitcoin Up or Down - December 7, 6:30AM-6:45AM ET",Down,8.0,450.79,maker,Up
+2025-12-07 13:19:17,eth-updown-15m-1765113300,"Ethereum Up or Down - December 7, 8:15AM-8:30AM ET",Down,30.0,10.0,taker,Down
+2025-12-08 11:22:27,btc-updown-15m-1765192500,"Bitcoin Up or Down - December 8, 6:15AM-6:30AM ET",Up,40.0,5.0,taker,Down
+2025-12-11 06:01:23,bitcoin-above-92k-on-december-11,"Will the price of Bitcoin be above $92,000 on December 11?",Yes,14.0,50.0,taker,No
+2025-12-14 13:33:43,btc-updown-15m-1765719000,"Bitcoin Up or Down - December 14, 8:30AM-8:45AM ET",Up,58.0,15.0,taker,Up
+2025-12-15 16:39:17,nothing-ever-happens-russia-edition,Nothing Ever Happens: Russia Edition,No,3.5,180.76,taker,Yes
+2025-12-16 20:14:59,gemini-3pt0-flash-released-by-december-16-622,Gemini 3.0 Flash released by December 16?,Yes,7.0,380.66,taker,No
+2025-12-17 00:30:03,maduro-out-in-2025-411,Maduro out in 2025?,Yes,4.8,63.35,taker,No
+2025-12-17 14:31:40,btc-updown-15m-1765981800,"Bitcoin Up or Down - December 17, 9:30AM-9:45AM ET",Down,28.0,7.98,maker,Down
+2025-12-18 18:02:59,btc-updown-15m-1766080800,"Bitcoin Up or Down - December 18, 1:00PM-1:15PM ET",Up,36.0,15.0,taker,Up
+2025-12-20 14:35:48,eth-updown-15m-1766241000,"Ethereum Up or Down - December 20, 9:30AM-9:45AM ET",Down,37.0,10.0,taker,Up
+2025-12-21 22:20:20,btc-updown-15m-1766355300,"Bitcoin Up or Down - December 21, 5:15PM-5:30PM ET",Up,12.0,33.13,taker,Down
+2025-12-22 10:45:19,btc-updown-15m-1766399400,"Bitcoin Up or Down - December 22, 5:30AM-5:45AM ET",Down,1.0,1000.0,taker,Up
+2025-12-24 17:55:19,btc-updown-15m-1766598300,"Bitcoin Up or Down - December 24, 12:45PM-1:00PM ET",Up,14.0,20.0,taker,Down
+2025-12-25 20:52:21,will-bitcoin-reach-100000-by-december-31-2025-213-146-883-729-282,"Will Bitcoin reach $100,000 by December 31, 2025?",Yes,3.8,500.0,taker,No
+2025-12-25 21:16:43,btc-updown-15m-1766697300,"Bitcoin Up or Down - December 25, 4:15PM-4:30PM ET",Up,27.0,10.66,taker,Down
+2025-12-26 01:02:29,nfl-den-kc-2025-12-25,Broncos vs. Chiefs,Chiefs,13.0,15.85,taker,Broncos
+2025-12-26 03:49:25,nba-min-den-2025-12-25,Timberwolves vs. Nuggets,Nuggets,50.0,14.0,taker,Nuggets
+2025-12-26 14:11:51,eth-updown-15m-1766757600,"Ethereum Up or Down - December 26, 9:00AM-9:15AM ET",Up,5.0,45.0,taker,Down
+2025-12-26 15:27:25,russia-x-ukraine-ceasefire-in-2025,Russia x Ukraine ceasefire in 2025?,Yes,2.0,800.0,taker,No
+2025-12-28 10:38:03,sol-updown-15m-1766917800,"Solana Up or Down - December 28, 5:30AM-5:45AM ET",Down,37.0,84.56,taker,Down
+2025-12-28 10:38:25,btc-updown-15m-1766917800,"Bitcoin Up or Down - December 28, 5:30AM-5:45AM ET",Up,14.0,15.0,taker,Down
+2025-12-28 15:11:03,btc-updown-15m-1766934000,"Bitcoin Up or Down - December 28, 10:00AM-10:15AM ET",Down,7.0,77.0,taker,Up
+2025-12-28 15:11:13,btc-updown-15m-1766934000,"Bitcoin Up or Down - December 28, 10:00AM-10:15AM ET",Down,7.0,62.0,taker,Up
+2025-12-29 17:40:51,epstein-client-list-released-in-2025-372,Epstein client list released in 2025?,Yes,3.3,200.0,taker,No
+2025-12-29 18:54:31,btc-updown-15m-1767033900,"Bitcoin Up or Down - December 29, 1:45PM-2:00PM ET",Up,11.0,30.0,taker,Down
+2025-12-29 22:35:05,btc-updown-15m-1767047400,"Bitcoin Up or Down - December 29, 5:30PM-5:45PM ET",Down,13.0,47.52,taker,Up
+2025-12-30 01:26:17,nhl-edm-wpg-2025-12-29,Oilers vs. Jets,Oilers,52.0,15.0,taker,Oilers
+2026-01-02 16:55:33,atp-cazaux-landalu-2026-01-02,"Brisbane International, Qualification: Arthur Cazaux vs Martin Landaluce",Landaluce,40.0,33.33,taker,Cazaux
+2026-01-02 18:01:25,eth-updown-15m-1767376800,"Ethereum Up or Down - January 2, 1:00PM-1:15PM ET",Down,34.0,15.0,taker,Up
+2026-01-03 21:00:55,btc-updown-15m-1767474000,"Bitcoin Up or Down - January 3, 4:00PM-4:15PM ET",Up,29.0,10.0,taker,Down
+2026-01-04 01:49:01,nba-mem-lal-2026-01-04,Grizzlies vs. Lakers,Grizzlies,35.0,18.53,taker,Lakers
+2026-01-04 03:25:59,nfl-sea-sf-2026-01-04,Seahawks vs. 49ers,49ers,7.0,214.29,taker,Seahawks
+2026-01-04 08:25:11,btc-updown-15m-1767514500,"Bitcoin Up or Down - January 4, 3:15AM-3:30AM ET",Up,29.0,12.0,taker,Down
+2026-01-06 10:31:07,will-bitcoin-dip-to-70k-in-january-2026,"Will Bitcoin dip to $70,000 in January?",Yes,2.4,655.11,taker,No
+2026-01-06 10:31:21,btc-updown-15m-1767695400,"Bitcoin Up or Down - January 6, 5:30AM-5:45AM ET",Up,32.0,9.4,taker,Down
+2026-01-06 13:27:13,xrp-updown-15m-1767705300,"XRP Up or Down - January 6, 8:15AM-8:30AM ET",Up,11.0,50.0,taker,Down
+2026-01-07 07:46:41,btc-updown-15m-1767771900,"Bitcoin Up or Down - January 7, 2:45AM-3:00AM ET",Down,50.0,5.0,taker,Up
+2026-01-08 16:01:08,xrp-updown-15m-1767888000,"XRP Up or Down - January 8, 11:00AM-11:15AM ET",Down,38.0,7.5,taker,Up
+2026-01-09 07:42:10,btc-updown-15m-1767943800,"Bitcoin Up or Down - January 9, 2:30AM-2:45AM ET",Up,14.0,22.22,maker,Down
+2026-01-09 17:15:16,elon-musk-of-tweets-january-9-january-16-560-579,"Will Elon Musk post 560-579 tweets from January 9 to January 16, 2026?",Yes,12.0,59.92,taker,No
+2026-01-09 17:16:42,acn-mli-sen-2026-01-09-sen,Will Senegal win on 2026-01-09?,No,7.0,50.84,taker,Yes
+2026-01-10 09:38:30,btc-updown-15m-1768037400,"Bitcoin Up or Down - January 10, 4:30AM-4:45AM ET",Down,25.0,10.5,taker,Up
+2026-01-11 17:53:42,will-the-chicago-bears-win-super-bowl-2026,Will the Chicago Bears win Super Bowl 2026?,Yes,5.2,47.67,taker,No
+2026-01-13 16:29:57,elon-musk-of-tweets-january-9-january-16-440-459,"Will Elon Musk post 440-459 tweets from January 9 to January 16, 2026?",Yes,11.2,34.95,taker,No
+2026-01-13 19:37:14,elon-musk-of-tweets-january-9-january-16-580plus,"Will Elon Musk post 580+ tweets from January 9 to January 16, 2026?",Yes,3.0,389.16,taker,No
+2026-01-14 13:16:52,eth-updown-15m-1768396500,"Ethereum Up or Down - January 14, 8:15AM-8:30AM ET",Down,37.0,10.0,taker,Up
+2026-01-15 03:18:12,eth-updown-15m-1768446900,"Ethereum Up or Down - January 14, 10:15PM-10:30PM ET",Down,46.0,12.0,taker,Down
+2026-01-15 09:58:00,eth-updown-15m-1768470300,"Ethereum Up or Down - January 15, 4:45AM-5:00AM ET",Up,29.0,7.5,taker,Down
+2026-01-16 00:13:22,will-the-chicago-bears-win-super-bowl-2026,Will the Chicago Bears win Super Bowl 2026?,Yes,5.4,74.81,taker,No
+2026-01-18 11:10:30,bitcoin-up-or-down-january-18-1pm-et,"Bitcoin Up or Down - January 18, 1PM ET",Up,50.0,30.0,taker,Up
+2026-01-19 16:15:46,us-strike-on-nigeria-by-january-31-2026,"U.S. strike on Nigeria by January 31, 2026?",Yes,5.8,71.47,taker,No
+2026-01-19 16:16:32,btc-updown-15m-1768839300,"Bitcoin Up or Down - January 19, 11:15AM-11:30AM ET",Up,44.0,13.6,taker,Up
+2026-01-19 19:50:14,lol-shft-mkoi-2026-01-19,LoL: Shifters vs Movistar KOI (BO1),Movistar KOI,8.0,35.33,taker,Shifters
+2026-01-20 06:19:10,ethereum-up-or-down-january-20-1am-et,"Ethereum Up or Down - January 20, 1AM ET",Up,10.0,278.0,taker,Down
+2026-01-20 07:43:28,ucl-vil1-aja-2026-01-20-total-3pt5,Villarreal CF vs. AFC Ajax: O/U 3.5,Under,51.0,13.94,taker,Under
+2026-01-20 17:15:52,nhl-buf-nsh-2026-01-20,Sabres vs. Predators,Predators,54.0,23.26,taker,Sabres
+2026-01-20 17:16:54,btc-updown-15m-1768929300,"Bitcoin Up or Down - January 20, 12:15PM-12:30PM ET",Up,35.0,14.29,taker,Down
+2026-01-22 00:13:56,will-the-price-of-ethereum-be-between-3100-3200-on-january-22,"Will the price of Ethereum be between $3,100 and $3,200 on January 22?",Yes,5.0,67.6,taker,No
+2026-01-22 01:20:28,ethereum-above-3000-on-january-22,"Will the price of Ethereum be above $3,000 on January 22?",No,34.0,9.0,taker,No
+2026-01-22 09:22:20,elon-musk-of-tweets-january-20-january-27-580-599,"Will Elon Musk post 580-599 tweets from January 20 to January 27, 2026?",Yes,2.0,286.92,taker,No
+2026-01-22 10:52:40,lol-fox1-gen-2026-01-22-total-games-2pt5,Games Total: O/U 2.5,Over,33.0,100.0,taker,Under
+2026-01-23 16:21:08,btc-updown-15m-1769184900,"Bitcoin Up or Down - January 23, 11:15AM-11:30AM ET",Up,36.0,42.19,taker,Down
+2026-01-24 02:25:48,btc-updown-15m-1769220900,"Bitcoin Up or Down - January 23, 9:15PM-9:30PM ET",Up,31.0,20.0,taker,Down
+2026-01-24 13:59:54,xrp-updown-15m-1769262300,"XRP Up or Down - January 24, 8:45AM-9:00AM ET",Down,1.0,715.81,taker,Down
+2026-01-24 15:57:12,xrp-updown-15m-1769269500,"XRP Up or Down - January 24, 10:45AM-11:00AM ET",Up,14.0,50.0,taker,Down
+2026-01-24 22:19:38,cbb-sjst-wyom-2026-01-24,San Jose State Spartans vs. Wyoming Cowboys,San Jose State Spartans,14.0,35.71,taker,Wyoming Cowboys

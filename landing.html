@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tally – Analytics for prediction-market traders</title>
+<style>
+@font-face { font-family:'Instrument Serif'; font-style:normal; font-weight:400; font-display:swap; src:url("{{ASSET}}/fonts/InstrumentSerif-Regular-latin.woff2") format('woff2'); }
+@font-face { font-family:'Inter'; font-style:normal; font-weight:400 600; font-display:swap; src:url("{{ASSET}}/fonts/Inter-latin.woff2") format('woff2'); }
+@font-face { font-family:'JetBrains Mono'; font-style:normal; font-weight:400 500; font-display:swap; src:url("{{ASSET}}/fonts/JetBrainsMono-latin.woff2") format('woff2'); }
+
+:root { --accent:#1E6B52; --ink:#16150F; --ink2:#3D3B33; --muted:#5C594F; --cream:#F4F1EA; --sand:#E9E3D4; --line:#D9D3C3; --orange:#A8480A; --amber:#E0A878; }
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { margin:0; background:var(--cream); color:var(--ink); font-family:'Inter',system-ui,sans-serif; font-size:17px; line-height:1.55; }
+a { color:var(--accent); } a:hover { color:#134536; }
+h1,h2,h3,p { margin:0; }
+.wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+.serif { font-family:'Instrument Serif',Georgia,serif; font-weight:400; }
+.mono { font-family:'JetBrains Mono',monospace; }
+.eyebrow { font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--accent); }
+.h2 { font-family:'Instrument Serif',Georgia,serif; font-weight:400; font-size:clamp(34px,5vw,52px); line-height:1.08; text-wrap:balance; }
+.lead { color:var(--ink2); max-width:42em; }
+.btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:15px 26px; border-radius:999px; font-weight:500; }
+.btn:hover { color:#fff; background:#134536; }
+.btn.small { padding:11px 18px; }
+.btn.ghost { background:#fff; color:var(--ink); border:1px solid var(--ink); }
+.btn.ghost:hover { color:var(--ink); background:var(--cream); }
+.section { padding:96px 0; }
+.stack { display:flex; flex-direction:column; }
+
+/* nav */
+nav.top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; padding-top:24px; padding-bottom:0; }
+.brand { display:flex; align-items:center; gap:10px; text-decoration:none; color:var(--ink); }
+.brand span { font-family:'Instrument Serif',Georgia,serif; font-size:30px; line-height:1; }
+.links { display:flex; flex-wrap:wrap; align-items:center; gap:8px 28px; font-size:15px; }
+.links a:not(.btn) { color:var(--ink); text-decoration:none; }
+
+/* hero */
+.hero { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr)); gap:56px; align-items:center; padding-top:72px; padding-bottom:96px; }
+.hero h1 { font-family:'Instrument Serif',Georgia,serif; font-weight:400; font-size:clamp(46px,7vw,76px); line-height:1.02; letter-spacing:-.01em; text-wrap:balance; }
+.hero p.sub { font-size:19px; color:var(--ink2); max-width:34em; text-wrap:pretty; }
+.cta-row { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; }
+.cta-row a.link { color:var(--ink); font-weight:500; }
+.small-note { font-size:14px; color:var(--muted); }
+.card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:28px; display:flex; flex-direction:column; gap:24px; box-shadow:0 1px 0 var(--line); }
+.card-head { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px; }
+.card-head .t { font-family:'Instrument Serif',Georgia,serif; font-size:26px; }
+.card-head .tag { font-family:'JetBrains Mono',monospace; font-size:12px; color:var(--muted); text-transform:uppercase; }
+.tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr)); gap:12px; }
+.tile { background:var(--cream); border-radius:10px; padding:14px; display:flex; flex-direction:column; gap:4px; }
+.tile .k { font-size:13px; color:var(--muted); }
+.tile .v { font-family:'JetBrains Mono',monospace; font-size:22px; }
+.bars { display:flex; flex-direction:column; gap:12px; }
+.bars .ttl { font-size:14px; font-weight:500; }
+.bar { display:grid; grid-template-columns:76px 1fr 64px; gap:12px; align-items:center; }
+.bar .lab, .bar .val { font-family:'JetBrains Mono',monospace; font-size:13px; }
+.bar .val { text-align:right; }
+.track { position:relative; height:18px; background:#EEE9DC; border-radius:3px; }
+.track::before { content:""; position:absolute; left:50%; top:-3px; bottom:-3px; width:1px; background:var(--ink); }
+.fill { position:absolute; top:0; bottom:0; }
+.fill.neg { right:50%; background:var(--orange); border-radius:3px 0 0 3px; }
+.fill.pos { left:50%; background:var(--accent); border-radius:0 3px 3px 0; }
+.fill.faint { opacity:.45; }
+
+/* problem band */
+.dark { background:var(--ink); color:var(--cream); }
+.dark .inner { padding:88px 24px; display:flex; flex-direction:column; gap:48px; }
+.cols3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr)); gap:40px; }
+.cols3 .n { font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--amber); }
+.cols3 h3 { font-size:20px; font-weight:600; margin:10px 0; }
+.cols3 p { color:#CFCABB; }
+.cols3 .fact { margin-top:12px; font-size:14px; color:var(--amber); }
+
+/* tools */
+.tools { display:flex; flex-direction:column; gap:40px; }
+.tool { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(440px,100%),1fr)); gap:40px; align-items:center; background:#fff; border:1px solid var(--line); border-radius:16px; padding:32px; }
+.tool.flip .copy { order:2; }
+.tool .copy { display:flex; flex-direction:column; gap:14px; }
+.tool h3 { font-family:'Instrument Serif',Georgia,serif; font-weight:400; font-size:36px; line-height:1.1; }
+.tool ul { margin:0; padding-left:20px; color:var(--ink2); font-size:16px; display:flex; flex-direction:column; gap:6px; }
+.tool .shot { display:block; border:1px solid var(--line); border-radius:12px; overflow:hidden; background:var(--cream); max-height:520px; }
+.tool .shot img { display:block; width:100%; height:auto; }
+.tool .actions { display:flex; flex-wrap:wrap; gap:12px 20px; align-items:center; margin-top:6px; }
+.pill { display:inline-block; font-family:'JetBrains Mono',monospace; font-size:12px; letter-spacing:.04em; padding:4px 10px; border-radius:999px; border:1px solid var(--line); background:var(--cream); color:var(--muted); text-transform:uppercase; align-self:flex-start; }
+.pill.built { background:#E3EFE9; border-color:#B9D6C9; color:var(--accent); }
+
+/* audit viewer */
+.tabs { display:flex; flex-wrap:wrap; gap:8px; }
+.tabs button { background:#fff; color:var(--ink); border:1px solid #BDB6A3; padding:10px 18px; border-radius:999px; font-size:15px; cursor:pointer; min-height:44px; font-family:inherit; }
+.tabs button[aria-pressed="true"] { background:var(--ink); color:#fff; border-color:var(--ink); }
+.viewer { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; display:flex; flex-direction:column; gap:16px; }
+.viewer img { display:none; width:100%; height:auto; border:1px solid var(--line); border-radius:10px; }
+.viewer img.on { display:block; }
+.viewer .cap { font-size:15px; color:var(--ink2); }
+.fileneeds { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:20px; }
+.fileneeds .box { background:var(--cream); border-radius:12px; padding:20px; font-size:15px; color:var(--ink2); display:flex; flex-direction:column; gap:8px; }
+.fileneeds code { font-family:'JetBrains Mono',monospace; font-size:13px; background:#fff; border:1px solid var(--line); border-radius:6px; padding:1px 6px; }
+
+/* planned */
+.grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:20px; }
+.mini { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; display:flex; flex-direction:column; gap:10px; }
+.mini h3 { font-size:19px; font-weight:600; }
+.mini p { color:var(--ink2); font-size:16px; }
+
+/* steps / about */
+.sand { background:var(--sand); }
+.sand .inner, .white .inner { padding:88px 24px; display:flex; flex-direction:column; gap:48px; }
+.steps { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr)); gap:40px; }
+.step { display:flex; flex-direction:column; gap:10px; border-top:2px solid var(--ink); padding-top:18px; }
+.step .n { font-family:'JetBrains Mono',monospace; font-size:13px; }
+.step h3 { font-size:20px; font-weight:600; }
+.step p { color:var(--ink2); }
+.white { background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.two { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:40px; }
+.two h3 { font-size:18px; font-weight:600; margin-bottom:14px; }
+.two .list { display:flex; flex-direction:column; gap:10px; color:var(--ink2); font-size:16px; }
+.legal { background:var(--cream); border-radius:12px; padding:24px; font-size:15px; color:var(--ink2); max-width:56em; }
+
+/* pilot + footer */
+.pilot { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr)); gap:40px; align-items:center; padding-top:96px; padding-bottom:96px; }
+footer { border-top:1px solid var(--line); }
+footer .wrap { padding-top:32px; padding-bottom:48px; display:flex; flex-direction:column; gap:8px; font-size:14px; color:var(--muted); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="top wrap">
+  <a class="brand" href="#top">
+    <svg width="30" height="30" viewBox="0 0 30 30" fill="none" stroke="#16150F" stroke-width="2.4" stroke-linecap="round" role="img" aria-label="Tally logo"><line x1="6" y1="5" x2="6" y2="25"/><line x1="12" y1="5" x2="12" y2="25"/><line x1="18" y1="5" x2="18" y2="25"/><line x1="24" y1="5" x2="24" y2="25"/><line x1="2" y1="21" x2="28" y2="9" stroke="#1E6B52"/></svg>
+    <span>Tally</span>
+  </a>
+  <div class="links">
+    <a href="#tools">Tools</a>
+    <a href="#audit">Edge Audit</a>
+    <a href="#planned">Planned</a>
+    <a href="#about">About</a>
+    <a href="#limits">What Tally is not</a>
+    <a class="btn small" href="?tool=audit" data-go="Edge Audit" target="_top">Open the app</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="top" class="hero wrap">
+  <div class="stack" style="gap:24px">
+    <span class="mono" style="font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)">Analytics for prediction-market traders</span>
+    <h1>Know what your trades actually cost you.</h1>
+    <p class="sub">Tally is a toolkit for traders on Kalshi and Polymarket. Audit your own trade history, read what Reddit is saying, and see where the money trades. Everything looks backward, so you can see what happened before your next trade.</p>
+    <div class="cta-row">
+      <a class="btn" href="?tool=audit" data-go="Edge Audit" target="_top">Open the app</a>
+      <a class="link" href="#tools">See the tools</a>
+    </div>
+    <p class="small-note">Prototype running on public historical data. No account connection, no payments, no trades.</p>
+  </div>
+
+  <div class="card">
+    <div class="card-head"><span class="t">Edge Audit</span><span class="tag">Sample · real public Kalshi trades</span></div>
+    <div class="tiles">
+      <div class="tile"><span class="k">Fees paid</span><span class="v">$75.50</span></div>
+      <div class="tile"><span class="k">Filled right away</span><span class="v">89%</span></div>
+      <div class="tile"><span class="k">Stake in longshots</span><span class="v">31%</span></div>
+    </div>
+    <div class="bars">
+      <span class="ttl">Win rate minus price paid, by price band</span>
+      <div class="bar"><span class="lab">1–14¢</span><div class="track"><div class="fill pos" style="width:2.3%"></div></div><span class="val">+1.2</span></div>
+      <div class="bar"><span class="lab">15–39¢</span><div class="track"><div class="fill neg" style="width:11.8%"></div></div><span class="val">−6.2</span></div>
+      <div class="bar"><span class="lab">40–60¢</span><div class="track"><div class="fill neg" style="width:48%"></div></div><span class="val">−25.3</span></div>
+      <div class="bar"><span class="lab">61–99¢</span><div class="track"><div class="fill pos faint" style="width:30%"></div></div><span class="val">+15.8</span></div>
+    </div>
+    <p class="small-note">Points, before fees. Pale bar: fewer than 30 trades, mostly luck. Sample account of 150 real public Kalshi trades picked to match a trading style (“longshot taker”); it is not one person’s account. Past results do not predict future results.</p>
+  </div>
+</header>
+
+<!-- PROBLEM -->
+<section class="dark">
+  <div class="wrap inner">
+    <h2 class="h2" style="max-width:18em">Your balance shows what you have. It doesn’t show where it went.</h2>
+    <div class="cols3">
+      <div><span class="n">01</span><h3>Fees and edge hide inside each other</h3><p>A taker order pays a fee on every contract. Whether you came out ahead depends on both the fee and how often your prices actually won.</p><p class="fact">Across 72 million Kalshi trades, takers won 1.11 points less often than the price they paid implied, before fees.</p></div>
+      <div><span class="n">02</span><h3>You can’t see how you rank</h3><p>A result on its own says little. Next to traders with the same style, it says whether you were lucky, unlucky or just ordinary.</p><p class="fact">Of 842,000 Polymarket wallets with 30 or more settled trades, about 24% made a profit after fees.</p></div>
+      <div><span class="n">03</span><h3>The crowd and the money sit in different places</h3><p>Reddit talk and trading volume rarely move together. Seeing both, for the same market type, takes data most traders never gather.</p><p class="fact">Tally reads 11 large communities plus r/Kalshi, r/Polymarket and r/PredictionMarkets.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section id="tools" class="section wrap stack" style="gap:40px">
+  <div class="stack" style="gap:14px;max-width:42em">
+    <span class="eyebrow">The toolkit</span>
+    <h2 class="h2">Three tools, one view of the market.</h2>
+    <p class="lead">Each tool is built and running today. The pictures below are screenshots of the real app, not mock-ups. Click a picture to enlarge it.</p>
+  </div>
+
+  <div class="tools">
+    <!-- Edge Audit -->
+    <article class="tool">
+      <div class="copy">
+        <span class="pill built">Built</span>
+        <h3>Edge Audit</h3>
+        <p class="lead" style="font-size:16px">Give Tally a trade history from Kalshi or Polymarket and it audits it: what you paid in fees, how your orders filled, what you made or lost, and how your win rate compared with the prices you paid.</p>
+        <ul>
+          <li>Fees, order style, longshot share and win rate minus price, with a luck range</li>
+          <li>Profit and loss before and after fees, with a running total</li>
+          <li>Your profile, compared with 10,000 simulated traders and, on Polymarket, with real wallets</li>
+          <li>A split by league or topic and bet type, and a one-page PDF</li>
+        </ul>
+        <div class="actions"><a class="btn small" href="?tool=audit" data-go="Edge Audit" target="_top">Open the Edge Audit</a><a href="#audit">See every tab</a></div>
+      </div>
+      <a class="shot" href="{{ASSET}}/shots/audit-pnl.png" target="_blank" rel="noopener"><img src="{{ASSET}}/shots/audit-pnl.png" alt="Screenshot of the Edge Audit showing four headline numbers and a profit and loss chart"></a>
+    </article>
+
+    <!-- Reddit Sentiment -->
+    <article class="tool flip">
+      <div class="copy">
+        <span class="pill built">Built</span>
+        <h3>Reddit Sentiment</h3>
+        <p class="lead" style="font-size:16px">What Reddit’s sports, politics, money and prediction-market communities talked about, and how positive or negative the wording was, week by week.</p>
+        <ul>
+          <li>Ten topics, from the NFL and NBA to elections, the economy and crypto</li>
+          <li>Net tone with a luck range, so a swing can be told from noise</li>
+          <li>Prediction-market communities (r/Kalshi, r/Polymarket, r/PredictionMarkets) month by month</li>
+          <li>Honest about accuracy: a language model scores the wording and matched a 150-item hand check 77% of the time</li>
+        </ul>
+        <div class="actions"><a class="btn small" href="?tool=sentiment" data-go="Reddit Sentiment" target="_top">Open Reddit Sentiment</a></div>
+      </div>
+      <a class="shot" href="{{ASSET}}/shots/sentiment-week.png" target="_blank" rel="noopener"><img src="{{ASSET}}/shots/sentiment-week.png" alt="Screenshot of Reddit Sentiment showing the net tone of each topic in the week of November 4, 2024"></a>
+    </article>
+
+    <!-- Market Information -->
+    <article class="tool">
+      <div class="copy">
+        <span class="pill built">Built</span>
+        <h3>Market Information</h3>
+        <p class="lead" style="font-size:16px">How much has traded on Kalshi and Polymarket, how the prices people paid compared with how often they won, and who the traders are.</p>
+        <ul>
+          <li>Trading volume by month, for all markets, sports, and on Polymarket politics and crypto</li>
+          <li>Win rate against price, for takers before and after fees and for makers</li>
+          <li>Trade sizes and, on Polymarket, the mix of real wallets (never an address)</li>
+          <li>Trading set beside Reddit talk for the same kind of market</li>
+        </ul>
+        <div class="actions"><a class="btn small" href="?tool=market" data-go="Market Information" target="_top">Open Market Information</a></div>
+      </div>
+      <a class="shot" href="{{ASSET}}/shots/market-prices.png" target="_blank" rel="noopener"><img src="{{ASSET}}/shots/market-prices.png" alt="Screenshot of Market Information showing win rate minus price by price band for Kalshi takers and makers"></a>
+    </article>
+  </div>
+</section>
+
+<!-- EDGE AUDIT VIEWER -->
+<section id="audit" class="sand">
+  <div class="wrap inner">
+    <div class="stack" style="gap:14px;max-width:42em">
+      <span class="eyebrow">The Edge Audit · a look inside</span>
+      <h2 class="h2">What one audit shows you.</h2>
+      <p class="lead">This is the real app running a sample account of 150 public Kalshi trades. Choose a tab to see each part of the audit. You bring your own trade file to the app; this page only shows what comes back.</p>
+    </div>
+
+    <div class="stack" style="gap:16px">
+      <div class="tabs" role="group" aria-label="Edge Audit tabs" id="audit-tabs">
+        <button type="button" aria-pressed="true" data-img="audit-pnl">Profit and loss</button>
+        <button type="button" aria-pressed="false" data-img="audit-price">Win rate by price</button>
+        <button type="button" aria-pressed="false" data-img="audit-compare">Trader comparison</button>
+        <button type="button" aria-pressed="false" data-img="audit-wallets">Real Polymarket wallets</button>
+        <button type="button" aria-pressed="false" data-img="audit-leagues">Leagues and bet types</button>
+        <button type="button" aria-pressed="false" data-img="audit-explain">Explanation</button>
+      </div>
+      <div class="viewer">
+        <img class="on" id="v-audit-pnl" src="{{ASSET}}/shots/audit-pnl.png" alt="Edge Audit: profit and loss tab">
+        <img id="v-audit-price" src="{{ASSET}}/shots/audit-price.png" alt="Edge Audit: win rate by price tab" loading="lazy">
+        <img id="v-audit-compare" src="{{ASSET}}/shots/audit-compare.png" alt="Edge Audit: trader comparison tab" loading="lazy">
+        <img id="v-audit-wallets" src="{{ASSET}}/shots/audit-wallets.png" alt="Edge Audit on Polymarket: comparison with real wallets" loading="lazy">
+        <img id="v-audit-leagues" src="{{ASSET}}/shots/audit-leagues.png" alt="Edge Audit: leagues and bet types tab" loading="lazy">
+        <img id="v-audit-explain" src="{{ASSET}}/shots/audit-explain.png" alt="Edge Audit: explanation in plain words" loading="lazy">
+        <p class="cap" id="viewer-cap">Profit and loss: before and after fees, with a running total. The gap between the two lines is what fees took.</p>
+      </div>
+    </div>
+
+    <div class="fileneeds">
+      <div class="box">
+        <strong>Bring your own history</strong>
+        <span>In the app you upload a CSV file with one row per filled order, from Kalshi or Polymarket, or open one of the sample accounts. Tally never connects to your account and never touches your funds.</span>
+      </div>
+      <div class="box">
+        <strong>What the file needs</strong>
+        <span>Eight columns: <code>trade_time</code> <code>ticker</code> <code>market_title</code> <code>side</code> <code>price_cents</code> <code>contracts</code> <code>role</code> <code>result</code>. The app lists them and offers an example file to download.</span>
+      </div>
+      <div class="box">
+        <strong>Two platforms, one audit</strong>
+        <span>A switch at the top picks Kalshi or Polymarket. Fees, market groups and public comparison data follow the platform you choose.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLANNED -->
+<section id="planned" class="section wrap stack" style="gap:40px">
+  <div class="stack" style="gap:14px;max-width:42em">
+    <span class="eyebrow">Beyond today</span>
+    <h2 class="h2">One audit shows a moment. A toolkit shows a pattern.</h2>
+    <p class="lead">Here is what is built, and what we plan to build next, in the order pilot users tell us they need it.</p>
+  </div>
+
+  <div class="grid3">
+    <div class="mini"><span class="pill built">Built</span><h3>Edge Audit</h3><p>Fees, order style, longshots, profit and loss, win rate by price, trader profile and comparison, league and topic split, PDF.</p></div>
+    <div class="mini"><span class="pill built">Built</span><h3>Kalshi and Polymarket</h3><p>One audit for both platforms, with each platform’s own fee rules and public data.</p></div>
+    <div class="mini"><span class="pill built">Built</span><h3>Reddit Sentiment</h3><p>Weekly tone by topic and the prediction-market communities, with a luck range and a published accuracy check.</p></div>
+    <div class="mini"><span class="pill built">Built</span><h3>Market Information</h3><p>Volume, prices against results, who trades, and trading next to Reddit talk.</p></div>
+    <div class="mini"><span class="pill">Planned</span><h3>Month-to-month tracking</h3><p>Upload again each month and see whether your fees, longshot share and results are moving.</p></div>
+    <div class="mini"><span class="pill">Planned</span><h3>Timing and holding period</h3><p>Returns by how long you held and how close to expiry you entered.</p></div>
+    <div class="mini"><span class="pill">Planned</span><h3>Position size and concentration</h3><p>How your bet sizes change over time, including after losses, and how much sits in a single market.</p></div>
+    <div class="mini"><span class="pill">Planned</span><h3>Single-market look-ups</h3><p>Pick one market and see its trading, prices and Reddit talk in one place.</p></div>
+    <div class="mini"><span class="pill">Planned</span><h3>Live data and your platform’s own export</h3><p>Current prices and posts, and reading Kalshi’s and Polymarket’s own export files directly.</p></div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="sand">
+  <div class="wrap inner">
+    <h2 class="h2">How it works</h2>
+    <div class="steps">
+      <div class="step"><span class="n">STEP 1</span><h3>Choose a platform and a history</h3><p>Pick Kalshi or Polymarket, then upload a trade file or open a sample account. Tally never connects to your account.</p></div>
+      <div class="step"><span class="n">STEP 2</span><h3>Read your Edge Audit</h3><p>Fees, profit and loss, win rate by price, your trader profile and how you compare, in tabs and in plain words.</p></div>
+      <div class="step"><span class="n">STEP 3</span><h3>Add the context</h3><p>Switch to Reddit Sentiment and Market Information to see what the crowd said and where the money traded.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section wrap stack" style="gap:40px">
+  <div class="stack" style="gap:14px;max-width:42em">
+    <span class="eyebrow">About Tally</span>
+    <h2 class="h2">Built for people who already trade.</h2>
+    <p class="lead">Prediction markets are growing fast. Kalshi alone traded about $2 billion in a single month in late 2025. The people trading them have little independent way to check their own results. Our goal is to give experienced traders a plain, honest look at what their trading cost, how it compares, what the crowd was saying and where the money went. Tally reports what happened. It never tells anyone what to do.</p>
+  </div>
+  <div class="cols3" style="color:var(--ink)">
+    <div><h3 style="font-size:20px;font-weight:600;margin-bottom:10px">Independent</h3><p style="color:var(--ink2)">Tally is not affiliated with Kalshi, Polymarket or Reddit. It works from public data and says where each number comes from.</p></div>
+    <div><h3 style="font-size:20px;font-weight:600;margin-bottom:10px">Descriptive</h3><p style="color:var(--ink2)">Past trades only. Every figure carries its limits and, where luck matters, a luck range.</p></div>
+    <div><h3 style="font-size:20px;font-weight:600;margin-bottom:10px">Private</h3><p style="color:var(--ink2)">No account connection. No wallet address is ever stored or shown, only group figures with at least 20 wallets.</p></div>
+  </div>
+  <p class="small-note">Data: Jonathan Becker’s public datasets of Kalshi trades (July 2021 to November 2025) and Polymarket trades (March 2023 to January 2026), and Reddit posts and comments from the public Arctic Shift archive.</p>
+</section>
+
+<!-- LIMITS -->
+<section id="limits" class="white">
+  <div class="wrap inner">
+    <div class="stack" style="gap:14px;max-width:40em">
+      <span class="eyebrow">Plain limits</span>
+      <h2 class="h2">What Tally does, and what it doesn’t.</h2>
+    </div>
+    <div class="two">
+      <div>
+        <h3>Tally does</h3>
+        <div class="list">
+          <span>Audit your past Kalshi or Polymarket trades from a file you upload</span>
+          <span>Compare your result with simulated traders and, on Polymarket, with groups of real wallets</span>
+          <span>Show the tone of Reddit conversation by topic and week</span>
+          <span>Show how much traded, how prices compared with results, and who trades</span>
+        </div>
+      </div>
+      <div>
+        <h3>Tally does not</h3>
+        <div class="list">
+          <span>Connect to your trading account</span>
+          <span>Handle payments, customer funds or actual trades</span>
+          <span>Recommend what to buy or sell</span>
+          <span>Suggest that past results mean future profit</span>
+          <span>Store or show wallet addresses</span>
+        </div>
+      </div>
+    </div>
+    <div class="legal">
+      Tally currently runs as a class prototype on public historical data, on one computer. That is a demo setup, not regulatory approval. A paid analytics report can fall under the CFTC’s definition of a commodity trading advisor, so before we charge anyone or accept real trading records, a lawyer will review whether we need to register, qualify for an exemption, or change parts of the report.
+    </div>
+  </div>
+</section>
+
+<!-- PILOT -->
+<section id="pilot" class="pilot wrap">
+  <div class="stack" style="gap:16px">
+    <h2 class="h2">Help us test it.</h2>
+    <p class="lead" style="max-width:34em">We’re running a small pilot. We want to learn whether the tools are useful, which one you’d use most, and what is missing.</p>
+  </div>
+  <div class="stack" style="gap:14px;align-items:flex-start">
+    <div class="cta-row">
+      <a class="btn" href="?tool=audit" data-go="Edge Audit" target="_top">Open the app</a>
+      <a class="btn ghost" href="https://docs.google.com/forms/d/e/1FAIpQLSce5gXeizsmmG8RIhRcyT3ZoLrMTRbG6e7-DJVUXVljQzcEGA/viewform" target="_blank" rel="noopener">Join the pilot</a>
+    </div>
+    <span class="small-note">Sample accounts only. No payment and no account connection.</span>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>Tally is a class prototype for Finance and Technology, Professor Zhang, December 2026.</span>
+    <span>Nothing here is investment, trading or commodity advice. Past results do not predict future results. Tally is not affiliated with Kalshi, Polymarket or Reddit.</span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var captions = {
+    "audit-pnl": "Profit and loss: before and after fees, with a running total. The gap between the two lines is what fees took.",
+    "audit-price": "Win rate by price: for each price band, how far the win rate was from the price paid, with how far luck alone could move it.",
+    "audit-compare": "Trader comparison: the history’s profile, and where its result sits among 10,000 simulated traders. Kalshi’s data has no trader IDs, so these are simulated.",
+    "audit-wallets": "Polymarket only: where the history’s return sits among thousands of real wallets with a similar profile. No address is stored or shown.",
+    "audit-leagues": "Leagues and bet types: where the stake and the fees went, and how each group did.",
+    "audit-explain": "Explanation: everything in the other tabs, in plain words."
+  };
+  var tabs = document.querySelectorAll("#audit-tabs button");
+  tabs.forEach(function (b) {
+    b.addEventListener("click", function () {
+      tabs.forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+      document.querySelectorAll(".viewer img").forEach(function (i) { i.classList.remove("on"); });
+      document.getElementById("v-" + b.dataset.img).classList.add("on");
+      document.getElementById("viewer-cap").textContent = captions[b.dataset.img];
+      fit();
+    });
+  });
+
+  // This page sits inside the Tally app (an iframe), so it sizes the frame to its own height ...
+  // (The body's own height is used, not the document's: the document is never shorter than the frame, so it could not shrink.)
+  function fit() {
+    try { window.frameElement.style.height = Math.ceil(document.body.getBoundingClientRect().height) + "px"; } catch (e) {}
+  }
+  window.addEventListener("load", fit);
+  window.addEventListener("resize", fit);
+  document.querySelectorAll("img").forEach(function (i) { i.addEventListener("load", fit); });
+  setTimeout(fit, 400);
+
+  // ... scrolls the app's page (not the frame) to a section ...
+  function scrollToSection(id) {
+    var el = document.getElementById(id);
+    try {
+      var main = window.parent.document.querySelector('[data-testid="stMain"]');
+      var frameTop = window.frameElement.getBoundingClientRect().top - main.getBoundingClientRect().top + main.scrollTop;
+      main.scrollTo({ top: frameTop + el.getBoundingClientRect().top + window.scrollY - 8, behavior: "smooth" });
+    } catch (e) { el.scrollIntoView({ behavior: "smooth" }); }
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(function (a) {
+    a.addEventListener("click", function (ev) {
+      var id = a.getAttribute("href").slice(1);
+      if (id && document.getElementById(id)) { ev.preventDefault(); scrollToSection(id); }
+    });
+  });
+
+  // ... and opens a tool by pressing that tool's button in the app's own switch (no page reload).
+  document.querySelectorAll("a[data-go]").forEach(function (a) {
+    a.addEventListener("click", function (ev) {
+      try {
+        var buttons = window.parent.document.querySelectorAll('[data-testid="stButtonGroup"] button');
+        for (var i = 0; i < buttons.length; i++) {
+          if (buttons[i].innerText.trim() === a.dataset.go) {
+            ev.preventDefault(); buttons[i].click();
+            window.parent.document.querySelector('[data-testid="stMain"]').scrollTo({ top: 0 });
+            return;
+          }
+        }
+      } catch (e) {}
+    });
+  });
+})();
+</script>
+</body>
+</html>

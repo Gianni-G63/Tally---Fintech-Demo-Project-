@@ -1,0 +1,131 @@
+trade_time,ticker,market_title,side,price_cents,contracts,role,result
+2025-03-02 16:03:52,will-larry-page-be-named-in-epstein-files,Will Larry Page be named in Epstein files?,No,53.0,76.17,maker,No
+2025-04-17 15:07:26,ripple-above-2pt00-on-april-18,Ripple above $2.00 on April 18?,Yes,77.0,50.0,maker,Yes
+2025-04-21 10:39:15,netanyahu-out-in-2025-492,Netanyahu out by 2025?,Yes,20.0,1000.0,maker,No
+2025-04-22 15:33:41,bitcoin-above-85000-on-april-25,"Bitcoin above $85,000 on April 25?",No,8.0,300.0,taker,Yes
+2025-04-29 06:45:07,will-the-liberal-party-win-by-2549-seats,Will the Liberal Party win by 25–49 seats?,Yes,40.0,97.91,maker,Yes
+2025-05-09 17:17:25,romania-presidential-election-winner-will-nicuor-dan-win-the-romanian-presidential-election,Will Nicușor Dan win the Romanian presidential election?,Yes,31.0,701.02,maker,Yes
+2025-06-05 12:33:34,bitcoin-up-or-down-on-june-5,Bitcoin Up or Down on June 5?,Down,52.0,56.71,maker,Down
+2025-06-18 08:44:47,will-elon-tweet-205219-times-june-1320,Will Elon tweet 205–219 times June 13–20?,No,96.8,24.06,maker,No
+2025-06-22 01:33:15,iran-x-israel-conflict-ends-before-july,Iran x Israel conflict ends before July?,Yes,20.0,125.21,maker,Yes
+2025-06-30 21:57:08,will-the-price-of-bitcoin-be-greater-than-108k-on-july-1,Will the price of Bitcoin be greater than $108K on July 1?,No,78.0,41.05,maker,No
+2025-07-03 18:28:38,will-elon-musk-create-a-new-political-party-in-2025-547-613,Will Elon Musk create a new political party in 2025?,No,52.0,40.0,maker,Yes
+2025-07-09 15:28:11,will-the-price-of-bitcoin-be-greater-than-109k-on-july-9,Will the price of Bitcoin be greater than $109K on July 9?,No,50.0,181.0,maker,Yes
+2025-07-22 01:18:17,solana-up-or-down-on-july-22,Solana Up or Down on July 22?,Up,40.0,440.0,taker,Up
+2025-07-25 05:14:54,will-the-price-of-bitcoin-be-between-114k-and-116k-on-july-30,Will the price of Bitcoin be between $114K and $116K on July 30?,No,83.0,55.0,maker,No
+2025-07-25 05:20:02,will-russia-capture-rodynske-by-august-31,Will Russia capture Rodynske by August 31?,No,64.0,243.5,taker,No
+2025-08-06 15:02:41,ethereum-up-or-down-august-6-11am-et,"Ethereum Up or Down - August 6, 11AM ET",Down,57.0,40.0,maker,Up
+2025-08-13 11:39:01,mlb-phi-cin-2025-08-13,Phillies vs. Reds,Phillies,56.0,200.0,maker,Reds
+2025-08-14 19:47:52,will-the-price-of-bitcoin-be-between-116k-and-118k-on-august-15,Will the price of Bitcoin be between $116K and $118K on August 15?,Yes,31.8,157.22,maker,Yes
+2025-08-23 12:47:49,epl-ful-mun-2025-08-24-mun,Will Manchester United win on 2025-08-24?,No,54.0,120.0,maker,No
+2025-08-26 15:13:07,mlb-det-oak-2025-08-26,Tigers vs. Athletics,Tigers,53.0,149.0,maker,Athletics
+2025-08-27 00:22:19,mlb-pit-stl-2025-08-26,Pirates vs. Cardinals,Pirates,93.0,75.0,maker,Pirates
+2025-08-30 18:05:11,epl-lee-new-2025-08-30-draw,Will Leeds United vs. Newcastle end in a draw?,Yes,60.0,61.75,taker,Yes
+2025-09-04 16:41:00,nfl-dal-phi-2025-09-04,Cowboys vs. Eagles,Cowboys,20.0,280.46,maker,Eagles
+2025-09-07 22:45:12,nfl-ten-den-2025-09-07,Titans vs. Broncos,Titans,21.0,217.86,maker,Broncos
+2025-09-15 00:23:49,will-the-packers-win-the-nfc-championship-1,Will the Packers win the NFC Championship?,Yes,14.0,207.0,maker,No
+2025-09-23 12:04:15,ethereum-up-or-down-september-23-8am-et,"Ethereum Up or Down - September 23, 8AM ET",Down,50.0,56.0,maker,Up
+2025-09-23 13:54:47,will-ethereum-dip-to-4000-september-22-28,"Will Ethereum dip to $4,000 September 22-28?",No,50.0,200.0,maker,Yes
+2025-10-04 23:16:48,will-bad-bunny-be-the-top-spotify-artist-for-2025-735,Will Bad Bunny be the top Spotify artist for 2025?,Yes,83.0,100.0,maker,Yes
+2025-10-05 07:18:46,bitcoin-up-or-down-october-5-3am-et,"Bitcoin Up or Down - October 5, 3AM ET",Down,49.0,200.0,taker,Down
+2025-10-06 18:11:51,openai-browser-in-2025,OpenAI browser in 2025?,No,31.0,199.99,taker,Yes
+2025-10-06 18:33:01,bitcoin-up-or-down-october-6-2pm-et,"Bitcoin Up or Down - October 6, 2PM ET",Down,36.0,100.0,taker,Up
+2025-10-11 13:04:18,bitcoin-up-or-down-october-11-9am-et,"Bitcoin Up or Down - October 11, 9AM ET",Up,45.0,49.0,maker,Down
+2025-10-11 13:04:52,bitcoin-up-or-down-october-11-9am-et,"Bitcoin Up or Down - October 11, 9AM ET",Up,45.0,200.0,maker,Down
+2025-10-16 13:26:37,will-tesla-be-the-largest-company-in-the-world-by-market-cap-on-december-31,Will Tesla be the largest company in the world by market cap on December 31?,No,99.0,24.0,taker,No
+2025-10-16 13:59:21,lol-gk-use-2025-10-16,LoL: Geekay vs Unicorns Of Love Sexy Edition (BO5),Geekay,78.0,51.99,maker,Unicorns Of Love Sexy Edition
+2025-10-20 07:14:53,eth-updown-15m-1760944500,"Ethereum Up or Down - October 20, 3:15AM-3:30AM ET",Up,50.0,103.0,maker,Down
+2025-10-22 17:21:42,nba-phi-bos-2025-10-22-total-229pt5,76ers vs. Celtics: O/U 229.5,Under,51.0,345.0,maker,Over
+2025-10-24 07:16:57,bitcoin-up-or-down-october-24-3am-et,"Bitcoin Up or Down - October 24, 3AM ET",Down,86.0,52.48,maker,Down
+2025-10-24 07:21:03,ethereum-up-or-down-october-24-3am-et,"Ethereum Up or Down - October 24, 3AM ET",Down,77.0,150.0,maker,Down
+2025-10-26 10:29:27,nba-cha-was-2025-10-26-1h-moneyline,Hornets vs. Wizards: 1H Moneyline,Wizards,98.0,21.26,taker,Wizards
+2025-10-27 00:43:29,will-lla-hold-the-most-seats-in-the-chamber-of-deputies-following-the-2025-argentina-election,Will LLA hold the most seats in the Chamber of Deputies following the 2025 Argentina election?,Yes,58.4,200.0,maker,Yes
+2025-10-30 07:24:07,lol-g2-tes-2025-10-30-game1,LoL: G2 Esports vs Top Esports - Game 1 Winner,Top Esports,70.0,93.33,maker,Top Esports
+2025-10-30 16:11:59,will-the-democrats-66-win-the-second-most-seats-in-the-2025-netherlands-parliamentary-election,Will the Democrats 66 win the second most seats in the 2025 Netherlands parliamentary election?,No,94.4,129.9,taker,No
+2025-11-02 18:40:23,dota2-bb4-flc-2025-11-02-game3,Dota 2: BetBoom Team vs Team Falcons - Game 3 Winner,Team Falcons,54.0,92.42,maker,Team Falcons
+2025-11-02 18:53:07,will-russia-capture-lyman-in-2025-816,Will Russia capture Lyman by December 31?,Yes,45.0,209.01,maker,No
+2025-11-03 20:19:01,lal-ovi-osa-2025-11-03-ovi,Will Real Oviedo win on 2025-11-03?,Yes,31.0,85.0,maker,No
+2025-11-04 00:09:03,nba-lal-por-2025-11-04-total-234pt5,Lakers vs. Trail Blazers: O/U 234.5,Over,39.0,162.71,maker,Over
+2025-11-05 19:43:43,elon-musk-of-tweets-october-31-november-7-160-179,"Will Elon Musk post 160-179 tweets from October 31 to November 7, 2025?",Yes,38.0,72.02,maker,Yes
+2025-11-05 20:01:01,will-elon-musks-1t-tesla-pay-deal-pass,Will Elon Musk’s $1T Tesla pay deal pass?,Yes,98.6,220.0,maker,Yes
+2025-11-09 02:59:01,ethereum-up-or-down-november-8-10pm-et,"Ethereum Up or Down - November 8, 10PM ET",Up,51.0,54.0,taker,Up
+2025-11-09 03:05:11,nba-nop-sas-2025-11-08,Pelicans vs. Spurs,Spurs,95.0,130.0,maker,Spurs
+2025-11-13 10:13:04,btc-updown-15m-1763028000,"Bitcoin Up or Down - November 13, 5:00AM-5:15AM ET",Down,43.0,84.0,maker,Down
+2025-11-13 17:26:54,ufc-isl-jac9-2025-11-15-681,"UFC 322: Makhachev vs. Della Maddalena (Welterweight, Main Card)",Makhachev,72.0,180.36,maker,Makhachev
+2025-11-14 13:27:12,ufc-isl-jac9-2025-11-15-win-by-submission-362-263,Will the fight be won by submission?,No,60.0,50.0,maker,No
+2025-11-15 12:26:29,btc-updown-15m-1763208900,"Bitcoin Up or Down - November 15, 7:15AM-7:30AM ET",Up,77.0,40.0,maker,Up
+2025-11-20 23:08:47,nba-phi-mil-2025-11-20,76ers vs. Bucks,76ers,52.0,500.0,maker,76ers
+2025-11-21 22:40:43,ukraine-agrees-to-us-approved-peace-plan-by-thursday,Ukraine agrees to US-approved peace plan by Thursday?,No,94.0,100.0,maker,No
+2025-11-21 23:12:03,eth-updown-15m-1763766000,"Ethereum Up or Down - November 21, 6:00PM-6:15PM ET",Up,78.0,34.0,maker,Up
+2025-11-26 15:04:53,ucl-oly1-rma1-2025-11-26-oly1,Will Olympiakós SFP win on 2025-11-26?,Yes,18.0,112.85,maker,No
+2025-11-28 14:13:57,will-coinbase-list-hype-in-2025,Hyperliquid listed on Coinbase in 2025?,No,77.0,382.0,maker,No
+2025-11-29 12:31:37,t20-ban-ire-2025-11-29,Bangladesh T20 Series: Bangladesh vs Ireland (Game 2),Ireland,50.0,40.0,maker,Bangladesh
+2025-12-01 09:26:44,will-there-be-exactly-0-earthquakes-of-magnitude-7pt0-or-higher-worldwide-by-december-31,Will there be exactly 0 earthquakes of magnitude 7.0 or higher worldwide by December 31?,Yes,26.2,156.64,maker,No
+2025-12-03 14:51:35,will-the-ecb-announce-a-25-bps-decrease-at-the-december-meeting,Will the ECB announce a 25 bps decrease at the December meeting?,No,97.9,100.0,taker,No
+2025-12-03 18:23:27,bitcoin-above-94k-on-december-4,"Will the price of Bitcoin be above $94,000 on December 4?",No,66.6,34.19,maker,No
+2025-12-03 23:04:19,eth-updown-15m-1764802800,"Ethereum Up or Down - December 3, 6:00PM-6:15PM ET",Down,40.0,55.0,maker,Up
+2025-12-04 13:16:53,bun-lei-ein-2025-12-06-spread-home-1pt5,Spread: RB Leipzig (-1.5),Eintracht Frankfurt,68.0,390.0,maker,RB Leipzig
+2025-12-05 10:38:29,will-salsa-tekila-win-the-orderly-trading-competition,Will Salsa Tekila win the Orderly trading competition?,No,95.2,123.0,maker,No
+2025-12-05 10:46:55,f1-abu-dhabi-grand-prix-winner-norris-2025-12-07,Will Lando Norris win the 2025 F1 Abu Dhabi Grand Prix?,Yes,29.0,100.0,maker,No
+2025-12-05 10:49:21,elon-musk-of-tweets-november-28-december-5-240-259,"Will Elon Musk post 240-259 tweets from November 28 to December 5, 2025?",No,92.0,100.0,maker,Yes
+2025-12-05 11:08:07,dota2-navi-mouz-2025-12-05-game1,Dota 2: Natus Vincere vs MOUZ - Game 1 Winner,MOUZ,63.0,40.64,maker,MOUZ
+2025-12-05 11:08:35,bitcoin-up-or-down-december-5-6am-et,"Bitcoin Up or Down - December 5, 6AM ET",Up,80.0,43.9,taker,Up
+2025-12-05 11:09:23,btc-updown-15m-1764932400,"Bitcoin Up or Down - December 5, 6:00AM-6:15AM ET",Up,99.0,70.0,maker,Up
+2025-12-06 20:21:33,btc-updown-15m-1765052100,"Bitcoin Up or Down - December 6, 3:15PM-3:30PM ET",Down,42.0,53.57,maker,Up
+2025-12-07 08:09:23,xi-jinping-out-in-2025,Xi Jinping out in 2025?,No,98.7,84.62,maker,No
+2025-12-07 13:20:51,bitcoin-up-or-down-on-december-7,Bitcoin Up or Down on December 7?,Up,32.0,250.0,maker,Up
+2025-12-07 20:24:27,nfl-cin-buf-2025-12-07,Bengals vs. Bills,Bills,38.0,75.0,maker,Bills
+2025-12-08 09:38:03,sol-updown-15m-1765187100,"Solana Up or Down - December 8, 4:45AM-5:00AM ET",Up,48.0,50.0,maker,Up
+2025-12-08 09:41:11,eth-updown-15m-1765189800,"Ethereum Up or Down - December 8, 5:30AM-5:45AM ET",Down,50.0,367.0,maker,Up
+2025-12-09 03:28:19,nba-sas-nop-2025-12-08,Spurs vs. Pelicans,Spurs,37.1,638.53,maker,Spurs
+2025-12-09 05:37:47,cbb-vill-mich-2025-12-09-total-149pt5,Villanova Wildcats vs. Michigan Wolverines: O/U 149.5,Over,52.0,193.0,maker,Over
+2025-12-09 15:11:32,bitcoin-above-90k-on-december-9,"Will the price of Bitcoin be above $90,000 on December 9?",Yes,76.0,50.9,taker,Yes
+2025-12-09 17:06:42,nhl-sj-phi-2025-12-10,Sharks vs. Flyers,Sharks,40.0,183.0,maker,Flyers
+2025-12-09 23:53:24,will-powell-say-projection-5-times-during-december-press-conference-814,"Will Powell say ""Projection"" 5+ times during December press conference?",Yes,64.0,31.25,taker,Yes
+2025-12-11 07:33:21,fed-decreases-interest-rates-by-25-bps-after-january-2026-meeting,Fed decreases interest rates by 25 bps after January 2026 meeting?,No,83.0,310.0,taker,No
+2025-12-12 00:09:56,eth-updown-15m-1765498500,"Ethereum Up or Down - December 11, 7:15PM-7:30PM ET",Down,48.0,57.16,maker,Up
+2025-12-14 16:25:55,dota2-tundra-ngx-2025-12-14-game2,Dota 2: Tundra Esports vs Nigma Galaxy - Game 2 Winner,Nigma Galaxy,28.0,441.85,maker,Tundra Esports
+2025-12-15 03:48:51,nba-lal-phx-2025-12-14,Lakers vs. Suns,Suns,32.0,212.0,maker,Lakers
+2025-12-17 11:03:31,ethereum-up-or-down-december-17-6am-et,"Ethereum Up or Down - December 17, 6AM ET",Down,57.0,50.0,maker,Up
+2025-12-17 11:09:50,btc-updown-15m-1765970100,"Bitcoin Up or Down - December 17, 6:15AM-6:30AM ET",Up,50.0,315.08,maker,Down
+2025-12-17 14:28:08,bitcoin-up-or-down-december-17-9am-et,"Bitcoin Up or Down - December 17, 9AM ET",Up,51.0,100.0,maker,Up
+2025-12-20 14:20:30,ere-her-her1-2025-12-20-her1,Will SC Heerenveen win on 2025-12-20?,No,53.0,116.0,maker,Yes
+2025-12-21 09:45:49,btc-updown-15m-1766310300,"Bitcoin Up or Down - December 21, 4:45AM-5:00AM ET",Down,49.0,79.8,maker,Up
+2025-12-21 12:29:07,lal-vil-bar-2025-12-21-vil,Will Villarreal CF win on 2025-12-21?,Yes,24.0,300.0,maker,No
+2025-12-21 16:56:49,btc-updown-15m-1766336400,"Bitcoin Up or Down - December 21, 12:00PM-12:15PM ET",Down,51.0,81.17,maker,Up
+2025-12-24 16:00:01,btc-updown-15m-1766591100,"Bitcoin Up or Down - December 24, 10:45AM-11:00AM ET",Down,88.0,30.0,maker,Down
+2025-12-25 20:49:51,nba-sas-okc-2025-12-25,Spurs vs. Thunder,Spurs,49.0,93.23,maker,Spurs
+2025-12-26 03:47:25,btc-updown-15m-1766720700,"Bitcoin Up or Down - December 25, 10:45PM-11:00PM ET",Up,79.0,38.1,maker,Up
+2025-12-26 07:15:13,btc-updown-15m-1766733300,"Bitcoin Up or Down - December 26, 2:15AM-2:30AM ET",Down,51.0,40.0,maker,Up
+2025-12-26 15:29:35,bitcoin-up-or-down-december-26-10am-et,"Bitcoin Up or Down - December 26, 10AM ET",Up,20.0,250.0,maker,Down
+2025-12-27 12:58:59,xrp-updown-15m-1766840400,"XRP Up or Down - December 27, 8:00AM-8:15AM ET",Up,51.0,42.82,taker,Down
+2025-12-30 01:26:43,nba-atl-okc-2025-12-29-spread-home-15pt5,Spread: Thunder (-15.5),Hawks,49.0,424.0,maker,Hawks
+2025-12-30 16:51:21,btc-updown-15m-1767113100,"Bitcoin Up or Down - December 30, 11:45AM-12:00PM ET",Down,68.0,30.0,maker,Up
+2025-12-30 22:22:19,nhl-tb-ana-2025-12-31,Lightning vs. Ducks,Ducks,42.0,50.0,maker,Lightning
+2026-01-01 11:48:25,elon-musk-of-tweets-december-30-january-6-480-499,"Will Elon Musk post 480-499 tweets from December 30 to January 6, 2026?",No,91.4,30.0,maker,No
+2026-01-05 16:44:31,btc-updown-15m-1767631500,"Bitcoin Up or Down - January 5, 11:45AM-12:00PM ET",Up,52.0,70.83,maker,Down
+2026-01-05 20:12:29,grok-4pt20-released-by-january-15-984,Grok 4.20 released by January 15?,No,84.0,50.0,maker,No
+2026-01-05 23:09:25,nba-den-phi-2026-01-05,Nuggets vs. 76ers,76ers,87.0,33.0,maker,Nuggets
+2026-01-07 07:48:15,ethereum-up-or-down-january-7-10pm-et,"Ethereum Up or Down - January 7, 10PM ET",Up,50.0,300.0,maker,Down
+2026-01-07 13:23:01,us-forces-board-bella-1-by-friday,U.S. forces board Bella 1 by Friday?,Yes,99.0,100.0,maker,Yes
+2026-01-07 17:51:13,nba-den-bos-2026-01-07,Nuggets vs. Celtics,Nuggets,25.0,268.92,maker,Nuggets
+2026-01-07 21:02:43,sea-tor-udi-2026-01-07-tor,Will Torino FC win on 2026-01-07?,Yes,12.0,496.0,maker,No
+2026-01-09 07:50:22,atp-rublev-borges-2026-01-09,Hong Kong Tennis Open: Andrey Rublev vs Nuno Borges,Rublev,73.0,135.19,maker,Rublev
+2026-01-09 08:38:40,elon-musk-of-tweets-january-2-january-9-560-579,"Will Elon Musk post 560-579 tweets from January 2 to January 9, 2026?",No,59.4,100.0,maker,Yes
+2026-01-10 11:57:32,will-his-hers-be-the-top-global-netflix-show-this-week-january-13-2026,"Will ""His & Hers"" be the top global Netflix show this week? (January 13, 2026)",No,63.0,100.0,maker,Yes
+2026-01-11 12:05:10,no-change-in-fed-interest-rates-after-january-2026-meeting,No change in Fed interest rates after January 2026 meeting?,Yes,95.6,30.0,maker,Yes
+2026-01-12 23:58:17,btc-updown-15m-1768261500,"Bitcoin Up or Down - January 12, 6:45PM-7:00PM ET",Down,62.0,231.0,maker,Up
+2026-01-13 12:51:37,ethereum-up-or-down-january-13-7am-et,"Ethereum Up or Down - January 13, 7AM ET",Down,30.0,180.0,maker,Up
+2026-01-13 22:11:16,will-the-price-of-bitcoin-be-between-96000-98000-on-january-14,"Will the price of Bitcoin be between $96,000 and $98,000 on January 14?",Yes,30.4,150.0,maker,Yes
+2026-01-14 23:41:32,cs2-m8-m80-2026-01-15,Counter-Strike: Gentle Mates vs M80 (BO3),Gentle Mates,46.0,46.3,maker,Gentle Mates
+2026-01-15 03:28:30,btc-updown-15m-1768447800,"Bitcoin Up or Down - January 14, 10:30PM-10:45PM ET",Up,53.0,40.0,maker,Down
+2026-01-18 03:01:46,nhl-ott-det-2026-01-18,Senators vs. Red Wings,Senators,43.0,308.91,maker,Red Wings
+2026-01-19 01:52:40,nba-cha-den-2026-01-18,Hornets vs. Nuggets,Hornets,86.0,25.0,maker,Hornets
+2026-01-19 19:52:24,cbb-alaam-alast-2026-01-19-total-145pt5,Alabama A&M Bulldogs vs. Alabama State Hornets: O/U 145.5,Under,50.0,62.0,maker,Under
+2026-01-20 07:40:16,eth-updown-15m-1768894200,"Ethereum Up or Down - January 20, 2:30AM-2:45AM ET",Down,18.0,480.0,maker,Up
+2026-01-21 01:11:46,cbb-rutger-iowa-2026-01-20-total-138pt5,Rutgers Scarlet Knights vs. Iowa Hawkeyes: O/U 138.5,Under,43.0,138.88,maker,Under
+2026-01-21 17:15:12,sol-updown-15m-1769014800,"Solana Up or Down - January 21, 12:00PM-12:15PM ET",Down,99.0,100.0,taker,Down
+2026-01-22 07:37:28,nba-hou-phi-2026-01-22,Rockets vs. 76ers,76ers,45.0,101.82,maker,76ers
+2026-01-22 10:49:02,btc-updown-15m-1769078700,"Bitcoin Up or Down - January 22, 5:45AM-6:00AM ET",Down,50.0,100.0,maker,Up
+2026-01-24 01:46:26,nba-hou-det-2026-01-23,Rockets vs. Pistons,Pistons,41.0,197.0,maker,Rockets
+2026-01-24 01:46:58,nhl-ana-sea-2026-01-23,Ducks vs. Kraken,Kraken,52.0,91.39,maker,Ducks

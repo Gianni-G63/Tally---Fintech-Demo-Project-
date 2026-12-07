@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+*.log
+
+# Teammate's old standalone page (not part of the app)
+Tally – Analytics for prediction-market traders.html
+
+# Large raw data and private files never belong in the repo
+*.tar.zst
+*.zst

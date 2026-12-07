@@ -1,0 +1,14 @@
+[client]
+# Hides the "Deploy" button; the app is run on this computer.
+toolbarMode = "minimal"
+
+[server]
+# Serves the Home page's pictures and fonts from the static folder.
+enableStaticServing = true
+
+[theme]
+# Tally's colours: the blue is the "your trades" colour in the charts, the background is the charts' surface colour.
+primaryColor = "#2a78d6"
+backgroundColor = "#fcfcfb"
+secondaryBackgroundColor = "#f0efec"
+textColor = "#0b0b0b"

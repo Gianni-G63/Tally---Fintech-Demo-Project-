@@ -1,0 +1,849 @@
+month,subreddit,topic,kind,items,positive,negative,tone_sum
+2025-08-01,Kalshi,All items,post,103,52,26,20.856
+2025-08-01,Kalshi,All items,comment,811,465,119,207.181
+2025-08-01,Kalshi,Bitcoin and crypto,post,3,2,1,0.834
+2025-08-01,Kalshi,Bitcoin and crypto,comment,39,20,12,6.121
+2025-08-01,Kalshi,College football,post,3,1,2,-0.457
+2025-08-01,Kalshi,College football,comment,6,4,1,2.111
+2025-08-01,Kalshi,Congress,comment,2,1,1,0.364
+2025-08-01,Kalshi,Economy and markets,post,3,2,0,1.871
+2025-08-01,Kalshi,Economy and markets,comment,36,22,6,10.388
+2025-08-01,Kalshi,MLB,post,1,0,0,0.0
+2025-08-01,Kalshi,MLB,comment,2,0,0,0.0
+2025-08-01,Kalshi,NBA,comment,1,1,0,0.586
+2025-08-01,Kalshi,NFL,post,4,2,2,0.055
+2025-08-01,Kalshi,NFL,comment,9,4,1,1.876
+2025-08-01,Kalshi,Prediction markets,post,103,52,26,20.856
+2025-08-01,Kalshi,Prediction markets,comment,811,465,119,207.181
+2025-08-01,Kalshi,President and elections,post,1,0,1,-0.787
+2025-08-01,Kalshi,President and elections,comment,75,35,21,8.524
+2025-08-01,Kalshi,Sports betting,post,14,7,6,1.722
+2025-08-01,Kalshi,Sports betting,comment,103,48,27,14.863
+2025-08-01,Polymarket,All items,post,5,1,1,0.174
+2025-08-01,Polymarket,Prediction markets,post,5,1,1,0.174
+2025-08-01,PredictionMarkets,All items,post,19,15,0,10.118
+2025-08-01,PredictionMarkets,All items,comment,38,21,3,12.252
+2025-08-01,PredictionMarkets,Bitcoin and crypto,post,1,1,0,0.901
+2025-08-01,PredictionMarkets,Bitcoin and crypto,comment,5,2,1,1.106
+2025-08-01,PredictionMarkets,MLB,comment,1,1,0,0.995
+2025-08-01,PredictionMarkets,Prediction markets,post,19,15,0,10.118
+2025-08-01,PredictionMarkets,Prediction markets,comment,38,21,3,12.252
+2025-08-01,PredictionMarkets,President and elections,post,2,2,0,1.727
+2025-08-01,PredictionMarkets,President and elections,comment,9,3,1,0.328
+2025-08-01,PredictionMarkets,Sports betting,post,1,0,0,0.0
+2025-08-01,PredictionMarkets,Sports betting,comment,5,2,1,0.464
+2025-09-01,Kalshi,All items,post,183,100,38,42.661
+2025-09-01,Kalshi,All items,comment,1527,775,283,289.555
+2025-09-01,Kalshi,Bitcoin and crypto,post,7,6,1,2.738
+2025-09-01,Kalshi,Bitcoin and crypto,comment,75,46,13,19.221
+2025-09-01,Kalshi,College football,post,1,1,0,0.501
+2025-09-01,Kalshi,College football,comment,59,29,19,9.16
+2025-09-01,Kalshi,Congress,post,2,0,2,-1.172
+2025-09-01,Kalshi,Congress,comment,18,9,5,3.223
+2025-09-01,Kalshi,Economy and markets,post,2,1,1,0.565
+2025-09-01,Kalshi,Economy and markets,comment,46,25,11,10.598
+2025-09-01,Kalshi,MLB,post,2,2,0,0.925
+2025-09-01,Kalshi,MLB,comment,15,6,3,1.764
+2025-09-01,Kalshi,NBA,post,2,2,0,1.855
+2025-09-01,Kalshi,NBA,comment,4,3,0,1.994
+2025-09-01,Kalshi,NFL,post,4,1,0,0.976
+2025-09-01,Kalshi,NFL,comment,21,10,6,3.274
+2025-09-01,Kalshi,Prediction markets,post,183,100,38,42.661
+2025-09-01,Kalshi,Prediction markets,comment,1527,775,283,289.555
+2025-09-01,Kalshi,President and elections,post,14,7,4,2.171
+2025-09-01,Kalshi,President and elections,comment,140,74,32,26.499
+2025-09-01,Kalshi,Sports betting,post,16,12,2,7.459
+2025-09-01,Kalshi,Sports betting,comment,187,109,33,51.247
+2025-09-01,Polymarket,All items,post,5,1,2,-0.635
+2025-09-01,Polymarket,All items,comment,1,1,0,0.527
+2025-09-01,Polymarket,Prediction markets,post,5,1,2,-0.635
+2025-09-01,Polymarket,Prediction markets,comment,1,1,0,0.527
+2025-09-01,Polymarket,Sports betting,post,1,0,0,0.0
+2025-09-01,PredictionMarkets,All items,post,48,30,5,12.526
+2025-09-01,PredictionMarkets,All items,comment,78,57,9,29.515
+2025-09-01,PredictionMarkets,Bitcoin and crypto,post,5,1,0,0.691
+2025-09-01,PredictionMarkets,Bitcoin and crypto,comment,13,10,1,4.781
+2025-09-01,PredictionMarkets,Economy and markets,comment,2,2,0,1.74
+2025-09-01,PredictionMarkets,NFL,post,2,0,0,0.0
+2025-09-01,PredictionMarkets,NFL,comment,2,1,0,0.637
+2025-09-01,PredictionMarkets,Prediction markets,post,48,30,5,12.526
+2025-09-01,PredictionMarkets,Prediction markets,comment,78,57,9,29.515
+2025-09-01,PredictionMarkets,President and elections,post,2,2,0,1.311
+2025-09-01,PredictionMarkets,President and elections,comment,8,7,0,2.616
+2025-09-01,PredictionMarkets,Sports betting,post,8,6,1,3.536
+2025-09-01,PredictionMarkets,Sports betting,comment,27,22,2,15.091
+2025-10-01,Kalshi,All items,post,396,206,92,80.653
+2025-10-01,Kalshi,All items,comment,3097,1457,762,435.966
+2025-10-01,Kalshi,Bitcoin and crypto,post,8,3,5,-0.393
+2025-10-01,Kalshi,Bitcoin and crypto,comment,69,31,22,6.212
+2025-10-01,Kalshi,College football,post,4,1,2,-0.714
+2025-10-01,Kalshi,College football,comment,26,12,7,2.978
+2025-10-01,Kalshi,Congress,post,4,2,0,0.522
+2025-10-01,Kalshi,Congress,comment,40,19,14,2.043
+2025-10-01,Kalshi,Economy and markets,post,14,10,4,5.554
+2025-10-01,Kalshi,Economy and markets,comment,117,61,28,27.296
+2025-10-01,Kalshi,MLB,post,5,2,2,0.178
+2025-10-01,Kalshi,MLB,comment,64,30,18,9.392
+2025-10-01,Kalshi,NBA,post,5,2,1,1.056
+2025-10-01,Kalshi,NBA,comment,28,16,5,6.915
+2025-10-01,Kalshi,NFL,post,19,7,3,2.668
+2025-10-01,Kalshi,NFL,comment,128,60,29,23.365
+2025-10-01,Kalshi,Prediction markets,post,396,206,92,80.653
+2025-10-01,Kalshi,Prediction markets,comment,3097,1457,762,435.966
+2025-10-01,Kalshi,President and elections,post,35,22,5,14.059
+2025-10-01,Kalshi,President and elections,comment,506,248,138,72.784
+2025-10-01,Kalshi,Sports betting,post,39,28,8,12.276
+2025-10-01,Kalshi,Sports betting,comment,425,214,111,74.478
+2025-10-01,Polymarket,All items,post,3,1,0,0.487
+2025-10-01,Polymarket,Bitcoin and crypto,post,1,1,0,0.487
+2025-10-01,Polymarket,Prediction markets,post,3,1,0,0.487
+2025-10-01,Polymarket,Sports betting,post,1,0,0,0.0
+2025-10-01,PredictionMarkets,All items,post,49,22,3,11.672
+2025-10-01,PredictionMarkets,All items,comment,36,24,3,11.308
+2025-10-01,PredictionMarkets,Bitcoin and crypto,post,7,3,0,2.067
+2025-10-01,PredictionMarkets,Bitcoin and crypto,comment,5,3,0,1.708
+2025-10-01,PredictionMarkets,Congress,post,1,0,0,0.0
+2025-10-01,PredictionMarkets,Prediction markets,post,49,22,3,11.672
+2025-10-01,PredictionMarkets,Prediction markets,comment,36,24,3,11.308
+2025-10-01,PredictionMarkets,President and elections,post,4,2,0,1.429
+2025-10-01,PredictionMarkets,President and elections,comment,6,6,0,2.964
+2025-10-01,PredictionMarkets,Sports betting,post,4,2,1,0.141
+2025-10-01,PredictionMarkets,Sports betting,comment,3,2,0,0.964
+2025-11-01,Kalshi,All items,post,588,310,137,120.698
+2025-11-01,Kalshi,All items,comment,5634,2611,1287,665.388
+2025-11-01,Kalshi,Bitcoin and crypto,post,19,11,4,4.159
+2025-11-01,Kalshi,Bitcoin and crypto,comment,122,50,37,12.304
+2025-11-01,Kalshi,College football,post,3,1,1,0.571
+2025-11-01,Kalshi,College football,comment,22,14,6,6.322
+2025-11-01,Kalshi,Congress,post,10,4,5,-0.669
+2025-11-01,Kalshi,Congress,comment,195,87,63,13.826
+2025-11-01,Kalshi,Economy and markets,post,10,7,1,4.991
+2025-11-01,Kalshi,Economy and markets,comment,118,74,20,31.781
+2025-11-01,Kalshi,MLB,post,1,0,1,-0.647
+2025-11-01,Kalshi,MLB,comment,33,24,7,11.608
+2025-11-01,Kalshi,NBA,post,8,6,2,3.244
+2025-11-01,Kalshi,NBA,comment,121,60,33,14.902
+2025-11-01,Kalshi,NFL,post,31,16,8,7.333
+2025-11-01,Kalshi,NFL,comment,872,424,158,100.5
+2025-11-01,Kalshi,Prediction markets,post,588,310,137,120.698
+2025-11-01,Kalshi,Prediction markets,comment,5634,2611,1287,665.388
+2025-11-01,Kalshi,President and elections,post,33,23,6,10.791
+2025-11-01,Kalshi,President and elections,comment,318,179,58,68.252
+2025-11-01,Kalshi,Sports betting,post,52,30,14,9.696
+2025-11-01,Kalshi,Sports betting,comment,814,388,257,106.29
+2025-11-01,Polymarket,All items,post,7,5,0,3.758
+2025-11-01,Polymarket,All items,comment,5,1,1,0.45
+2025-11-01,Polymarket,Prediction markets,post,7,5,0,3.758
+2025-11-01,Polymarket,Prediction markets,comment,5,1,1,0.45
+2025-11-01,Polymarket,Sports betting,comment,1,0,1,-0.25
+2025-11-01,PredictionMarkets,All items,post,52,28,7,13.299
+2025-11-01,PredictionMarkets,All items,comment,49,22,10,8.299
+2025-11-01,PredictionMarkets,Bitcoin and crypto,post,5,2,1,1.101
+2025-11-01,PredictionMarkets,Bitcoin and crypto,comment,7,4,1,2.692
+2025-11-01,PredictionMarkets,Economy and markets,post,3,2,0,1.476
+2025-11-01,PredictionMarkets,NBA,post,1,1,0,0.202
+2025-11-01,PredictionMarkets,Prediction markets,post,52,28,7,13.299
+2025-11-01,PredictionMarkets,Prediction markets,comment,49,22,10,8.299
+2025-11-01,PredictionMarkets,President and elections,post,1,1,0,0.3
+2025-11-01,PredictionMarkets,President and elections,comment,2,2,0,0.499
+2025-11-01,PredictionMarkets,Sports betting,post,6,3,1,1.591
+2025-11-01,PredictionMarkets,Sports betting,comment,4,4,0,3.078
+2025-12-01,Kalshi,All items,post,1086,675,187,346.727
+2025-12-01,Kalshi,All items,comment,6900,3015,1559,911.816
+2025-12-01,Kalshi,Bitcoin and crypto,post,24,15,6,6.729
+2025-12-01,Kalshi,Bitcoin and crypto,comment,190,67,41,20.335
+2025-12-01,Kalshi,College football,post,6,4,1,1.354
+2025-12-01,Kalshi,College football,comment,48,26,10,13.807
+2025-12-01,Kalshi,Congress,post,4,2,2,0.698
+2025-12-01,Kalshi,Congress,comment,38,18,16,1.363
+2025-12-01,Kalshi,Economy and markets,post,15,8,5,2.563
+2025-12-01,Kalshi,Economy and markets,comment,161,75,50,19.54
+2025-12-01,Kalshi,MLB,comment,2,1,1,-0.208
+2025-12-01,Kalshi,NBA,post,19,11,5,4.94
+2025-12-01,Kalshi,NBA,comment,267,87,48,26.972
+2025-12-01,Kalshi,NFL,post,39,23,8,11.185
+2025-12-01,Kalshi,NFL,comment,703,364,182,126.26
+2025-12-01,Kalshi,Prediction markets,post,1086,675,187,346.727
+2025-12-01,Kalshi,Prediction markets,comment,6900,3015,1559,911.816
+2025-12-01,Kalshi,President and elections,post,28,20,4,11.001
+2025-12-01,Kalshi,President and elections,comment,337,174,88,60.186
+2025-12-01,Kalshi,Sports betting,post,61,38,17,14.348
+2025-12-01,Kalshi,Sports betting,comment,996,540,278,190.579
+2025-12-01,PredictionMarkets,All items,post,100,43,15,22.123
+2025-12-01,PredictionMarkets,All items,comment,88,42,16,17.086
+2025-12-01,PredictionMarkets,Bitcoin and crypto,post,8,6,1,3.122
+2025-12-01,PredictionMarkets,Bitcoin and crypto,comment,14,4,1,1.613
+2025-12-01,PredictionMarkets,College football,post,1,1,0,0.361
+2025-12-01,PredictionMarkets,Economy and markets,post,4,3,1,0.032
+2025-12-01,PredictionMarkets,Economy and markets,comment,3,1,0,0.502
+2025-12-01,PredictionMarkets,NFL,post,1,0,0,0.0
+2025-12-01,PredictionMarkets,Prediction markets,post,100,43,15,22.123
+2025-12-01,PredictionMarkets,Prediction markets,comment,88,42,16,17.086
+2025-12-01,PredictionMarkets,President and elections,post,2,1,0,0.754
+2025-12-01,PredictionMarkets,President and elections,comment,7,4,1,1.71
+2025-12-01,PredictionMarkets,Sports betting,post,6,4,1,2.163
+2025-12-01,PredictionMarkets,Sports betting,comment,9,3,2,0.868
+2026-01-01,Kalshi,All items,post,1358,632,278,253.629
+2026-01-01,Kalshi,All items,comment,8283,3776,2008,1127.249
+2026-01-01,Kalshi,Bitcoin and crypto,post,20,10,5,3.98
+2026-01-01,Kalshi,Bitcoin and crypto,comment,160,70,40,15.565
+2026-01-01,Kalshi,College football,post,5,4,1,1.841
+2026-01-01,Kalshi,College football,comment,50,28,12,9.281
+2026-01-01,Kalshi,Congress,post,2,1,1,0.026
+2026-01-01,Kalshi,Congress,comment,67,40,15,17.739
+2026-01-01,Kalshi,Economy and markets,post,28,11,8,3.879
+2026-01-01,Kalshi,Economy and markets,comment,182,96,43,35.482
+2026-01-01,Kalshi,MLB,post,1,1,0,0.927
+2026-01-01,Kalshi,MLB,comment,13,7,2,1.91
+2026-01-01,Kalshi,NBA,post,49,28,9,16.781
+2026-01-01,Kalshi,NBA,comment,469,234,109,90.037
+2026-01-01,Kalshi,NFL,post,68,35,14,14.809
+2026-01-01,Kalshi,NFL,comment,888,463,203,172.395
+2026-01-01,Kalshi,Prediction markets,post,1358,632,278,253.629
+2026-01-01,Kalshi,Prediction markets,comment,8283,3776,2008,1127.249
+2026-01-01,Kalshi,President and elections,post,34,23,7,10.681
+2026-01-01,Kalshi,President and elections,comment,278,147,62,47.294
+2026-01-01,Kalshi,Sports betting,post,84,50,23,22.216
+2026-01-01,Kalshi,Sports betting,comment,1216,600,313,202.063
+2026-01-01,PredictionMarkets,All items,post,137,58,25,25.447
+2026-01-01,PredictionMarkets,All items,comment,184,109,29,54.603
+2026-01-01,PredictionMarkets,Bitcoin and crypto,post,10,6,1,3.248
+2026-01-01,PredictionMarkets,Bitcoin and crypto,comment,17,11,3,6.527
+2026-01-01,PredictionMarkets,College football,comment,1,1,0,0.891
+2026-01-01,PredictionMarkets,Economy and markets,post,8,6,1,1.791
+2026-01-01,PredictionMarkets,Economy and markets,comment,52,31,8,15.237
+2026-01-01,PredictionMarkets,NFL,post,1,1,0,0.44
+2026-01-01,PredictionMarkets,Prediction markets,post,137,58,25,25.447
+2026-01-01,PredictionMarkets,Prediction markets,comment,184,109,29,54.603
+2026-01-01,PredictionMarkets,President and elections,post,9,7,2,3.774
+2026-01-01,PredictionMarkets,President and elections,comment,5,4,1,1.962
+2026-01-01,PredictionMarkets,Sports betting,post,5,3,2,1.461
+2026-01-01,PredictionMarkets,Sports betting,comment,18,15,1,8.339
+2026-02-01,Kalshi,All items,post,1960,935,390,356.896
+2026-02-01,Kalshi,All items,comment,14370,6449,3311,1988.775
+2026-02-01,Kalshi,Bitcoin and crypto,post,49,25,13,9.899
+2026-02-01,Kalshi,Bitcoin and crypto,comment,486,239,126,76.509
+2026-02-01,Kalshi,College football,post,5,5,0,4.194
+2026-02-01,Kalshi,College football,comment,94,39,19,11.727
+2026-02-01,Kalshi,Congress,post,4,3,0,1.789
+2026-02-01,Kalshi,Congress,comment,76,33,18,8.81
+2026-02-01,Kalshi,Economy and markets,post,36,32,0,21.408
+2026-02-01,Kalshi,Economy and markets,comment,298,155,62,65.36
+2026-02-01,Kalshi,MLB,post,6,5,1,2.509
+2026-02-01,Kalshi,MLB,comment,39,21,9,10.224
+2026-02-01,Kalshi,NBA,post,76,40,20,17.065
+2026-02-01,Kalshi,NBA,comment,854,393,208,118.784
+2026-02-01,Kalshi,NFL,post,100,82,13,51.549
+2026-02-01,Kalshi,NFL,comment,1285,594,291,210.966
+2026-02-01,Kalshi,Prediction markets,post,1960,935,390,356.896
+2026-02-01,Kalshi,Prediction markets,comment,14370,6449,3311,1988.775
+2026-02-01,Kalshi,President and elections,post,38,28,7,14.125
+2026-02-01,Kalshi,President and elections,comment,624,288,208,53.173
+2026-02-01,Kalshi,Sports betting,post,155,93,36,37.844
+2026-02-01,Kalshi,Sports betting,comment,2089,1109,469,427.309
+2026-02-01,Polymarket,All items,post,30,15,5,5.82
+2026-02-01,Polymarket,All items,comment,36,28,4,16.538
+2026-02-01,Polymarket,Bitcoin and crypto,post,4,1,2,-1.122
+2026-02-01,Polymarket,Bitcoin and crypto,comment,3,1,2,-0.424
+2026-02-01,Polymarket,NFL,comment,1,1,0,0.511
+2026-02-01,Polymarket,Prediction markets,post,30,15,5,5.82
+2026-02-01,Polymarket,Prediction markets,comment,36,28,4,16.538
+2026-02-01,Polymarket,President and elections,comment,3,2,1,1.414
+2026-02-01,Polymarket,Sports betting,comment,3,3,0,1.769
+2026-02-01,PredictionMarkets,All items,post,140,61,21,27.324
+2026-02-01,PredictionMarkets,All items,comment,190,112,30,50.935
+2026-02-01,PredictionMarkets,Bitcoin and crypto,post,11,7,3,3.029
+2026-02-01,PredictionMarkets,Bitcoin and crypto,comment,52,31,9,15.412
+2026-02-01,PredictionMarkets,College football,post,1,0,1,-0.75
+2026-02-01,PredictionMarkets,College football,comment,2,1,1,0.185
+2026-02-01,PredictionMarkets,Economy and markets,post,19,12,3,5.656
+2026-02-01,PredictionMarkets,Economy and markets,comment,20,12,4,5.362
+2026-02-01,PredictionMarkets,NBA,comment,1,1,0,0.262
+2026-02-01,PredictionMarkets,NFL,post,3,3,0,1.538
+2026-02-01,PredictionMarkets,NFL,comment,29,14,6,6.205
+2026-02-01,PredictionMarkets,Prediction markets,post,140,61,21,27.324
+2026-02-01,PredictionMarkets,Prediction markets,comment,190,112,30,50.935
+2026-02-01,PredictionMarkets,President and elections,post,3,1,0,0.402
+2026-02-01,PredictionMarkets,President and elections,comment,13,6,6,1.418
+2026-02-01,PredictionMarkets,Sports betting,post,4,2,1,1.21
+2026-02-01,PredictionMarkets,Sports betting,comment,23,18,1,11.609
+2026-03-01,Kalshi,All items,post,2307,1038,465,375.026
+2026-03-01,Kalshi,All items,comment,12264,5538,2894,1607.476
+2026-03-01,Kalshi,Bitcoin and crypto,post,50,24,12,6.426
+2026-03-01,Kalshi,Bitcoin and crypto,comment,382,211,68,85.394
+2026-03-01,Kalshi,College football,post,2,1,1,0.061
+2026-03-01,Kalshi,College football,comment,27,10,9,2.407
+2026-03-01,Kalshi,Congress,post,5,5,0,3.33
+2026-03-01,Kalshi,Congress,comment,42,19,12,7.472
+2026-03-01,Kalshi,Economy and markets,post,27,21,5,11.3
+2026-03-01,Kalshi,Economy and markets,comment,150,79,44,30.223
+2026-03-01,Kalshi,MLB,post,24,18,3,10.106
+2026-03-01,Kalshi,MLB,comment,111,52,26,12.09
+2026-03-01,Kalshi,NBA,post,155,87,33,40.478
+2026-03-01,Kalshi,NBA,comment,1531,762,333,282.502
+2026-03-01,Kalshi,NFL,post,12,8,0,6.111
+2026-03-01,Kalshi,NFL,comment,83,43,19,19.202
+2026-03-01,Kalshi,Prediction markets,post,2307,1038,465,375.026
+2026-03-01,Kalshi,Prediction markets,comment,12264,5538,2894,1607.476
+2026-03-01,Kalshi,President and elections,post,46,32,5,17.801
+2026-03-01,Kalshi,President and elections,comment,243,115,64,34.023
+2026-03-01,Kalshi,Sports betting,post,168,96,37,45.117
+2026-03-01,Kalshi,Sports betting,comment,1706,905,430,313.824
+2026-03-01,Polymarket,All items,post,785,420,235,133.301
+2026-03-01,Polymarket,All items,comment,960,582,182,202.086
+2026-03-01,Polymarket,Bitcoin and crypto,post,58,36,16,19.126
+2026-03-01,Polymarket,Bitcoin and crypto,comment,104,53,28,18.228
+2026-03-01,Polymarket,College football,post,3,3,0,2.125
+2026-03-01,Polymarket,College football,comment,2,1,1,-0.581
+2026-03-01,Polymarket,Congress,post,22,13,8,3.118
+2026-03-01,Polymarket,Congress,comment,12,6,6,0.141
+2026-03-01,Polymarket,Economy and markets,post,57,24,31,-3.836
+2026-03-01,Polymarket,Economy and markets,comment,58,27,23,2.296
+2026-03-01,Polymarket,MLB,post,4,4,0,2.51
+2026-03-01,Polymarket,MLB,comment,9,6,0,3.702
+2026-03-01,Polymarket,NBA,post,10,7,2,3.762
+2026-03-01,Polymarket,NBA,comment,24,15,6,6.062
+2026-03-01,Polymarket,NFL,post,13,10,1,6.641
+2026-03-01,Polymarket,NFL,comment,17,12,4,5.605
+2026-03-01,Polymarket,Prediction markets,post,785,420,235,133.301
+2026-03-01,Polymarket,Prediction markets,comment,960,582,182,202.086
+2026-03-01,Polymarket,President and elections,post,173,92,68,17.504
+2026-03-01,Polymarket,President and elections,comment,138,65,43,13.27
+2026-03-01,Polymarket,Sports betting,post,59,37,16,17.695
+2026-03-01,Polymarket,Sports betting,comment,129,77,35,28.475
+2026-03-01,PredictionMarkets,All items,post,248,110,48,45.717
+2026-03-01,PredictionMarkets,All items,comment,592,365,132,163.184
+2026-03-01,PredictionMarkets,Bitcoin and crypto,post,10,6,4,1.886
+2026-03-01,PredictionMarkets,Bitcoin and crypto,comment,56,39,10,16.423
+2026-03-01,PredictionMarkets,College football,comment,5,1,4,-1.598
+2026-03-01,PredictionMarkets,Congress,comment,1,1,0,0.972
+2026-03-01,PredictionMarkets,Economy and markets,post,17,14,2,9.487
+2026-03-01,PredictionMarkets,Economy and markets,comment,50,38,7,23.25
+2026-03-01,PredictionMarkets,MLB,post,2,2,0,1.799
+2026-03-01,PredictionMarkets,MLB,comment,11,4,0,2.034
+2026-03-01,PredictionMarkets,NBA,post,3,2,1,1.188
+2026-03-01,PredictionMarkets,NBA,comment,14,10,4,4.541
+2026-03-01,PredictionMarkets,NFL,post,7,5,0,2.848
+2026-03-01,PredictionMarkets,NFL,comment,6,4,2,2.299
+2026-03-01,PredictionMarkets,Prediction markets,post,248,110,48,45.717
+2026-03-01,PredictionMarkets,Prediction markets,comment,592,365,132,163.184
+2026-03-01,PredictionMarkets,President and elections,post,14,8,3,3.528
+2026-03-01,PredictionMarkets,President and elections,comment,47,31,8,16.791
+2026-03-01,PredictionMarkets,Sports betting,post,24,14,5,8.108
+2026-03-01,PredictionMarkets,Sports betting,comment,117,72,29,34.625
+2026-04-01,Kalshi,All items,post,1320,538,263,183.365
+2026-04-01,Kalshi,All items,comment,5581,2733,1183,943.617
+2026-04-01,Kalshi,Bitcoin and crypto,post,20,10,2,3.736
+2026-04-01,Kalshi,Bitcoin and crypto,comment,126,56,34,15.062
+2026-04-01,Kalshi,College football,post,1,0,0,0.0
+2026-04-01,Kalshi,College football,comment,8,6,1,3.627
+2026-04-01,Kalshi,Congress,post,5,2,1,1.231
+2026-04-01,Kalshi,Congress,comment,67,38,12,14.128
+2026-04-01,Kalshi,Economy and markets,post,20,12,6,5.828
+2026-04-01,Kalshi,Economy and markets,comment,135,75,30,26.065
+2026-04-01,Kalshi,MLB,post,31,13,10,2.926
+2026-04-01,Kalshi,MLB,comment,234,126,47,51.62
+2026-04-01,Kalshi,NBA,post,71,37,21,16.188
+2026-04-01,Kalshi,NBA,comment,606,306,147,95.816
+2026-04-01,Kalshi,NFL,post,13,4,0,3.242
+2026-04-01,Kalshi,NFL,comment,62,29,8,14.812
+2026-04-01,Kalshi,Prediction markets,post,1320,538,263,183.365
+2026-04-01,Kalshi,Prediction markets,comment,5581,2733,1183,943.617
+2026-04-01,Kalshi,President and elections,post,43,18,12,7.054
+2026-04-01,Kalshi,President and elections,comment,254,137,53,46.537
+2026-04-01,Kalshi,Sports betting,post,103,53,22,22.34
+2026-04-01,Kalshi,Sports betting,comment,988,538,233,186.061
+2026-04-01,Polymarket,All items,post,1112,554,275,194.638
+2026-04-01,Polymarket,All items,comment,3032,1709,678,652.924
+2026-04-01,Polymarket,Bitcoin and crypto,post,90,50,18,19.499
+2026-04-01,Polymarket,Bitcoin and crypto,comment,328,187,83,75.15
+2026-04-01,Polymarket,College football,post,6,3,2,1.341
+2026-04-01,Polymarket,College football,comment,32,15,8,6.818
+2026-04-01,Polymarket,Congress,post,17,11,5,4.156
+2026-04-01,Polymarket,Congress,comment,55,34,14,12.49
+2026-04-01,Polymarket,Economy and markets,post,44,19,20,2.296
+2026-04-01,Polymarket,Economy and markets,comment,149,77,52,18.813
+2026-04-01,Polymarket,MLB,post,11,9,2,4.845
+2026-04-01,Polymarket,MLB,comment,29,19,5,9.27
+2026-04-01,Polymarket,NBA,post,28,20,7,10.782
+2026-04-01,Polymarket,NBA,comment,93,69,17,35.365
+2026-04-01,Polymarket,NFL,post,4,3,1,2.072
+2026-04-01,Polymarket,NFL,comment,10,9,1,6.389
+2026-04-01,Polymarket,Prediction markets,post,1112,554,275,194.638
+2026-04-01,Polymarket,Prediction markets,comment,3032,1709,678,652.924
+2026-04-01,Polymarket,President and elections,post,169,77,57,14.105
+2026-04-01,Polymarket,President and elections,comment,547,279,163,75.552
+2026-04-01,Polymarket,Sports betting,post,54,36,17,14.511
+2026-04-01,Polymarket,Sports betting,comment,269,172,57,80.315
+2026-04-01,PredictionMarkets,All items,post,265,146,57,67.34
+2026-04-01,PredictionMarkets,All items,comment,748,460,137,211.547
+2026-04-01,PredictionMarkets,Bitcoin and crypto,post,23,15,6,8.018
+2026-04-01,PredictionMarkets,Bitcoin and crypto,comment,161,106,30,53.214
+2026-04-01,PredictionMarkets,College football,comment,2,2,0,1.773
+2026-04-01,PredictionMarkets,Congress,comment,2,2,0,0.74
+2026-04-01,PredictionMarkets,Economy and markets,post,25,18,5,11.137
+2026-04-01,PredictionMarkets,Economy and markets,comment,53,35,9,15.06
+2026-04-01,PredictionMarkets,MLB,post,11,9,2,6.226
+2026-04-01,PredictionMarkets,MLB,comment,39,24,3,13.832
+2026-04-01,PredictionMarkets,NBA,post,12,10,2,7.458
+2026-04-01,PredictionMarkets,NBA,comment,67,45,9,22.43
+2026-04-01,PredictionMarkets,NFL,comment,4,4,0,1.919
+2026-04-01,PredictionMarkets,Prediction markets,post,265,146,57,67.34
+2026-04-01,PredictionMarkets,Prediction markets,comment,748,460,137,211.547
+2026-04-01,PredictionMarkets,President and elections,post,20,13,5,5.329
+2026-04-01,PredictionMarkets,President and elections,comment,119,70,28,27.985
+2026-04-01,PredictionMarkets,Sports betting,post,20,15,3,9.855
+2026-04-01,PredictionMarkets,Sports betting,comment,77,55,12,26.33
+2026-05-01,Kalshi,All items,post,932,405,164,162.274
+2026-05-01,Kalshi,All items,comment,3298,1595,685,563.621
+2026-05-01,Kalshi,Bitcoin and crypto,post,27,11,6,3.665
+2026-05-01,Kalshi,Bitcoin and crypto,comment,186,87,36,33.118
+2026-05-01,Kalshi,College football,comment,1,1,0,0.964
+2026-05-01,Kalshi,Congress,comment,3,1,1,0.369
+2026-05-01,Kalshi,Economy and markets,post,5,1,0,0.542
+2026-05-01,Kalshi,Economy and markets,comment,31,18,10,6.161
+2026-05-01,Kalshi,MLB,post,56,25,12,8.926
+2026-05-01,Kalshi,MLB,comment,240,107,43,43.161
+2026-05-01,Kalshi,NBA,post,66,30,16,11.146
+2026-05-01,Kalshi,NBA,comment,290,138,65,52.832
+2026-05-01,Kalshi,NFL,post,1,1,0,0.847
+2026-05-01,Kalshi,NFL,comment,16,9,2,4.642
+2026-05-01,Kalshi,Prediction markets,post,932,405,164,162.274
+2026-05-01,Kalshi,Prediction markets,comment,3298,1595,685,563.621
+2026-05-01,Kalshi,President and elections,post,23,11,4,5.666
+2026-05-01,Kalshi,President and elections,comment,101,53,24,16.174
+2026-05-01,Kalshi,Sports betting,post,73,39,17,15.078
+2026-05-01,Kalshi,Sports betting,comment,602,313,162,104.186
+2026-05-01,Polymarket,All items,post,1202,624,265,267.798
+2026-05-01,Polymarket,All items,comment,2894,1609,619,630.574
+2026-05-01,Polymarket,Bitcoin and crypto,post,99,54,21,22.332
+2026-05-01,Polymarket,Bitcoin and crypto,comment,306,164,60,64.628
+2026-05-01,Polymarket,College football,post,4,2,2,0.183
+2026-05-01,Polymarket,College football,comment,14,7,3,2.865
+2026-05-01,Polymarket,Congress,post,5,4,1,1.944
+2026-05-01,Polymarket,Congress,comment,13,10,1,4.397
+2026-05-01,Polymarket,Economy and markets,post,38,17,17,5.546
+2026-05-01,Polymarket,Economy and markets,comment,151,95,33,38.42
+2026-05-01,Polymarket,MLB,post,43,35,7,23.742
+2026-05-01,Polymarket,MLB,comment,113,66,24,27.426
+2026-05-01,Polymarket,NBA,post,56,44,9,32.404
+2026-05-01,Polymarket,NBA,comment,199,121,34,55.412
+2026-05-01,Polymarket,NFL,post,7,6,0,4.464
+2026-05-01,Polymarket,NFL,comment,22,17,3,8.214
+2026-05-01,Polymarket,Prediction markets,post,1202,624,265,267.798
+2026-05-01,Polymarket,Prediction markets,comment,2894,1609,619,630.574
+2026-05-01,Polymarket,President and elections,post,87,53,27,21.871
+2026-05-01,Polymarket,President and elections,comment,352,196,86,75.734
+2026-05-01,Polymarket,Sports betting,post,56,44,7,29.876
+2026-05-01,Polymarket,Sports betting,comment,317,183,82,75.003
+2026-05-01,PredictionMarkets,All items,post,344,184,52,96.478
+2026-05-01,PredictionMarkets,All items,comment,1033,625,179,305.864
+2026-05-01,PredictionMarkets,Bitcoin and crypto,post,19,9,4,3.771
+2026-05-01,PredictionMarkets,Bitcoin and crypto,comment,137,81,30,42.319
+2026-05-01,PredictionMarkets,College football,comment,4,3,1,1.423
+2026-05-01,PredictionMarkets,Congress,comment,5,2,2,-0.354
+2026-05-01,PredictionMarkets,Economy and markets,post,20,15,3,9.176
+2026-05-01,PredictionMarkets,Economy and markets,comment,87,64,14,32.953
+2026-05-01,PredictionMarkets,MLB,post,20,17,1,13.463
+2026-05-01,PredictionMarkets,MLB,comment,46,20,3,13.242
+2026-05-01,PredictionMarkets,NBA,post,15,12,3,8.925
+2026-05-01,PredictionMarkets,NBA,comment,144,47,43,3.021
+2026-05-01,PredictionMarkets,NFL,post,3,1,2,-0.531
+2026-05-01,PredictionMarkets,NFL,comment,18,13,1,8.871
+2026-05-01,PredictionMarkets,Prediction markets,post,344,184,52,96.478
+2026-05-01,PredictionMarkets,Prediction markets,comment,1033,625,179,305.864
+2026-05-01,PredictionMarkets,President and elections,post,28,12,10,4.121
+2026-05-01,PredictionMarkets,President and elections,comment,123,63,34,19.512
+2026-05-01,PredictionMarkets,Sports betting,post,28,18,2,11.409
+2026-05-01,PredictionMarkets,Sports betting,comment,162,123,19,67.455
+2026-06-01,Kalshi,All items,post,1153,515,175,217.55
+2026-06-01,Kalshi,All items,comment,4661,2269,1047,767.258
+2026-06-01,Kalshi,Bitcoin and crypto,post,29,19,4,11.353
+2026-06-01,Kalshi,Bitcoin and crypto,comment,256,133,57,47.586
+2026-06-01,Kalshi,College football,post,2,2,0,1.121
+2026-06-01,Kalshi,College football,comment,19,11,2,6.004
+2026-06-01,Kalshi,Congress,comment,5,3,0,1.819
+2026-06-01,Kalshi,Economy and markets,post,10,7,0,5.167
+2026-06-01,Kalshi,Economy and markets,comment,34,18,8,5.418
+2026-06-01,Kalshi,MLB,post,17,10,3,5.087
+2026-06-01,Kalshi,MLB,comment,131,75,28,25.07
+2026-06-01,Kalshi,NBA,post,26,13,4,6.793
+2026-06-01,Kalshi,NBA,comment,226,116,40,46.43
+2026-06-01,Kalshi,NFL,post,1,1,0,0.599
+2026-06-01,Kalshi,NFL,comment,27,19,4,10.968
+2026-06-01,Kalshi,Prediction markets,post,1153,515,175,217.55
+2026-06-01,Kalshi,Prediction markets,comment,4661,2269,1047,767.258
+2026-06-01,Kalshi,President and elections,post,20,7,6,2.416
+2026-06-01,Kalshi,President and elections,comment,78,45,18,16.259
+2026-06-01,Kalshi,Sports betting,post,82,51,9,30.084
+2026-06-01,Kalshi,Sports betting,comment,696,376,160,142.011
+2026-06-01,Polymarket,All items,post,1112,593,265,253.905
+2026-06-01,Polymarket,All items,comment,2545,1219,638,386.339
+2026-06-01,Polymarket,Bitcoin and crypto,post,47,23,18,6.005
+2026-06-01,Polymarket,Bitcoin and crypto,comment,209,112,58,40.447
+2026-06-01,Polymarket,College football,post,3,1,2,-0.041
+2026-06-01,Polymarket,College football,comment,10,5,2,2.845
+2026-06-01,Polymarket,Congress,post,7,5,2,2.954
+2026-06-01,Polymarket,Congress,comment,12,5,3,0.886
+2026-06-01,Polymarket,Economy and markets,post,31,19,10,7.031
+2026-06-01,Polymarket,Economy and markets,comment,63,25,25,2.504
+2026-06-01,Polymarket,MLB,post,59,40,14,24.336
+2026-06-01,Polymarket,MLB,comment,132,59,40,16.275
+2026-06-01,Polymarket,NBA,post,33,27,4,18.763
+2026-06-01,Polymarket,NBA,comment,91,43,17,16.32
+2026-06-01,Polymarket,NFL,post,6,5,0,4.469
+2026-06-01,Polymarket,NFL,comment,4,3,1,2.024
+2026-06-01,Polymarket,Prediction markets,post,1112,593,265,253.905
+2026-06-01,Polymarket,Prediction markets,comment,2545,1219,638,386.339
+2026-06-01,Polymarket,President and elections,post,67,46,16,26.388
+2026-06-01,Polymarket,President and elections,comment,218,116,59,33.137
+2026-06-01,Polymarket,Sports betting,post,55,39,11,22.234
+2026-06-01,Polymarket,Sports betting,comment,228,141,51,59.172
+2026-06-01,PredictionMarkets,All items,post,524,273,82,140.107
+2026-06-01,PredictionMarkets,All items,comment,1009,622,202,295.491
+2026-06-01,PredictionMarkets,Bitcoin and crypto,post,33,18,8,8.249
+2026-06-01,PredictionMarkets,Bitcoin and crypto,comment,141,83,38,32.615
+2026-06-01,PredictionMarkets,College football,comment,1,1,0,0.727
+2026-06-01,PredictionMarkets,Congress,post,2,1,1,0.294
+2026-06-01,PredictionMarkets,Congress,comment,8,4,2,0.926
+2026-06-01,PredictionMarkets,Economy and markets,post,33,23,5,15.747
+2026-06-01,PredictionMarkets,Economy and markets,comment,61,49,9,31.655
+2026-06-01,PredictionMarkets,MLB,post,17,15,2,10.14
+2026-06-01,PredictionMarkets,MLB,comment,19,8,2,4.354
+2026-06-01,PredictionMarkets,NBA,post,16,15,1,9.76
+2026-06-01,PredictionMarkets,NBA,comment,46,28,9,13.99
+2026-06-01,PredictionMarkets,NFL,post,3,3,0,1.939
+2026-06-01,PredictionMarkets,NFL,comment,7,5,0,3.881
+2026-06-01,PredictionMarkets,Prediction markets,post,524,273,82,140.107
+2026-06-01,PredictionMarkets,Prediction markets,comment,1009,622,202,295.491
+2026-06-01,PredictionMarkets,President and elections,post,18,13,3,8.446
+2026-06-01,PredictionMarkets,President and elections,comment,93,65,17,33.683
+2026-06-01,PredictionMarkets,Sports betting,post,57,32,8,19.631
+2026-06-01,PredictionMarkets,Sports betting,comment,223,163,39,91.04
+2026-07-01,Kalshi,All items,post,1338,601,264,213.09
+2026-07-01,Kalshi,All items,comment,8618,4139,1921,1369.591
+2026-07-01,Kalshi,Bitcoin and crypto,post,82,48,15,22.445
+2026-07-01,Kalshi,Bitcoin and crypto,comment,875,453,201,164.37
+2026-07-01,Kalshi,College football,post,5,1,0,0.273
+2026-07-01,Kalshi,College football,comment,20,7,5,1.393
+2026-07-01,Kalshi,Congress,post,2,1,1,0.077
+2026-07-01,Kalshi,Congress,comment,23,14,3,8.1
+2026-07-01,Kalshi,Economy and markets,post,14,12,2,8.869
+2026-07-01,Kalshi,Economy and markets,comment,185,114,34,52.193
+2026-07-01,Kalshi,MLB,post,24,10,7,2.534
+2026-07-01,Kalshi,MLB,comment,133,64,27,20.181
+2026-07-01,Kalshi,NBA,post,5,5,0,2.847
+2026-07-01,Kalshi,NBA,comment,36,20,10,6.196
+2026-07-01,Kalshi,NFL,post,3,3,0,1.6
+2026-07-01,Kalshi,NFL,comment,37,24,11,9.132
+2026-07-01,Kalshi,Prediction markets,post,1338,601,264,213.09
+2026-07-01,Kalshi,Prediction markets,comment,8618,4139,1921,1369.591
+2026-07-01,Kalshi,President and elections,post,22,12,6,5.856
+2026-07-01,Kalshi,President and elections,comment,176,97,49,26.832
+2026-07-01,Kalshi,Sports betting,post,94,51,22,23.321
+2026-07-01,Kalshi,Sports betting,comment,1122,592,252,229.877
+2026-07-01,Polymarket,All items,post,941,533,202,244.737
+2026-07-01,Polymarket,All items,comment,2309,1065,557,327.759
+2026-07-01,Polymarket,Bitcoin and crypto,post,51,30,9,16.304
+2026-07-01,Polymarket,Bitcoin and crypto,comment,208,105,54,34.005
+2026-07-01,Polymarket,College football,post,1,1,0,0.911
+2026-07-01,Polymarket,College football,comment,6,1,4,-1.685
+2026-07-01,Polymarket,Congress,post,14,10,3,5.857
+2026-07-01,Polymarket,Congress,comment,21,8,7,1.731
+2026-07-01,Polymarket,Economy and markets,post,47,30,15,12.145
+2026-07-01,Polymarket,Economy and markets,comment,131,69,24,24.86
+2026-07-01,Polymarket,MLB,post,25,21,3,15.317
+2026-07-01,Polymarket,MLB,comment,37,8,11,0.404
+2026-07-01,Polymarket,NBA,post,9,5,0,2.885
+2026-07-01,Polymarket,NBA,comment,25,15,4,7.111
+2026-07-01,Polymarket,NFL,post,3,3,0,1.713
+2026-07-01,Polymarket,NFL,comment,6,1,2,-0.183
+2026-07-01,Polymarket,Prediction markets,post,941,533,202,244.737
+2026-07-01,Polymarket,Prediction markets,comment,2309,1065,557,327.759
+2026-07-01,Polymarket,President and elections,post,83,54,21,24.794
+2026-07-01,Polymarket,President and elections,comment,181,86,38,31.019
+2026-07-01,Polymarket,Sports betting,post,44,27,11,11.651
+2026-07-01,Polymarket,Sports betting,comment,187,95,49,33.522
+2026-07-01,PredictionMarkets,All items,post,409,196,90,82.607
+2026-07-01,PredictionMarkets,All items,comment,866,497,178,200.248
+2026-07-01,PredictionMarkets,Bitcoin and crypto,post,34,21,5,12.884
+2026-07-01,PredictionMarkets,Bitcoin and crypto,comment,107,58,26,18.452
+2026-07-01,PredictionMarkets,College football,post,2,0,1,-0.402
+2026-07-01,PredictionMarkets,College football,comment,1,0,0,0.0
+2026-07-01,PredictionMarkets,Congress,post,2,1,1,0.509
+2026-07-01,PredictionMarkets,Congress,comment,11,9,1,4.509
+2026-07-01,PredictionMarkets,Economy and markets,post,26,19,4,9.894
+2026-07-01,PredictionMarkets,Economy and markets,comment,75,44,18,16.415
+2026-07-01,PredictionMarkets,MLB,post,2,2,0,0.934
+2026-07-01,PredictionMarkets,MLB,comment,17,8,4,3.612
+2026-07-01,PredictionMarkets,NBA,post,3,1,1,-0.038
+2026-07-01,PredictionMarkets,NBA,comment,11,7,3,4.073
+2026-07-01,PredictionMarkets,NFL,post,2,1,0,0.965
+2026-07-01,PredictionMarkets,NFL,comment,5,2,2,-0.142
+2026-07-01,PredictionMarkets,Prediction markets,post,409,196,90,82.607
+2026-07-01,PredictionMarkets,Prediction markets,comment,866,497,178,200.248
+2026-07-01,PredictionMarkets,President and elections,post,13,9,3,4.685
+2026-07-01,PredictionMarkets,President and elections,comment,97,61,27,21.888
+2026-07-01,PredictionMarkets,Sports betting,post,50,38,6,22.315
+2026-07-01,PredictionMarkets,Sports betting,comment,165,97,36,42.088
+2026-08-01,Kalshi,All items,post,788,353,190,125.251
+2026-08-01,Kalshi,All items,comment,4903,2311,1224,644.812
+2026-08-01,Kalshi,Bitcoin and crypto,post,53,36,8,19.077
+2026-08-01,Kalshi,Bitcoin and crypto,comment,679,357,134,139.963
+2026-08-01,Kalshi,College football,post,2,2,0,1.758
+2026-08-01,Kalshi,College football,comment,23,15,2,9.315
+2026-08-01,Kalshi,Congress,post,2,2,0,1.69
+2026-08-01,Kalshi,Congress,comment,42,19,14,2.07
+2026-08-01,Kalshi,Economy and markets,post,12,5,6,0.762
+2026-08-01,Kalshi,Economy and markets,comment,106,62,28,20.197
+2026-08-01,Kalshi,MLB,post,31,16,10,7.377
+2026-08-01,Kalshi,MLB,comment,276,142,61,51.434
+2026-08-01,Kalshi,NBA,post,1,1,0,0.791
+2026-08-01,Kalshi,NBA,comment,16,10,4,3.6
+2026-08-01,Kalshi,NFL,post,8,5,2,2.848
+2026-08-01,Kalshi,NFL,comment,81,49,16,20.786
+2026-08-01,Kalshi,Prediction markets,post,788,353,190,125.251
+2026-08-01,Kalshi,Prediction markets,comment,4903,2311,1224,644.812
+2026-08-01,Kalshi,President and elections,post,13,8,4,2.42
+2026-08-01,Kalshi,President and elections,comment,126,52,47,-1.546
+2026-08-01,Kalshi,Sports betting,post,51,29,17,12.369
+2026-08-01,Kalshi,Sports betting,comment,673,339,184,112.399
+2026-08-01,Polymarket,All items,post,664,383,131,191.88
+2026-08-01,Polymarket,All items,comment,1287,684,279,253.125
+2026-08-01,Polymarket,Bitcoin and crypto,post,50,29,13,14.172
+2026-08-01,Polymarket,Bitcoin and crypto,comment,143,86,34,31.273
+2026-08-01,Polymarket,College football,post,1,1,0,0.834
+2026-08-01,Polymarket,College football,comment,2,1,0,0.44
+2026-08-01,Polymarket,Congress,post,15,12,2,8.515
+2026-08-01,Polymarket,Congress,comment,21,11,4,3.657
+2026-08-01,Polymarket,Economy and markets,post,29,20,8,9.517
+2026-08-01,Polymarket,Economy and markets,comment,54,30,14,9.614
+2026-08-01,Polymarket,MLB,post,32,26,4,17.738
+2026-08-01,Polymarket,MLB,comment,58,32,13,13.944
+2026-08-01,Polymarket,NBA,comment,2,2,0,1.184
+2026-08-01,Polymarket,NFL,post,3,2,1,0.7
+2026-08-01,Polymarket,NFL,comment,4,1,2,0.227
+2026-08-01,Polymarket,Prediction markets,post,664,383,131,191.88
+2026-08-01,Polymarket,Prediction markets,comment,1287,684,279,253.125
+2026-08-01,Polymarket,President and elections,post,74,54,11,33.916
+2026-08-01,Polymarket,President and elections,comment,122,66,27,23.895
+2026-08-01,Polymarket,Sports betting,post,24,20,3,12.818
+2026-08-01,Polymarket,Sports betting,comment,125,77,30,35.77
+2026-08-01,PredictionMarkets,All items,post,336,156,80,55.84
+2026-08-01,PredictionMarkets,All items,comment,1149,602,278,202.903
+2026-08-01,PredictionMarkets,Bitcoin and crypto,post,30,11,13,0.765
+2026-08-01,PredictionMarkets,Bitcoin and crypto,comment,395,202,87,66.533
+2026-08-01,PredictionMarkets,College football,post,2,0,1,-0.25
+2026-08-01,PredictionMarkets,College football,comment,10,3,2,0.608
+2026-08-01,PredictionMarkets,Congress,comment,5,2,2,0.241
+2026-08-01,PredictionMarkets,Economy and markets,post,26,17,6,9.375
+2026-08-01,PredictionMarkets,Economy and markets,comment,80,36,29,4.693
+2026-08-01,PredictionMarkets,MLB,post,5,3,2,1.294
+2026-08-01,PredictionMarkets,MLB,comment,19,12,5,3.265
+2026-08-01,PredictionMarkets,NBA,post,2,2,0,1.416
+2026-08-01,PredictionMarkets,NBA,comment,10,4,4,-0.775
+2026-08-01,PredictionMarkets,NFL,post,3,2,0,1.269
+2026-08-01,PredictionMarkets,NFL,comment,8,5,3,1.723
+2026-08-01,PredictionMarkets,Prediction markets,post,336,156,80,55.84
+2026-08-01,PredictionMarkets,Prediction markets,comment,1149,602,278,202.903
+2026-08-01,PredictionMarkets,President and elections,post,13,6,3,3.043
+2026-08-01,PredictionMarkets,President and elections,comment,65,32,19,9.68
+2026-08-01,PredictionMarkets,Sports betting,post,33,20,2,12.284
+2026-08-01,PredictionMarkets,Sports betting,comment,166,102,37,42.505
+2026-09-01,Kalshi,All items,post,692,284,180,73.413
+2026-09-01,Kalshi,All items,comment,3346,1522,817,420.228
+2026-09-01,Kalshi,Bitcoin and crypto,post,32,12,14,-0.053
+2026-09-01,Kalshi,Bitcoin and crypto,comment,316,177,68,69.715
+2026-09-01,Kalshi,College football,post,9,5,2,1.834
+2026-09-01,Kalshi,College football,comment,29,12,6,2.035
+2026-09-01,Kalshi,Congress,post,1,0,1,-0.74
+2026-09-01,Kalshi,Congress,comment,9,6,1,3.585
+2026-09-01,Kalshi,Economy and markets,post,14,5,5,0.676
+2026-09-01,Kalshi,Economy and markets,comment,48,25,12,9.385
+2026-09-01,Kalshi,MLB,post,11,6,2,3.832
+2026-09-01,Kalshi,MLB,comment,139,71,36,21.798
+2026-09-01,Kalshi,NBA,post,1,1,0,0.273
+2026-09-01,Kalshi,NBA,comment,5,4,1,1.845
+2026-09-01,Kalshi,NFL,post,28,19,1,12.545
+2026-09-01,Kalshi,NFL,comment,231,113,51,38.209
+2026-09-01,Kalshi,Prediction markets,post,692,284,180,73.413
+2026-09-01,Kalshi,Prediction markets,comment,3346,1522,817,420.228
+2026-09-01,Kalshi,President and elections,post,11,6,3,3.14
+2026-09-01,Kalshi,President and elections,comment,67,32,21,8.367
+2026-09-01,Kalshi,Sports betting,post,39,27,6,14.151
+2026-09-01,Kalshi,Sports betting,comment,544,281,142,79.331
+2026-09-01,Polymarket,All items,post,889,496,162,228.846
+2026-09-01,Polymarket,All items,comment,1544,715,362,216.91
+2026-09-01,Polymarket,Bitcoin and crypto,post,36,23,8,9.45
+2026-09-01,Polymarket,Bitcoin and crypto,comment,96,38,32,5.464
+2026-09-01,Polymarket,College football,post,5,4,0,3.074
+2026-09-01,Polymarket,College football,comment,18,12,3,4.665
+2026-09-01,Polymarket,Congress,post,12,9,3,3.851
+2026-09-01,Polymarket,Congress,comment,20,10,4,4.042
+2026-09-01,Polymarket,Economy and markets,post,36,30,2,18.753
+2026-09-01,Polymarket,Economy and markets,comment,44,26,12,7.66
+2026-09-01,Polymarket,MLB,post,24,20,1,14.111
+2026-09-01,Polymarket,MLB,comment,53,31,10,15.337
+2026-09-01,Polymarket,NBA,post,2,1,0,0.985
+2026-09-01,Polymarket,NBA,comment,5,2,0,0.751
+2026-09-01,Polymarket,NFL,post,19,14,3,10.048
+2026-09-01,Polymarket,NFL,comment,77,35,18,14.592
+2026-09-01,Polymarket,Prediction markets,post,889,496,162,228.846
+2026-09-01,Polymarket,Prediction markets,comment,1544,715,362,216.91
+2026-09-01,Polymarket,President and elections,post,74,57,12,31.734
+2026-09-01,Polymarket,President and elections,comment,134,74,33,26.109
+2026-09-01,Polymarket,Sports betting,post,17,11,4,3.958
+2026-09-01,Polymarket,Sports betting,comment,100,52,23,20.41
+2026-09-01,PredictionMarkets,All items,post,472,236,81,97.971
+2026-09-01,PredictionMarkets,All items,comment,1837,916,423,308.524
+2026-09-01,PredictionMarkets,Bitcoin and crypto,post,40,22,12,5.892
+2026-09-01,PredictionMarkets,Bitcoin and crypto,comment,658,297,170,86.611
+2026-09-01,PredictionMarkets,College football,post,4,1,0,0.649
+2026-09-01,PredictionMarkets,College football,comment,24,16,6,8.311
+2026-09-01,PredictionMarkets,Congress,post,1,0,0,0.0
+2026-09-01,PredictionMarkets,Economy and markets,post,24,15,4,8.364
+2026-09-01,PredictionMarkets,Economy and markets,comment,330,143,87,36.373
+2026-09-01,PredictionMarkets,MLB,post,1,1,0,0.494
+2026-09-01,PredictionMarkets,MLB,comment,7,4,1,1.842
+2026-09-01,PredictionMarkets,NBA,post,1,1,0,0.659
+2026-09-01,PredictionMarkets,NBA,comment,6,5,1,3.2
+2026-09-01,PredictionMarkets,NFL,post,13,8,1,4.251
+2026-09-01,PredictionMarkets,NFL,comment,33,19,5,7.426
+2026-09-01,PredictionMarkets,Prediction markets,post,472,236,81,97.971
+2026-09-01,PredictionMarkets,Prediction markets,comment,1837,916,423,308.524
+2026-09-01,PredictionMarkets,President and elections,post,11,4,3,0.565
+2026-09-01,PredictionMarkets,President and elections,comment,35,16,9,5.614
+2026-09-01,PredictionMarkets,Sports betting,post,67,39,8,18.41
+2026-09-01,PredictionMarkets,Sports betting,comment,262,163,58,70.279
+2026-10-01,Kalshi,All items,post,707,344,160,126.595
+2026-10-01,Kalshi,All items,comment,3390,1679,857,522.085
+2026-10-01,Kalshi,Bitcoin and crypto,post,39,26,6,15.054
+2026-10-01,Kalshi,Bitcoin and crypto,comment,350,191,107,69.65
+2026-10-01,Kalshi,College football,post,5,2,2,1.025
+2026-10-01,Kalshi,College football,comment,64,40,17,14.573
+2026-10-01,Kalshi,Congress,post,2,1,0,0.977
+2026-10-01,Kalshi,Congress,comment,29,20,5,10.41
+2026-10-01,Kalshi,Economy and markets,post,10,7,3,2.802
+2026-10-01,Kalshi,Economy and markets,comment,155,97,34,36.392
+2026-10-01,Kalshi,MLB,post,10,8,2,2.413
+2026-10-01,Kalshi,MLB,comment,66,30,25,6.03
+2026-10-01,Kalshi,NBA,post,17,9,5,2.165
+2026-10-01,Kalshi,NBA,comment,97,48,25,11.356
+2026-10-01,Kalshi,NFL,post,36,21,11,10.043
+2026-10-01,Kalshi,NFL,comment,260,142,49,57.611
+2026-10-01,Kalshi,Prediction markets,post,707,344,160,126.595
+2026-10-01,Kalshi,Prediction markets,comment,3390,1679,857,522.085
+2026-10-01,Kalshi,President and elections,post,21,12,3,7.227
+2026-10-01,Kalshi,President and elections,comment,132,70,32,29.202
+2026-10-01,Kalshi,Sports betting,post,62,37,17,19.412
+2026-10-01,Kalshi,Sports betting,comment,695,381,179,133.491
+2026-10-01,Polymarket,All items,post,591,345,100,177.167
+2026-10-01,Polymarket,All items,comment,836,461,179,166.627
+2026-10-01,Polymarket,Bitcoin and crypto,post,33,21,4,10.208
+2026-10-01,Polymarket,Bitcoin and crypto,comment,100,52,23,15.274
+2026-10-01,Polymarket,College football,post,2,1,1,0.655
+2026-10-01,Polymarket,College football,comment,2,1,0,0.541
+2026-10-01,Polymarket,Congress,post,28,24,3,16.168
+2026-10-01,Polymarket,Congress,comment,37,21,12,6.878
+2026-10-01,Polymarket,Economy and markets,post,35,24,8,9.952
+2026-10-01,Polymarket,Economy and markets,comment,45,25,10,10.199
+2026-10-01,Polymarket,MLB,post,4,3,0,2.768
+2026-10-01,Polymarket,MLB,comment,2,2,0,0.915
+2026-10-01,Polymarket,NBA,post,4,4,0,2.708
+2026-10-01,Polymarket,NBA,comment,9,4,4,-0.288
+2026-10-01,Polymarket,NFL,post,14,8,3,4.269
+2026-10-01,Polymarket,NFL,comment,23,12,8,1.891
+2026-10-01,Polymarket,Prediction markets,post,591,345,100,177.167
+2026-10-01,Polymarket,Prediction markets,comment,836,461,179,166.627
+2026-10-01,Polymarket,President and elections,post,117,91,23,52.778
+2026-10-01,Polymarket,President and elections,comment,190,114,47,42.815
+2026-10-01,Polymarket,Sports betting,post,23,17,5,8.065
+2026-10-01,Polymarket,Sports betting,comment,66,38,16,11.498
+2026-10-01,PredictionMarkets,All items,post,507,257,69,124.475
+2026-10-01,PredictionMarkets,All items,comment,1060,615,223,268.427
+2026-10-01,PredictionMarkets,Bitcoin and crypto,post,38,22,8,11.562
+2026-10-01,PredictionMarkets,Bitcoin and crypto,comment,286,181,52,91.439
+2026-10-01,PredictionMarkets,College football,post,6,4,1,2.526
+2026-10-01,PredictionMarkets,College football,comment,4,4,0,2.448
+2026-10-01,PredictionMarkets,Congress,post,4,4,0,2.98
+2026-10-01,PredictionMarkets,Congress,comment,3,2,0,1.542
+2026-10-01,PredictionMarkets,Economy and markets,post,15,8,3,2.986
+2026-10-01,PredictionMarkets,Economy and markets,comment,87,64,14,37.927
+2026-10-01,PredictionMarkets,MLB,post,6,4,1,2.084
+2026-10-01,PredictionMarkets,MLB,comment,9,5,2,2.289
+2026-10-01,PredictionMarkets,NBA,post,19,10,1,4.652
+2026-10-01,PredictionMarkets,NBA,comment,9,8,1,4.584
+2026-10-01,PredictionMarkets,NFL,post,39,27,6,14.984
+2026-10-01,PredictionMarkets,NFL,comment,116,69,27,29.188
+2026-10-01,PredictionMarkets,Prediction markets,post,507,257,69,124.475
+2026-10-01,PredictionMarkets,Prediction markets,comment,1060,615,223,268.427
+2026-10-01,PredictionMarkets,President and elections,post,27,19,2,9.568
+2026-10-01,PredictionMarkets,President and elections,comment,57,36,9,18.08
+2026-10-01,PredictionMarkets,Sports betting,post,70,39,8,22.917
+2026-10-01,PredictionMarkets,Sports betting,comment,203,127,44,57.53
+2026-11-01,Kalshi,All items,post,648,279,157,88.538
+2026-11-01,Kalshi,All items,comment,2493,1206,661,372.782
+2026-11-01,Kalshi,Bitcoin and crypto,post,33,15,9,4.791
+2026-11-01,Kalshi,Bitcoin and crypto,comment,239,122,78,34.577
+2026-11-01,Kalshi,College football,post,9,6,3,2.285
+2026-11-01,Kalshi,College football,comment,27,17,7,4.313
+2026-11-01,Kalshi,Congress,post,7,3,1,1.715
+2026-11-01,Kalshi,Congress,comment,16,8,4,3.593
+2026-11-01,Kalshi,Economy and markets,post,18,13,4,6.684
+2026-11-01,Kalshi,Economy and markets,comment,101,65,20,31.11
+2026-11-01,Kalshi,MLB,post,1,1,0,0.459
+2026-11-01,Kalshi,MLB,comment,5,5,0,3.541
+2026-11-01,Kalshi,NBA,post,12,9,2,5.132
+2026-11-01,Kalshi,NBA,comment,111,51,45,4.818
+2026-11-01,Kalshi,NFL,post,29,19,8,9.141
+2026-11-01,Kalshi,NFL,comment,295,149,79,52.167
+2026-11-01,Kalshi,Prediction markets,post,648,279,157,88.538
+2026-11-01,Kalshi,Prediction markets,comment,2493,1206,661,372.782
+2026-11-01,Kalshi,President and elections,post,31,13,12,1.9
+2026-11-01,Kalshi,President and elections,comment,176,79,53,22.439
+2026-11-01,Kalshi,Sports betting,post,53,32,15,13.378
+2026-11-01,Kalshi,Sports betting,comment,428,234,119,78.342
+2026-11-01,Polymarket,All items,post,449,251,96,121.145
+2026-11-01,Polymarket,All items,comment,656,364,156,128.873
+2026-11-01,Polymarket,Bitcoin and crypto,post,41,23,13,9.97
+2026-11-01,Polymarket,Bitcoin and crypto,comment,58,31,18,7.464
+2026-11-01,Polymarket,College football,post,2,2,0,1.041
+2026-11-01,Polymarket,College football,comment,5,5,0,2.677
+2026-11-01,Polymarket,Congress,post,19,13,5,8.833
+2026-11-01,Polymarket,Congress,comment,30,14,9,5.143
+2026-11-01,Polymarket,Economy and markets,post,40,30,7,16.486
+2026-11-01,Polymarket,Economy and markets,comment,67,38,20,14.024
+2026-11-01,Polymarket,MLB,post,1,1,0,0.714
+2026-11-01,Polymarket,MLB,comment,14,7,4,2.313
+2026-11-01,Polymarket,NBA,post,7,3,4,-0.348
+2026-11-01,Polymarket,NBA,comment,16,9,2,2.846
+2026-11-01,Polymarket,NFL,post,8,6,1,3.881
+2026-11-01,Polymarket,NFL,comment,16,6,1,2.437
+2026-11-01,Polymarket,Prediction markets,post,449,251,96,121.145
+2026-11-01,Polymarket,Prediction markets,comment,656,364,156,128.873
+2026-11-01,Polymarket,President and elections,post,70,55,14,30.359
+2026-11-01,Polymarket,President and elections,comment,112,65,29,25.613
+2026-11-01,Polymarket,Sports betting,post,26,16,4,9.427
+2026-11-01,Polymarket,Sports betting,comment,90,52,17,25.225
+2026-11-01,PredictionMarkets,All items,post,549,260,101,107.596
+2026-11-01,PredictionMarkets,All items,comment,780,461,170,197.092
+2026-11-01,PredictionMarkets,Bitcoin and crypto,post,43,22,15,7.819
+2026-11-01,PredictionMarkets,Bitcoin and crypto,comment,152,103,35,48.543
+2026-11-01,PredictionMarkets,College football,post,5,0,5,-3.087
+2026-11-01,PredictionMarkets,College football,comment,8,2,1,0.442
+2026-11-01,PredictionMarkets,Congress,post,5,3,0,1.607
+2026-11-01,PredictionMarkets,Congress,comment,2,2,0,1.589
+2026-11-01,PredictionMarkets,Economy and markets,post,21,8,9,0.692
+2026-11-01,PredictionMarkets,Economy and markets,comment,67,42,18,18.659
+2026-11-01,PredictionMarkets,MLB,post,1,1,0,0.338
+2026-11-01,PredictionMarkets,MLB,comment,2,1,1,0.229
+2026-11-01,PredictionMarkets,NBA,post,8,7,0,3.741
+2026-11-01,PredictionMarkets,NBA,comment,8,4,2,1.297
+2026-11-01,PredictionMarkets,NFL,post,30,20,7,7.552
+2026-11-01,PredictionMarkets,NFL,comment,74,44,14,20.487
+2026-11-01,PredictionMarkets,Prediction markets,post,549,260,101,107.596
+2026-11-01,PredictionMarkets,Prediction markets,comment,780,461,170,197.092
+2026-11-01,PredictionMarkets,President and elections,post,32,14,8,5.345
+2026-11-01,PredictionMarkets,President and elections,comment,81,52,20,25.773
+2026-11-01,PredictionMarkets,Sports betting,post,90,57,15,27.348
+2026-11-01,PredictionMarkets,Sports betting,comment,189,113,48,38.522

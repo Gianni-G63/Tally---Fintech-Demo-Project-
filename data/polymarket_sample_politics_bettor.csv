@@ -1,0 +1,101 @@
+trade_time,ticker,market_title,side,price_cents,contracts,role,result
+2024-09-01 05:08:30,2024-presidential-election-gop-wins-by-105-154,2024 presidential election: GOP wins by 105-154,No,94.1,49.31,maker,No
+2024-09-01 06:36:02,will-a-republican-win-the-popular-vote-and-a-democrat-win-the-presidency,Will a Republican win the popular vote and a Democrat win the Presidency?,No,98.7,44.9,maker,No
+2024-09-01 06:44:44,will-kamala-harris-win-every-swing-state,Will Kamala Harris win all 6 swing states?,Yes,26.0,200.0,taker,No
+2024-09-01 06:50:49,will-brazil-unban-x-before-october,Will Brazil unban X before October?,Yes,40.0,100.0,taker,No
+2024-09-02 03:06:14,will-california-pass-sb-1047-ai-safety-bill,Will California pass SB 1047 AI safety bill?,No,46.0,251.89,taker,No
+2024-09-02 11:37:38,will-nebraskas-2nd-congressional-district-be-the-tipping-point-jurisdiction,Will Nebraska's 2nd Congressional District be the tipping point jurisdiction?,No,98.8,49.16,taker,No
+2024-09-02 12:30:05,2024-presidential-election-democrats-win-by-155-214,2024 presidential election: Democrats win by 155-214,No,94.2,50.02,maker,No
+2024-09-02 21:36:21,will-brazil-unban-x-before-october,Will Brazil unban X before October?,Yes,26.0,200.0,maker,No
+2024-09-03 22:47:04,2024-presidential-election-gop-wins-by-215,2024 presidential election: GOP wins by 215+,No,97.5,48.77,maker,No
+2024-09-04 20:05:46,will-a-democrat-win-virginia-in-the-2024-us-presidential-election,Will a Democrat win Virginia Presidential Election?,Yes,84.0,205.0,taker,Yes
+2024-09-04 20:14:00,will-biden-complete-his-term-as-president,Will Biden finish his term?,Yes,85.0,141.86,maker,Yes
+2024-09-04 20:31:36,will-a-republican-win-nevada-presidential-election,Will a Republican win Nevada Presidential Election?,Yes,52.0,720.0,taker,Yes
+2024-09-05 11:27:01,2024-presidential-election-democrats-win-by-15-34,2024 presidential election: Democrats win by 15-34,No,94.1,53.11,maker,No
+2024-09-28 11:25:35,gop-wins-popular-vote-by-4-5,GOP wins popular vote by 4-5%?,No,98.8,155.0,taker,No
+2024-09-28 11:30:13,will-texas-move-right-in-the-2024-us-presidential-election,Will Texas move right in the 2024 U.S. Presidential Election? ,No,42.0,1000.0,taker,Yes
+2024-09-28 11:51:37,gop-wins-popular-vote-by-1-2,GOP wins popular vote by 1-2%?,No,91.0,75.99,taker,Yes
+2024-09-29 05:44:06,will-a-democrat-win-new-jersey-in-the-2024-us-presidential-election,Will a Democrat win New Jersey Presidential Election?,Yes,96.8,100.0,maker,Yes
+2024-09-29 07:46:57,will-ovp-win-the-most-seats-in-the-2024-austrian-legislative-election,Will ÖVP win the most seats in the 2024 Austrian legislative election?,Yes,39.0,208.97,taker,No
+2024-09-29 18:17:48,will-donald-trump-win-the-2024-us-presidential-election,Will Donald Trump win the 2024 US Presidential Election?,Yes,49.1,203.67,taker,Yes
+2024-09-29 18:58:00,will-tim-walz-be-d-nom-for-vp-on-election-day,Will Tim Walz be D-nom for VP on Election Day?,Yes,97.5,21.66,maker,Yes
+2024-09-29 19:11:52,will-a-republican-win-ohio-us-senate-election,Will a Republican win Ohio US Senate Election?,No,52.0,103.56,taker,Yes
+2024-09-29 19:59:29,will-alaska-move-right-in-the-2024-us-presidential-election,Will Alaska move right in the 2024 U.S. Presidential Election? ,Yes,35.0,200.0,maker,Yes
+2024-09-30 23:44:34,dems-flip-a-2020-trump-state,Kamala flips a 2020 Trump state?,Yes,45.0,238.29,maker,No
+2024-10-01 01:19:57,2024-presidential-election-democrats-win-by-0-4,2024 presidential election: Democrats win by 0-4,No,95.3,156.0,taker,No
+2024-10-01 01:48:21,will-biden-visit-asheville-by-friday,Will Biden visit Asheville by Friday?,No,85.0,60.0,taker,No
+2024-10-13 01:54:36,kamala-harris-538-odds-55-on-friday-oct-18,Kamala Harris 538 odds >55% on Friday?,Yes,25.0,303.0,taker,No
+2024-10-15 18:15:48,will-a-republican-win-ohio-us-senate-election,Will a Republican win Ohio US Senate Election?,Yes,52.0,49.0,taker,Yes
+2024-10-15 18:37:05,will-a-democrat-win-ohio-us-senate-election,Will a Democrat win Ohio US Senate Election?,Yes,48.0,60.0,maker,No
+2024-10-15 19:21:55,house-control-after-2024-election,House control after 2024 election?,Democratic,55.0,596.83,maker,Republican
+2024-10-17 09:45:34,will-a-republican-win-pennsylvania-presidential-election,Will a Republican win Pennsylvania Presidential Election?,No,43.0,84.16,taker,Yes
+2024-10-17 09:54:18,will-kamala-harris-win-the-popular-vote-in-the-2024-presidential-election,Kamala Harris wins the popular vote?,No,37.7,324.19,taker,No
+2024-10-17 09:58:58,will-trump-win-7-swing-states,Will Trump win 7 swing states?,Yes,28.0,357.0,taker,Yes
+2024-10-17 10:08:27,will-trump-launch-a-coin-before-the-election,Will Trump launch a coin before the election?,Yes,98.9,59.35,maker,Yes
+2024-10-17 21:53:05,will-a-democrat-win-texas-us-senate-election,Will a Democrat win Texas US Senate Election?,Yes,21.0,204.87,taker,No
+2024-10-17 23:05:09,will-a-democrat-win-pennsylvania-presidential-election,Will a Democrat win Pennsylvania Presidential Election?,Yes,41.0,200.0,maker,No
+2024-10-19 07:41:26,trump-wins-every-swing-state,Trump wins every swing state?,Yes,28.0,161.12,taker,Yes
+2024-10-23 21:53:40,trumps-margin-of-victory-higher-in-florida-or-alaska,Will Trump do better in Florida or Alaska?,Alaska,47.0,100.0,taker,Alaska
+2024-10-24 06:49:46,2024-balance-of-power-r-prez-r-senate-r-house,2024 Balance of Power: R Prez R Senate R House,No,55.0,344.44,maker,Yes
+2024-10-24 07:55:18,gop-wins-popular-vote-by-6-7,GOP wins popular vote by 6-7%?,Yes,1.2,3079.44,taker,No
+2024-10-24 18:23:54,will-a-democrat-win-georgia-presidential-election,Will a Democrat win Georgia Presidential Election?,No,71.0,70.99,taker,No
+2024-10-24 18:25:14,will-donald-trump-win-the-2024-us-presidential-election,Will Donald Trump win the 2024 US Presidential Election?,Yes,62.7,71.39,maker,Yes
+2024-10-24 18:25:22,will-kamala-harris-win-the-2024-us-presidential-election,Will Kamala Harris win the 2024 US Presidential Election?,No,62.6,274.09,maker,No
+2024-10-24 20:57:11,will-the-republican-candidate-win-nevada-by-3pt0-4pt0,Will the Republican candidate win Nevada by 3.0%-4.0%? ,No,76.0,52.0,maker,Yes
+2024-10-24 21:07:53,will-a-democrat-win-the-popular-vote-and-a-republican-win-the-presidency,Will a Democrat win the popular vote and a Republican win the Presidency?,Yes,25.0,200.0,taker,No
+2024-10-24 21:19:23,will-a-democrat-win-new-jersey-in-the-2024-us-presidential-election,Will a Democrat win New Jersey Presidential Election?,Yes,94.6,50.0,maker,Yes
+2024-10-25 07:10:09,will-donald-trump-win-the-2024-us-presidential-election,Will Donald Trump win the 2024 US Presidential Election?,No,36.3,88.0,maker,Yes
+2024-10-27 04:30:32,democrats-win-popular-vote-by-4-5,Democrats win popular vote by 4-5%?,Yes,7.0,600.0,maker,No
+2024-10-27 04:31:40,gop-wins-popular-vote-by-6-7,GOP wins popular vote by 6-7%?,No,98.9,20.95,taker,No
+2024-10-27 04:48:07,will-republicans-have-53-seats-in-senate-after-election,Will Republicans have 53 seats in Senate after election?,Yes,12.0,1020.94,taker,Yes
+2024-10-29 22:06:36,democratic-sweep-in-2024-election,"2024 Balance of Power: D Prez, D Senate, D House",No,86.0,554.35,taker,No
+2024-10-29 22:37:03,will-kamala-go-on-joe-rogan-before-election,Will Kamala go on Joe Rogan before election?,Yes,13.2,197.0,maker,No
+2024-10-30 01:13:18,2024-balance-of-power-republican-presidency-and-senate-democratic-house,"2024 Balance of Power: R Prez, R Senate, D House",Yes,16.0,417.59,maker,No
+2024-10-30 01:20:35,will-the-ap-call-the-election-on-november-8,Will the AP call the election on November 8?,No,91.0,22.22,maker,No
+2024-10-30 17:27:18,will-a-democrat-win-michigan-presidential-election,Will a Democrat win Michigan Presidential Election?,Yes,50.0,80.0,taker,No
+2024-10-30 17:37:08,2024-election-democratic-presidency-and-house-republican-senate,"2024 Balance of Power: D Prez, R Senate, D House",Yes,21.0,1140.0,maker,No
+2024-11-01 04:53:38,will-a-republican-win-michigan-presidential-election,Will a Republican win Michigan Presidential Election?,No,55.0,58.0,taker,Yes
+2024-11-01 04:56:22,will-donald-trump-win-the-popular-vote-in-the-2024-presidential-election,Will Donald Trump win the popular vote in the 2024 Presidential Election?,Yes,37.0,90.0,taker,Yes
+2024-11-02 23:18:56,will-a-democrat-win-pennsylvania-presidential-election,Will a Democrat win Pennsylvania Presidential Election?,Yes,51.0,666.0,taker,No
+2024-11-02 23:19:44,will-a-democrat-win-pennsylvania-presidential-election,Will a Democrat win Pennsylvania Presidential Election?,No,49.0,106.72,maker,No
+2024-11-02 23:22:27,will-kamala-harris-win-the-2024-us-presidential-election,Will Kamala Harris win the 2024 US Presidential Election?,Yes,44.5,400.0,maker,No
+2024-11-02 23:24:39,will-a-republican-win-north-carolina-presidential-election,Will a Republican win North Carolina Presidential Election?,No,33.0,97.64,maker,Yes
+2024-11-02 23:26:13,2024-balance-of-power-r-prez-r-senate-r-house,2024 Balance of Power: R Prez R Senate R House,Yes,36.0,640.0,maker,Yes
+2024-11-02 23:35:31,will-a-democrat-win-iowa-in-the-2024-us-presidential-election,Will a Democrat win Iowa Presidential Election?,Yes,20.0,1954.42,taker,No
+2024-11-03 00:51:27,2024-presidential-election-democrats-win-by-65-104,2024 presidential election: Democrats win by 65-104,No,87.0,205.0,taker,No
+2024-11-03 00:59:58,2024-presidential-election-gop-wins-by-105-154,2024 presidential election: GOP wins by 105-154,Yes,5.2,9000.0,maker,No
+2024-11-03 03:02:03,democrats-win-popular-vote-by-5-6,Democrats win popular vote by 5-6%?,No,94.0,495.78,taker,No
+2024-11-03 03:04:35,will-a-democrat-win-wisconsin-presidential-election,Will a Democrat win Wisconsin Presidential Election?,No,43.0,50.0,maker,No
+2024-11-03 03:11:29,democrats-win-popular-vote-by-3-4,Democrats win popular vote by 3-4%?,Yes,11.0,233.34,maker,No
+2024-11-03 03:16:11,will-kamala-harris-win-the-2024-us-presidential-election,Will Kamala Harris win the 2024 US Presidential Election?,Yes,45.4,176.63,taker,No
+2024-11-03 06:33:07,will-donald-trump-win-the-popular-vote-in-the-2024-presidential-election,Will Donald Trump win the popular vote in the 2024 Presidential Election?,No,74.6,383.0,maker,Yes
+2024-11-03 06:43:57,will-a-republican-win-the-popular-vote-and-the-presidency,Will a Republican win the popular vote and the Presidency? ,Yes,24.0,297.0,maker,Yes
+2024-11-03 06:49:43,will-a-republican-win-pennsylvania-presidential-election,Will a Republican win Pennsylvania Presidential Election?,Yes,56.0,140.0,taker,Yes
+2024-11-03 20:49:25,will-a-republican-win-michigan-presidential-election,Will a Republican win Michigan Presidential Election?,No,59.0,205.0,maker,Yes
+2024-11-03 20:50:33,will-kamala-harris-win-the-popular-vote-in-the-2024-presidential-election,Kamala Harris wins the popular vote?,Yes,73.6,46.53,taker,No
+2024-11-03 20:56:13,will-a-democrat-win-ohio-us-senate-election,Will a Democrat win Ohio US Senate Election?,Yes,51.0,58.82,taker,No
+2024-11-03 21:04:39,will-donald-trump-be-inaugurated,Will Donald Trump be inaugurated?,No,45.7,111.0,maker,Yes
+2024-11-03 22:38:23,will-a-democrat-win-nevada-presidential-election,Will a Democrat win Nevada Presidential Election?,No,57.0,100.0,maker,No
+2024-11-03 23:09:23,kamala-rust-belt-swing-state-sweep,Kamala Rust Belt swing state sweep?,No,58.0,100.0,taker,No
+2024-11-03 23:19:54,dems-flip-a-2020-trump-state,Kamala flips a 2020 Trump state?,No,56.0,200.0,maker,No
+2024-11-04 01:41:06,democrats-win-popular-vote-by-6-7,Democrats win popular vote by 6-7%?,No,94.8,66.66,taker,No
+2024-11-04 01:44:52,record-turnout-in-2024-presidential-election,Record turnout in 2024 Presidential election?,Yes,56.0,101.0,taker,No
+2024-11-05 02:46:02,democratic-sweep-in-2024-election,"2024 Balance of Power: D Prez, D Senate, D House",Yes,16.0,240.0,maker,No
+2024-11-05 02:48:04,will-a-democrat-win-the-popular-vote-and-the-presidency,Will a Democrat win the popular vote and the Presidency? ,Yes,41.0,105.0,taker,No
+2024-11-05 03:00:10,which-party-will-control-the-us-senate-after-the-2024-election,Senate control after 2024 election?,Democrats,20.0,500.0,maker,Republicans
+2024-11-05 03:00:16,record-turnout-in-2024-presidential-election,Record turnout in 2024 Presidential election?,No,46.0,54.0,taker,No
+2024-11-05 04:12:04,will-a-democrat-win-the-popular-vote-and-the-presidency,Will a Democrat win the popular vote and the Presidency? ,Yes,39.0,200.0,maker,No
+2024-11-05 04:12:08,will-a-republican-win-the-popular-vote-and-the-presidency,Will a Republican win the popular vote and the Presidency? ,Yes,26.0,347.08,taker,Yes
+2024-11-05 04:15:48,democratic-sweep-in-2024-election,"2024 Balance of Power: D Prez, D Senate, D House",Yes,17.0,125.0,maker,No
+2024-11-05 04:17:18,will-a-democrat-win-the-popular-vote-and-the-presidency,Will a Democrat win the popular vote and the Presidency? ,Yes,40.0,76.23,taker,No
+2024-11-05 04:18:46,will-a-republican-win-pennsylvania-presidential-election,Will a Republican win Pennsylvania Presidential Election?,No,40.0,121.95,taker,Yes
+2024-11-05 04:39:04,will-trump-do-better-in-florida-or-ohio,Will Trump do better in Florida or Ohio?,Florida,59.0,228.92,maker,Florida
+2024-11-05 04:44:08,house-control-after-2024-election,House control after 2024 election?,Democratic,50.0,130.06,maker,Republican
+2024-11-05 13:10:29,will-kamala-harris-win-the-popular-vote-in-the-2024-presidential-election,Kamala Harris wins the popular vote?,No,26.4,256.82,maker,No
+2024-11-05 13:10:53,will-trump-win-2-swing-states,Will Trump win 2 swing states?,No,93.0,101.91,taker,No
+2024-11-05 13:11:17,gop-wins-popular-vote-by-more-than-7,GOP wins popular vote by 7% or more?,Yes,2.1,3210.0,taker,No
+2024-11-05 13:17:07,2024-presidential-election-gop-wins-by-105-154,2024 presidential election: GOP wins by 105-154,Yes,8.8,2957.66,taker,No
+2024-11-05 15:34:43,will-kamala-harris-be-inaugurated,Will Kamala Harris be inaugurated?,Yes,36.8,189.87,maker,No
+2024-11-05 15:42:53,will-donald-trump-win-the-popular-vote-in-the-2024-presidential-election,Will Donald Trump win the popular vote in the 2024 Presidential Election?,No,72.9,495.0,maker,Yes
+2024-11-05 15:43:15,will-the-republican-candidate-win-iowa-by-7pt0-8pt0,Will the Republican candidate win Iowa by 7.0-8.0%? ,No,93.0,100.0,maker,No
+2024-11-05 15:48:45,democrats-win-popular-vote-by-1-2,Democrats win popular vote by 1-2%?,No,87.0,192.3,taker,No

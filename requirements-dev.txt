@@ -1,0 +1,10 @@
+-r requirements.txt
+duckdb
+pyarrow
+pypdf
+pytest
+requests
+torch
+transformers
+vaderSentiment
+zstandard

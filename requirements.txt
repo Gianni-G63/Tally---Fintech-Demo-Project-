@@ -1,0 +1,8 @@
+﻿fpdf2
+numpy
+pandas
+plotly
+pyarrow
+python-docx
+streamlit
+vaderSentiment

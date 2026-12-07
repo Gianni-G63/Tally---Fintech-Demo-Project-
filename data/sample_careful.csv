@@ -1,0 +1,151 @@
+trade_time,ticker,market_title,side,price_cents,contracts,role,result
+2025-09-02 00:23:14,KXNCAAFGAME-25SEP01TCUUNC-UNC,TCU vs North Carolina Winner? (Yes: North Carolina),no,35,150,maker,no
+2025-09-02 00:37:28,KXNCAAFGAME-25SEP01TCUUNC-UNC,TCU vs North Carolina Winner? (Yes: North Carolina),no,57,150,maker,no
+2025-09-05 15:18:40,KXMLBGAME-25SEP05SFSTL-STL,San Francisco at St. Louis Winner? (Yes: St. Louis),yes,54,36,taker,no
+2025-09-07 16:14:47,KXNFLGAME-25SEP07TBATL-TB,Tampa Bay vs Atlanta Winner? (Yes: Tampa Bay),yes,51,150,taker,yes
+2025-09-07 21:22:57,KXNFLGAME-25SEP07SFSEA-SF,San Francisco vs Seattle Winner? (Yes: San Francisco),no,46,40,maker,yes
+2025-09-09 02:03:02,KXNFLGAME-25SEP08MINCHI-MIN,Minnesota vs Chicago Winner? (Yes: Minnesota),no,86,100,maker,yes
+2025-09-13 01:52:34,KXNCAAFGAME-25SEP12KSUARIZ-ARIZ,Kansas St. at Arizona Winner? (Yes: Arizona),no,29,50,maker,yes
+2025-09-13 23:31:23,KXNCAAFGAME-25SEP13UGATENN-UGA,Georgia at Tennessee Winner? (Yes: Georgia),no,42,100,maker,yes
+2025-09-13 23:47:38,KXNCAAFGAME-25SEP13TXAMND-ND,Texas A&M at Notre Dame Winner? (Yes: Notre Dame),no,30,370,maker,no
+2025-09-14 02:38:16,KXNCAAFGAME-25SEP13MINNCAL-CAL,Minnesota at California Winner? (Yes: California),no,55,50,maker,yes
+2025-09-16 00:23:42,KXNFLGAME-25SEP21GBCLE-GB,Green Bay at Cleveland Winner? (Yes: Green Bay),no,20,100,maker,no
+2025-09-20 02:28:24,KXNCAAFGAME-25SEP19IOWARUTG-IOWA,Iowa at Rutgers Winner? (Yes: Iowa),no,62,100,maker,yes
+2025-09-21 00:53:23,KXNCAAFGAME-25SEP20ASUBAY-ASU,Arizona St. at Baylor Winner? (Yes: Arizona St.),no,50,133,maker,yes
+2025-09-21 17:45:34,KXNFLGAME-25SEP21GBCLE-GB,Green Bay at Cleveland Winner? (Yes: Green Bay),no,18,239,maker,no
+2025-09-21 19:24:35,KXNFLGAME-25SEP21LAPHI-PHI,Los Angeles R at Philadelphia Winner? (Yes: Philadelphia),yes,36,400,taker,yes
+2025-09-21 20:04:01,KXNFLGAME-25SEP21LAPHI-LA,Los Angeles R at Philadelphia Winner? (Yes: Los Angeles R),no,21,416,maker,no
+2025-09-22 01:30:38,KXNFLSPREAD-25SEP21KCNYG-KC13,Kansas City wins by over 13.5 points?,no,78,20,maker,no
+2025-09-23 00:16:41,KXNFLGAME-25SEP22DETBAL-BAL,Detroit at Baltimore Winner? (Yes: Baltimore),no,31,39,maker,no
+2025-09-23 02:43:04,KXNFLGAME-25SEP22DETBAL-DET,Detroit at Baltimore Winner? (Yes: Detroit),yes,67,50,taker,yes
+2025-09-23 21:19:21,KXNCAAFGAME-25SEP27OREPSU-ORE,Oregon at Penn St. Winner? (Yes: Oregon),no,59,100,maker,yes
+2025-09-26 03:10:56,KXNFLGAME-25SEP25SEAARI-ARI,Seattle at Arizona Winner? (Yes: Arizona),yes,34,100,maker,no
+2025-09-27 03:05:48,KXNCAAFGAME-25SEP26TCUASU-TCU,TCU at Arizona St. Winner? (Yes: TCU),no,49,47,maker,no
+2025-09-27 18:02:55,KXNCAAFGAME-25SEP27RUTGMINN-MINN,Rutgers at Minnesota Winner? (Yes: Minnesota),yes,48,30,taker,yes
+2025-09-27 22:45:32,KXNCAAFSPREAD-25SEP27ALAUGA-UGA2,Georgia wins by over 2.5 points?,no,49,136,maker,no
+2025-09-28 03:14:50,KXNCAAFGAME-25SEP27SJSUSTAN-SJSU,San Jose St. at Stanford Winner? (Yes: San Jose St.),yes,7,148,maker,no
+2025-09-28 23:16:19,KXNFLGAME-25SEP28CHILV-LV,Chicago at Las Vegas Winner? (Yes: Las Vegas),no,75,200,maker,no
+2025-09-30 00:57:32,KXNFLSPREAD-25SEP29NYJMIA-MIA9,Miami wins by over 9.5 points?,yes,54,191,maker,no
+2025-09-30 01:22:19,KXNFLTOTAL-25SEP29NYJMIA-51,New York J at Miami: Point Total Total Points? (Yes: Over 51.5 points scored),no,76,50,maker,no
+2025-10-01 00:34:32,KXMLBGAME-25OCT01BOSNYY-NYY,Boston vs New York Y (Game 2) Winner? (Yes: New York Y),yes,57,50,maker,yes
+2025-10-02 02:34:09,KXMLBGAME-25OCT01CINLAD-CIN,Cincinnati vs Los Angeles D (Game 2) Winner? (Yes: Cincinnati),no,66,100,maker,no
+2025-10-02 15:33:50,KXNFLGAME-25OCT05WASLAC-WAS,Washington at Los Angeles C Winner? (Yes: Washington),no,59,23,maker,yes
+2025-10-02 21:43:56,KXNFLGAME-25OCT02SFLA-SF,San Francisco at Los Angeles R Winner? (Yes: San Francisco),no,79,45,maker,yes
+2025-10-03 00:24:11,KXNFLGAME-25OCT02SFLA-LA,San Francisco at Los Angeles R Winner? (Yes: Los Angeles R),no,31,100,maker,no
+2025-10-03 01:00:56,KXNFLGAME-25OCT02SFLA-SF,San Francisco at Los Angeles R Winner? (Yes: San Francisco),no,33,150,maker,yes
+2025-10-03 05:24:22,KXNFLSPREAD-25OCT05MINCLE-MIN3,Minnesota wins by over 3.5 points?,yes,47,128,maker,yes
+2025-10-04 18:40:59,KXNCAAFSPREAD-25OCT04WISMICH-MICH10,Michigan wins by over 10.5 points?,no,54,150,taker,yes
+2025-10-04 20:15:21,KXNCAAFGAME-25OCT04TEXFLA-FLA,Texas at Florida Winner? (Yes: Florida),yes,59,250,taker,yes
+2025-10-04 22:28:06,KXNCAAFSPREAD-25OCT04MIAFSU-MIA4,Miami (FL) wins by over 4.5 points?,yes,47,153,taker,yes
+2025-10-05 04:11:13,KXNFLGAME-25OCT05MINCLE-MIN,Minnesota at Cleveland Winner? (Yes: Minnesota),no,35,45,maker,yes
+2025-10-05 15:20:39,KXNFLGAME-25OCT05MINCLE-CLE,Minnesota at Cleveland Winner? (Yes: Cleveland),no,63,50,maker,no
+2025-10-05 19:46:34,KXNFLGAME-25OCT05NYGNO-NYG,New York G at New Orleans Winner? (Yes: New York G),yes,6,200,maker,no
+2025-10-05 19:55:31,KXNFLGAME-25OCT05DENPHI-PHI,Denver at Philadelphia Winner? (Yes: Philadelphia),yes,41,150,maker,no
+2025-10-06 20:54:49,KXMLBGAME-25OCT06LADPHI-PHI,Los Angeles D vs Philadelphia (Game 2) Winner? (Yes: Philadelphia),no,50,100,maker,no
+2025-10-08 23:44:54,KXMLBGAME-25OCT08TORNYY-NYY,Toronto vs New York Y (Game 4) Winner? (Yes: New York Y),no,49,56,maker,no
+2025-10-09 02:40:21,KXMLBGAME-25OCT08PHILAD-LAD,Philadelphia vs Los Angeles D (Game 3) Winner? (Yes: Los Angeles D),no,66,31,maker,no
+2025-10-10 00:35:37,KXNHLGAME-25OCT09PHIFLA-FLA,Philadelphia vs Florida Winner? (Yes: Florida),no,16,250,maker,yes
+2025-10-11 06:43:22,KXNCAAFGAME-25OCT11SCARLSU-LSU,South Carolina at LSU Winner? (Yes: LSU),no,25,100,maker,yes
+2025-10-11 14:26:57,KXNFLSPREAD-25OCT12CINGB-GB21,Green Bay wins by over 21.5 points?,yes,27,500,maker,no
+2025-10-11 15:53:39,KXNCAAFSPREAD-25OCT11ALAMIZZ-ALA3,Alabama wins by over 3.5 points?,yes,46,179,maker,no
+2025-10-11 18:53:37,KXNCAAFGAME-25OCT11ALAMIZZ-ALA,Alabama at Missouri Winner? (Yes: Alabama),yes,63,25,taker,yes
+2025-10-11 21:08:22,KXNCAAFGAME-25OCT11NEBMD-NEB,Nebraska at Maryland Winner? (Yes: Nebraska),yes,80,13,maker,yes
+2025-10-11 23:33:59,KXNCAAFGAME-25OCT11MICHUSC-MICH,Michigan at USC Winner? (Yes: Michigan),no,58,25,maker,no
+2025-10-12 00:12:34,KXNCAAFGAME-25OCT11UGAAUB-UGA,Georgia at Auburn Winner? (Yes: Georgia),no,48,287,maker,yes
+2025-10-12 04:13:00,KXNHLGAME-25OCT11VGKSEA-SEA,Vegas vs Seattle Winner? (Yes: Seattle),no,25,73,maker,yes
+2025-10-12 16:50:19,KXNFLSPREAD-25OCT12DALCAR-DAL3,Dallas wins by over 3.5 points?,no,58,25,maker,no
+2025-10-12 23:32:17,KXNFLTOTAL-25OCT12DETKC-50,Detroit at Kansas City: Total Points Total Points? (Yes: Over 50.5 points scored),yes,56,31,taker,no
+2025-10-13 00:07:17,KXNFLGAME-25OCT12DETKC-DET,Detroit at Kansas City Winner? (Yes: Detroit),no,56,50,maker,no
+2025-10-14 01:58:08,KXNBAGAME-25OCT13DALUTA-UTA,Dallas vs Utah Winner? (Yes: Utah),no,53,85,maker,no
+2025-10-17 00:58:12,KXNFLGAME-25OCT16PITCIN-PIT,Pittsburgh at Cincinnati Winner? (Yes: Pittsburgh),yes,87,45,taker,no
+2025-10-17 17:18:21,KXMLBGAME-25OCT17MILLAD-LAD,Milwaukee vs Los Angeles D (Game 4) Winner? (Yes: Los Angeles D),yes,65,150,taker,yes
+2025-10-17 18:40:40,KXNFLGAME-25OCT19GBARI-ARI,Green Bay at Arizona Winner? (Yes: Arizona),no,74,90,maker,no
+2025-10-18 02:45:04,KXNCAAFGAME-25OCT17NEBMINN-NEB,Nebraska at Minnesota Winner? (Yes: Nebraska),yes,1,2340,maker,no
+2025-10-18 23:25:14,KXNCAAFGAME-25OCT18HAWCSU-CSU,Hawai'i at Colorado St. Winner? (Yes: Colorado St.),yes,36,29,maker,no
+2025-10-19 20:28:39,KXNFLSPREAD-25OCT19INDLAC-IND3,Indianapolis wins by over 3.5 points?,no,60,100,maker,yes
+2025-10-20 00:51:31,KXNFLTOTAL-25OCT19ATLSF-45,Atlanta at San Francisco: Total Points Total Points? (Yes: Over 45.5 points scored),yes,30,50,maker,no
+2025-10-20 01:38:35,KXNFLGAME-25OCT19ATLSF-ATL,Atlanta at San Francisco Winner? (Yes: Atlanta),no,74,100,maker,no
+2025-10-20 23:04:13,KXNFLSPREAD-25OCT20TBDET-DET6,Detroit wins by over 6.5 points?,no,52,66,maker,yes
+2025-10-22 02:55:45,KXNBAGAME-25OCT21HOUOKC-HOU,Houston vs Oklahoma City Winner? (Yes: Houston),yes,14,96,maker,no
+2025-10-23 14:26:32,KXNBAGAME-25OCT23DENGSW-DEN,Denver vs Golden State Winner? (Yes: Denver),no,53,60,maker,no
+2025-10-24 17:08:21,KXMLBGAME-25OCT25LADTOR-LAD,Los Angeles D vs Toronto (Game 2) Winner? (Yes: Los Angeles D),no,34,40,maker,yes
+2025-10-24 20:56:59,KXNBAGAME-25OCT24MILTOR-MIL,Milwaukee vs Toronto Winner? (Yes: Milwaukee),no,52,25,maker,yes
+2025-10-25 19:33:26,KXNCAAFGAME-25OCT25USFMEM-MEM,South Florida at Memphis Winner? (Yes: Memphis),no,66,100,maker,yes
+2025-10-25 21:25:55,KXNCAAFGAME-25OCT25MIZZVAN-VAN,Missouri at Vanderbilt Winner? (Yes: Vanderbilt),no,46,30,taker,yes
+2025-10-26 01:50:39,KXNCAAFGAME-25OCT25TXAMLSU-TXAM,Texas A&M at LSU Winner? (Yes: Texas A&M),yes,60,100,maker,yes
+2025-10-26 13:11:51,KXNFLGAME-25OCT26CHIBAL-CHI,Chicago at Baltimore Winner? (Yes: Chicago),no,58,100,maker,no
+2025-10-26 18:36:16,KXNFLGAME-25OCT26BUFCAR-CAR,Buffalo at Carolina Winner? (Yes: Carolina),no,96,50,maker,no
+2025-10-26 20:15:56,KXNFLGAME-25OCT26TBNO-NO,Tampa Bay at New Orleans Winner? (Yes: New Orleans),no,68,50,maker,no
+2025-10-27 23:55:04,KXNBAGAME-25OCT27CLEDET-CLE,Cleveland vs Detroit Winner? (Yes: Cleveland),no,26,167,taker,yes
+2025-10-28 02:21:30,KXNFLSPREAD-25OCT27WASKC-KC6,Kansas City wins by over 6.5 points?,yes,87,20,maker,yes
+2025-10-28 13:17:09,KXNCAAFGAME-25NOV01MIASMU-SMU,Miami (FL) at SMU Winner? (Yes: SMU),no,77,20,maker,yes
+2025-10-29 01:47:40,KXNBASPREAD-25OCT28SACOKC-OKC1,Oklahoma City wins by over 1.5 Points?,yes,59,234,maker,yes
+2025-10-29 02:36:21,KXNBAGAME-25OCT28LACGSW-GSW,Los Angeles C vs Golden State Winner? (Yes: Golden State),no,51,202,maker,yes
+2025-10-29 23:34:31,KXNBAGAME-25OCT29HOUTOR-TOR,Houston vs Toronto Winner? (Yes: Toronto),yes,37,380,maker,no
+2025-10-31 05:44:54,KXNFLGAME-25NOV02ATLNE-ATL,Atlanta at New England Winner? (Yes: Atlanta),yes,30,50,maker,no
+2025-11-01 17:11:08,KXNCAAFGAME-25NOV01DUKECLEM-CLEM,Duke at Clemson Winner? (Yes: Clemson),no,54,60,maker,no
+2025-11-01 17:37:59,KXNCAAFGAME-25NOV01WVUHOU-WVU,West Virginia at Houston Winner? (Yes: West Virginia),no,81,50,maker,yes
+2025-11-01 19:32:52,KXNCAAFGAME-25NOV01DUKECLEM-DUKE,Duke at Clemson Winner? (Yes: Duke),no,60,40,taker,yes
+2025-11-02 00:19:56,KXNHLGAME-25NOV01TORPHI-PHI,Toronto vs Philadelphia Winner? (Yes: PHI Flyers),no,48,200,maker,no
+2025-11-02 02:27:48,KXNCAAFGAME-25NOV01OKLATENN-TENN,Oklahoma at Tennessee Winner? (Yes: Tennessee),no,45,100,maker,no
+2025-11-02 06:13:51,KXNFLGAME-25NOV03ARIDAL-DAL,Arizona at Dallas Winner? (Yes: Dallas),no,37,76,maker,no
+2025-11-02 06:29:24,KXNFLGAME-25NOV02DENHOU-DEN,Denver at Houston Winner? (Yes: Denver),no,54,41,maker,yes
+2025-11-02 20:35:19,KXNFLGAME-25NOV02ATLNE-ATL,Atlanta at New England Winner? (Yes: Atlanta),yes,23,125,maker,no
+2025-11-02 21:51:31,KXNFLGAME-25NOV02KCBUF-KC,Kansas City at Buffalo Winner? (Yes: Kansas City),no,48,25,taker,no
+2025-11-02 23:23:46,KXNBAGAME-25NOV02PHIBKN-PHI,Philadelphia vs Brooklyn Winner? (Yes: Philadelphia),no,40,164,maker,yes
+2025-11-03 01:48:37,KXNBAGAME-25NOV02CHINYK-CHI,Chicago vs New York K Winner? (Yes: Chicago),no,92,100,maker,no
+2025-11-03 02:24:54,KXNBAGAME-25NOV02MIALAL-LAL,Miami vs Los Angeles Winner? (Yes: Los Angeles),no,34,50,maker,yes
+2025-11-03 19:51:50,KXNFLGAME-25NOV03ARIDAL-DAL,Arizona at Dallas Winner? (Yes: Dallas),no,37,40,maker,no
+2025-11-04 01:50:55,KXNFLGAME-25NOV03ARIDAL-DAL,Arizona at Dallas Winner? (Yes: Dallas),no,58,25,maker,no
+2025-11-04 02:35:19,KXNBAGAME-25NOV03DETMEM-MEM,Detroit vs Memphis Winner? (Yes: Memphis),yes,28,70,taker,no
+2025-11-04 04:58:16,KXNBAGAME-25NOV03LALPOR-POR,Los Angeles vs Portland Winner? (Yes: Portland),yes,56,100,maker,no
+2025-11-04 05:12:22,KXNBAGAME-25NOV03LALPOR-LAL,Los Angeles vs Portland Winner? (Yes: Los Angeles),no,31,57,maker,yes
+2025-11-05 03:36:52,KXNCAAMBGAME-25NOV04LBSUSDSU-LBSU,Long Beach St. at San Diego St. Winner? (Yes: Long Beach St.),yes,25,48,taker,no
+2025-11-05 04:35:24,KXNBAGAME-25NOV04OKCLAC-LAC,Oklahoma City vs Los Angeles C Winner? (Yes: Los Angeles C),no,54,200,maker,no
+2025-11-06 03:54:40,KXNCAAMBTOTAL-25NOV05EWULMU-141,Eastern Washington at Loyola Marymount: Total Points (Yes: Over 141.5 points scored),yes,47,73,maker,no
+2025-11-06 05:24:51,KXNBAGAME-25NOV05OKCPOR-OKC,Oklahoma City vs Portland Winner? (Yes: Oklahoma City),no,59,100,maker,no
+2025-11-06 21:46:23,KXNBAGAME-25NOV06LACPHX-LAC,LA vs Phoenix Winner? (Yes: LA),yes,44,54,taker,no
+2025-11-08 02:23:29,KXNBAGAME-25NOV07TORATL-TOR,Toronto vs Atlanta Winner? (Yes: Toronto),yes,30,100,taker,yes
+2025-11-08 17:53:25,KXNCAAFGAME-25NOV08INDPSU-PSU,Indiana at Penn St. Winner? (Yes: Penn St.),no,89,15,maker,no
+2025-11-09 00:14:47,KXNCAAFGAME-25NOV08AUBVAN-AUB,Auburn at Vanderbilt Winner? (Yes: Auburn),no,84,29,maker,no
+2025-11-09 00:54:24,KXNCAAFGAME-25NOV08FSUCLEM-CLEM,Florida St. at Clemson Winner? (Yes: Clemson),no,18,471,maker,yes
+2025-11-09 01:31:39,KXNCAAFGAME-25NOV08FLAUK-FLA,Florida at Kentucky Winner? (Yes: Florida),no,49,250,maker,no
+2025-11-09 03:13:42,KXNCAAFGAME-25NOV08UNLVCSU-CSU,UNLV at Colorado St. Winner? (Yes: Colorado St.),no,53,253,maker,no
+2025-11-09 14:53:18,KXNBAGAME-25NOV09HOUMIL-MIL,Houston vs Milwaukee Winner? (Yes: Milwaukee),no,61,97,maker,no
+2025-11-09 18:57:59,KXNFLSPREAD-25NOV09JACHOU-JAC10,Jacksonville wins by over 10.5 points?,yes,58,114,maker,no
+2025-11-10 02:03:45,KXNFLGAME-25NOV09PITLAC-PIT,Pittsburgh at Los Angeles C Winner? (Yes: Pittsburgh),no,51,165,maker,no
+2025-11-10 15:42:32,KXNCAAMBTOTAL-25NOV10SELAGT-136,Southeastern Louisiana at Georgia Tech: Total Points (Yes: Over 136.5 points scored),no,56,74,taker,no
+2025-11-11 01:41:18,KXNFLGAME-25NOV10PHIGB-GB,Philadelphia at Green Bay Winner? (Yes: Green Bay),no,50,50,taker,no
+2025-11-11 02:13:03,KXNBAGAME-25NOV10PORORL-ORL,Portland vs Orlando Winner? (Yes: Orlando),yes,69,119,maker,yes
+2025-11-11 02:49:21,KXNBAGAME-25NOV10WASDET-WAS,Washington vs Detroit Winner? (Yes: Washington),yes,22,250,maker,no
+2025-11-11 02:49:23,KXNBAGAME-25NOV10MILDAL-DAL,Milwaukee vs Dallas Winner? (Yes: Dallas),no,50,65,taker,no
+2025-11-11 12:25:29,KXNCAAMBGAME-25NOV11PENNPROV-PENN,Penn at Providence Winner? (Yes: Penn),no,94,78,maker,no
+2025-11-12 02:56:33,KXNBAGAME-25NOV11BOSPHI-BOS,Boston vs Philadelphia Winner? (Yes: Boston),yes,68,15,maker,no
+2025-11-12 03:42:01,KXNCAAFGAME-25NOV11KENTAKR-KENT,Kent St. at Akron Winner? (Yes: Kent St.),no,27,60,taker,yes
+2025-11-13 02:04:32,KXNCAAFGAME-25NOV12BUFFCMU-CMU,Buffalo at Central Michigan Winner? (Yes: Central Michigan),no,36,47,maker,yes
+2025-11-13 04:06:41,KXNBAGAME-25NOV12ATLSAC-SAC,Atlanta vs Sacramento Winner? (Yes: Sacramento),yes,7,500,taker,no
+2025-11-13 20:30:31,KXNFLGAME-25NOV16SEALA-SEA,Seattle at Los Angeles R Winner? (Yes: Seattle),no,60,100,maker,no
+2025-11-14 01:05:36,KXNHLGAME-25NOV13DALMTL-MTL,Dallas vs Montreal Winner? (Yes: MTL Canadiens),no,66,100,maker,no
+2025-11-14 01:59:00,KXNFLGAME-25NOV13NYJNE-NYJ,New York J at New England Winner? (Yes: New York J),no,91,104,maker,no
+2025-11-15 05:41:31,KXNCAAFGAME-25NOV15EMUBALL-BALL,Eastern Michigan at Ball St. Winner? (Yes: Ball St.),no,56,100,maker,no
+2025-11-15 15:05:10,KXNBAGAME-25NOV15DENMIN-MIN,Denver vs Minnesota Winner? (Yes: Minnesota),no,45,35,maker,no
+2025-11-15 17:13:30,KXNCAAFGAME-25NOV15SCARTXAM-SCAR,South Carolina at Texas A&M Winner? (Yes: South Carolina),no,84,145,maker,no
+2025-11-15 20:39:34,KXNCAAFGAME-25NOV15UVADUKE-DUKE,Virginia at Duke Winner? (Yes: Duke),no,38,68,maker,no
+2025-11-15 20:47:07,KXNCAAFGAME-25NOV15WVUASU-WVU,West Virginia at Arizona St. Winner? (Yes: West Virginia),no,90,112,maker,no
+2025-11-15 20:53:48,KXNCAAFGAME-25NOV15SJSUNEV-NEV,San Jose St. at Nevada Winner? (Yes: Nevada),yes,57,150,taker,yes
+2025-11-15 23:24:55,KXNCAAFGAME-25NOV15OKLAALA-ALA,Oklahoma at Alabama Winner? (Yes: Alabama),no,46,22,maker,no
+2025-11-15 23:33:10,KXNCAAFGAME-25NOV15GTBC-GT,Georgia Tech at Boston College Winner? (Yes: Georgia Tech),no,19,150,taker,yes
+2025-11-16 03:02:34,KXNCAAFGAME-25NOV15USUUNLV-USU,Utah St. at UNLV Winner? (Yes: Utah St.),no,72,200,maker,no
+2025-11-16 04:01:18,KXNCAAMBGAME-25NOV15GBMINN-GB,Green Bay at Minnesota Winner? (Yes: Green Bay),yes,16,123,taker,no
+2025-11-16 04:38:07,KXNCAAFGAME-25NOV15WYOFRES-FRES,Wyoming at Fresno St. Winner? (Yes: Fresno St.),yes,64,168,maker,yes
+2025-11-16 16:09:07,KXNFLGAME-25NOV16TBBUF-BUF,Tampa Bay at Buffalo Winner? (Yes: Buffalo),yes,72,100,taker,yes
+2025-11-16 16:34:27,KXNFLSPREAD-25NOV16KCDEN-KC3,Kansas City wins by over 3.5 points?,yes,52,40,maker,no
+2025-11-16 17:24:10,KXNFLGAME-25NOV16WASMIA-MIA,Washington at Miami Winner? (Yes: Miami),no,49,91,taker,yes
+2025-11-16 19:31:27,KXNFLGAME-25NOV16LACJAC-JAC,Los Angeles C at Jacksonville Winner? (Yes: Jacksonville),yes,77,100,taker,yes
+2025-11-17 00:44:16,KXNFLGAME-25NOV16DETPHI-PHI,Detroit at Philadelphia Winner? (Yes: Philadelphia),no,42,40,maker,yes
+2025-11-17 02:30:10,KXNBAGAME-25NOV16ORLHOU-HOU,Orlando vs Houston Winner? (Yes: Houston),no,55,21,maker,yes
+2025-11-17 04:02:27,KXNBAGAME-25NOV16CHIUTA-UTA,Chicago vs Utah Winner? (Yes: Utah),no,35,150,maker,yes
+2025-11-18 02:30:09,KXNBAGAME-25NOV17NYKMIA-NYK,New York K vs Miami Winner? (Yes: New York K),no,48,100,maker,no
+2025-11-18 04:34:27,KXNHLGAME-25NOV17UTAANA-ANA,Utah vs Anaheim Winner? (Yes: ANA Ducks),no,50,200,maker,yes
+2025-11-19 02:20:06,KXNBAGAME-25NOV18MEMSAS-MEM,Memphis vs San Antonio Winner? (Yes: Memphis),yes,31,56,taker,no
+2025-11-20 04:06:14,KXNBAGAME-25NOV19NYKDAL-NYK,New York K vs Dallas Winner? (Yes: New York K),no,22,300,maker,yes

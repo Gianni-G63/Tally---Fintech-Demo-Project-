@@ -1,0 +1,111 @@
+trade_time,ticker,market_title,side,price_cents,contracts,role,result
+2025-05-02 00:09:33,KXNBAGAME-25MAY01NYKDET-NYK,New York vs Detroit Winner? (Yes: New York),yes,75,19,maker,yes
+2025-05-04 00:28:50,KXMLBGAME-25MAY03CHCMIL-MIL,Chicago C vs Milwaukee Winner? (Yes: Milwaukee),yes,11,200,taker,no
+2025-05-06 00:12:54,KXNHLGAME-25MAY05FLATOR-TOR,Florida vs Toronto Winner? (Yes: Toronto),no,54,10,maker,yes
+2025-05-06 00:22:12,KXNHLGAME-25MAY05FLATOR-TOR,Florida vs Toronto Winner? (Yes: Toronto),no,36,55,maker,yes
+2025-05-09 02:31:00,KXNBAGAME-25MAY08GSWMIN-MIN,Golden State vs Minnesota Winner? (Yes: Minnesota),no,4,300,taker,yes
+2025-05-09 04:00:41,KXMLBGAME-25MAY08LADAZ-AZ,Los Angeles D vs Arizona Winner? (Yes: Arizona),no,5,210,maker,yes
+2025-05-10 03:39:51,KXMLBGAME-25MAY09BALLAA-BAL,Baltimore vs Los Angeles A Winner? (Yes: Baltimore),yes,89,55,taker,yes
+2025-05-20 00:57:28,KXMLBGAME-25MAY19NYMBOS-NYM,New York M vs Boston Winner? (Yes: New York M),yes,15,62,taker,no
+2025-05-20 02:14:51,KXMLBGAME-25MAY19PHICOL-COL,Philadelphia vs Colorado Winner? (Yes: Colorado),no,45,21,maker,no
+2025-05-22 02:23:20,KXNBAGAME-25MAY21INDNYK-IND,Indiana vs New York Winner? (Yes: Indiana),yes,3,250,taker,yes
+2025-05-22 02:48:36,KXMLBGAME-25MAY21LAAATH-LAA,Los Angeles A vs A's Winner? (Yes: Los Angeles A),no,65,77,maker,yes
+2025-05-22 17:51:52,KXNBAGAME-25MAY22MINOKC-OKC,Minnesota vs Oklahoma City Winner? (Yes: Oklahoma City),no,27,100,maker,yes
+2025-05-23 23:19:53,KXMLBGAME-25MAY21ATLWSH-ATL,Atlanta vs Washington Winner? (Yes: Atlanta),no,43,41,maker,yes
+2025-05-24 02:37:45,KXMLBGAME-25MAY23NYYCOL-NYY,New York Y vs Colorado Winner? (Yes: New York Y),yes,39,21,maker,no
+2025-05-24 23:36:28,KXNHLGAME-25MAY24CARFLA-FLA,Carolina vs Florida Winner? (Yes: Florida),yes,59,38,taker,yes
+2025-05-25 00:50:34,KXNBAGAME-25MAY24OKCMIN-OKC,Oklahoma City vs Minnesota Winner? (Yes: Oklahoma City),yes,51,100,taker,no
+2025-05-26 22:37:26,KXMLBGAME-25MAY26CWSNYM-NYM,Chicago WS vs New York M Winner? (Yes: New York M),yes,40,23,taker,yes
+2025-05-27 16:17:41,KXNBAGAME-25MAY27NYKIND-IND,New York vs Indiana Winner? (Yes: Indiana),no,44,69,maker,yes
+2025-05-29 01:20:28,KXNHLGAME-25MAY28FLACAR-FLA,Florida vs Carolina Winner? (Yes: Florida),no,83,16,maker,yes
+2025-05-31 12:26:18,KXMLBGAME-25MAY20CLEMIN-MIN,Cleveland vs Minnesota Winner? (Yes: Minnesota),yes,59,40,taker,no
+2025-05-31 18:23:39,KXMLBGAME-25MAY31MINSEA-MIN,Minnesota vs Seattle Winner? (Yes: Minnesota),yes,50,38,taker,no
+2025-06-02 17:33:18,KXMLBGAME-25JUN02SDSF-SF,San Diego vs San Francisco Winner? (Yes: San Francisco),no,38,161,maker,no
+2025-06-02 21:55:50,KXMLBGAME-25JUN02LAABOS-BOS,Los Angeles A vs Boston Winner? (Yes: Boston),yes,58,16,taker,no
+2025-06-03 00:50:12,KXMLBGAME-25JUN02LAABOS-LAA,Los Angeles A vs Boston Winner? (Yes: Los Angeles A),yes,53,91,taker,yes
+2025-06-03 23:17:09,KXMLBGAME-25JUN03CLENYY-NYY,Cleveland vs New York Y Winner? (Yes: New York Y),yes,60,30,taker,yes
+2025-06-04 05:12:08,KXMLBGAME-25JUN03NYMLAD-NYM,New York M vs Los Angeles D Winner? (Yes: New York M),no,83,10,taker,no
+2025-06-05 02:18:10,KXMLBGAME-25JUN04NYMLAD-NYM,New York M vs Los Angeles D Winner? (Yes: New York M),no,33,90,taker,yes
+2025-06-05 20:40:40,KXMLBGAME-25JUN04KCSTL-STL,Kansas City vs St. Louis Winner? (Yes: St. Louis),no,1,573,taker,yes
+2025-06-07 00:45:21,KXNBAGAME-25JUN08INDOKC-IND,Indiana vs Oklahoma City Winner? (Yes: Indiana),yes,19,126,taker,no
+2025-06-07 21:11:27,KXNBAGAME-25JUN08INDOKC-IND,Indiana vs Oklahoma City Winner? (Yes: Indiana),yes,19,50,taker,no
+2025-06-08 01:44:57,KXMLBGAME-25JUN07SDMIL-SD,San Diego vs Milwaukee Winner? (Yes: San Diego),yes,55,22,maker,no
+2025-06-08 19:49:48,KXMLBGAME-25JUN08PHIPIT-PHI,Philadelphia vs Pittsburgh Winner? (Yes: Philadelphia),no,89,39,taker,no
+2025-06-10 01:02:19,KXNHLGAME-25JUN09EDMFLA-EDM,Edmonton vs Florida Winner? (Yes: Edmonton),yes,21,44,taker,no
+2025-06-10 14:38:50,KXMLBGAME-25JUN10TORSTL-STL,Toronto vs St. Louis Winner? (Yes: St. Louis),no,50,38,maker,no
+2025-06-11 14:23:59,KXMLBGAME-25JUN11DETBAL-DET,Detroit vs Baltimore Winner? (Yes: Detroit),yes,49,98,taker,no
+2025-06-12 00:57:19,KXNBAGAME-25JUN11OKCIND-OKC,Oklahoma City vs Indiana Winner? (Yes: Oklahoma City),no,28,35,maker,no
+2025-06-12 04:14:49,KXNHLGAME-25JUN12EDMFLA-EDM,Edmonton vs Florida Winner? (Yes: Edmonton),no,57,13,maker,yes
+2025-06-12 23:09:47,KXNHLGAME-25JUN12EDMFLA-EDM,Edmonton vs Florida Winner? (Yes: Edmonton),yes,42,68,taker,yes
+2025-06-13 00:46:18,KXNHLGAME-25JUN12EDMFLA-EDM,Edmonton vs Florida Winner? (Yes: Edmonton),yes,27,270,taker,yes
+2025-06-13 01:08:46,KXNHLGAME-25JUN12EDMFLA-FLA,Edmonton vs Florida Winner? (Yes: Florida),no,8,150,taker,no
+2025-06-13 23:39:04,KXNBAGAME-25JUN13OKCIND-IND,Oklahoma City vs Indiana Winner? (Yes: Indiana),yes,34,50,taker,no
+2025-06-17 03:04:55,KXNBAGAME-25JUN16INDOKC-IND,Indiana vs Oklahoma City Winner? (Yes: Indiana),yes,3,200,taker,no
+2025-06-18 00:28:50,KXNHLGAME-25JUN17EDMFLA-EDM,Edmonton vs Florida Winner? (Yes: Edmonton),yes,32,20,taker,no
+2025-06-19 20:31:38,KXMLBGAME-25JUN19STLCWSG1-CWS,St. Louis vs Chicago WS (Game 1) Winner? (Yes: Chicago WS),yes,45,77,maker,no
+2025-06-20 01:14:07,KXNBAGAME-25JUN19OKCIND-IND,Oklahoma City vs Indiana Winner? (Yes: Indiana),no,58,10,maker,yes
+2025-06-22 17:32:15,KXMLBGAME-25JUN22DETTB-DET,Detroit vs Tampa Bay Winner? (Yes: Detroit),yes,44,43,taker,yes
+2025-06-24 00:51:19,KXMLBGAME-25JUN23PITMIL-MIL,Pittsburgh vs Milwaukee Winner? (Yes: Milwaukee),no,49,11,taker,no
+2025-06-24 14:19:13,KXMLBGAME-25JUN24ATHDET-DET,A's vs Detroit Winner? (Yes: Detroit),no,26,25,maker,yes
+2025-06-25 01:24:08,KXMLBGAME-25JUN24TEXBAL-TEX,Texas vs Baltimore Winner? (Yes: Texas),yes,52,41,taker,yes
+2025-06-26 00:57:05,KXMLBGAME-25JUN25MIASF-SF,Miami vs San Francisco Winner? (Yes: San Francisco),no,32,21,maker,no
+2025-06-29 20:55:20,KXMLBGAME-25JUN29SFCWS-SF,San Francisco vs Chicago WS Winner? (Yes: San Francisco),yes,4,200,taker,no
+2025-06-30 22:21:37,KXMLBGAME-25JUN30STLPIT-STL,St. Louis vs Pittsburgh Winner? (Yes: St. Louis),no,50,39,maker,no
+2025-07-01 03:05:54,KXMLBGAME-25JUN30KCSEA-SEA,Kansas City vs Seattle Winner? (Yes: Seattle),no,3,180,maker,yes
+2025-07-02 22:31:31,KXMLBGAME-25JUL01SDPHI-SD,San Diego vs Philadelphia Winner? (Yes: San Diego),yes,37,36,maker,no
+2025-07-03 03:48:37,KXMLBGAME-25JUL02SFARI-ARI,San Francisco vs Arizona Winner? (Yes: Arizona),yes,25,100,taker,no
+2025-07-05 21:07:36,KXMLBGAME-25JUL05TBMIN-MIN,Tampa Bay at Minnesota Winner? (Yes: Minnesota),no,50,17,maker,yes
+2025-07-05 23:04:08,KXMLBGAME-25JUL05BALATL-ATL,Baltimore at Atlanta Winner? (Yes: Atlanta),no,46,32,maker,no
+2025-07-09 01:37:13,KXMLBGAME-25JUL08NYMBAL-NYM,New York M at Baltimore Winner? (Yes: New York M),no,48,150,maker,yes
+2025-07-10 01:42:22,KXMLBGAME-25JUL09TEXLAA-TEX,Texas at Los Angeles A Winner? (Yes: Texas),yes,55,75,maker,no
+2025-07-10 02:28:46,KXMLBGAME-25JUL09ATLATH-ATL,Atlanta at A's Winner? (Yes: Atlanta),no,15,174,maker,yes
+2025-07-11 03:03:01,KXMLBGAME-25JUL10ARISD-SD,Arizona at San Diego Winner? (Yes: San Diego),no,52,75,taker,yes
+2025-07-11 04:34:45,KXMLBGAME-25JUL10ARISD-ARI,Arizona at San Diego Winner? (Yes: Arizona),no,93,10,taker,no
+2025-07-19 01:15:32,KXMLBGAME-25JUL18LAAPHI-PHI,Los Angeles A at Philadelphia Winner? (Yes: Philadelphia),yes,18,63,taker,no
+2025-07-19 01:40:50,KXMLBGAME-25JUL18KCMIA-MIA,Kansas City at Miami Winner? (Yes: Miami),no,75,15,taker,yes
+2025-07-20 13:32:17,KXMLBGAME-25JUL20SFTOR-SF,San Francisco at Toronto Winner? (Yes: San Francisco),yes,51,15,taker,no
+2025-07-22 00:55:48,KXMLBGAME-25JUL21SDMIA-MIA,San Diego at Miami Winner? (Yes: Miami),yes,15,100,taker,no
+2025-07-22 23:28:24,KXMLBGAME-25JUL22CWSTB-CWS,Chicago WS at Tampa Bay Winner? (Yes: Chicago WS),yes,23,206,taker,no
+2025-07-23 22:06:17,KXMLBGAME-25JUL23HOUARI-ARI,Houston at Arizona Winner? (Yes: Arizona),yes,21,112,taker,no
+2025-07-24 02:26:13,KXMLBGAME-25JUL23BOSPHI-PHI,Boston at Philadelphia Winner? (Yes: Philadelphia),yes,17,212,taker,no
+2025-07-25 22:52:45,KXMLBGAME-25JUL25MIAMIL-MIA,Miami at Milwaukee Winner? (Yes: Miami),yes,99,10,maker,yes
+2025-07-26 01:22:05,KXMLBGAME-25JUL25PHINYY-NYY,Philadelphia at New York Y Winner? (Yes: New York Y),no,65,68,maker,no
+2025-07-27 21:26:42,KXMLBGAME-25MAY21ATLWSH-WSH,Atlanta vs Washington Winner? (Yes: Washington),yes,38,30,taker,no
+2025-07-28 00:49:02,KXMLBGAME-25JUL27NYMSF-NYM,New York M at San Francisco Winner? (Yes: New York M),no,61,37,maker,yes
+2025-07-30 12:19:53,KXMLBGAME-25JUL30TORBAL-BAL,Toronto at Baltimore Winner? (Yes: Baltimore),no,49,41,maker,no
+2025-08-01 19:33:12,KXMLBGAME-25AUG01BALCHC-CHC,Baltimore at Chicago C Winner? (Yes: Chicago C),yes,82,50,taker,yes
+2025-08-02 01:32:31,KXMLBGAME-25AUG01MINCLE-MIN,Minnesota at Cleveland Winner? (Yes: Minnesota),yes,36,171,taker,no
+2025-08-03 21:54:24,KXMLBGAME-25AUG03CWSLAA-LAA,Chicago WS at Los Angeles A Winner? (Yes: Los Angeles A),yes,23,206,taker,yes
+2025-08-03 23:14:49,KXMLBGAME-25AUG03DETPHI-DET,Detroit at Philadelphia Winner? (Yes: Detroit),yes,38,189,taker,no
+2025-08-04 22:42:10,KXMLBGAME-25AUG04HOUMIA-MIA,Houston at Miami Winner? (Yes: Miami),yes,57,15,taker,no
+2025-08-05 17:30:25,KXMLBGAME-25AUG05CWSSEA-SEA,Chicago WS at Seattle Winner? (Yes: Seattle),yes,69,106,taker,yes
+2025-08-05 18:45:40,KXMLBGAME-25AUG05ATHWSH-WSH,A's at Washington Winner? (Yes: Washington),no,45,22,maker,no
+2025-08-05 20:31:01,KXMLBGAME-25AUG05SFPIT-SF,San Francisco at Pittsburgh Winner? (Yes: San Francisco),yes,56,29,maker,yes
+2025-08-08 23:06:51,KXMLBGAME-25AUG08ATHBAL-ATH,A's at Baltimore Winner? (Yes: A's),yes,50,63,taker,no
+2025-08-09 01:37:40,KXMLBGAME-25AUG08BOSSD-SD,Boston at San Diego Winner? (Yes: San Diego),yes,61,11,taker,no
+2025-08-09 01:45:28,KXMLBGAME-25AUG08COLAZ-COL,Colorado at Arizona Winner? (Yes: Colorado),yes,39,49,taker,no
+2025-08-10 02:36:26,KXNFLGAME-25AUG09DENSF-SF,Denver vs San Francisco Winner? (Yes: San Francisco),yes,8,143,maker,no
+2025-08-12 02:21:45,KXMLBGAME-25AUG11LADLAA-LAA,Los Angeles D at Los Angeles A Winner? (Yes: Los Angeles A),yes,66,20,maker,yes
+2025-08-12 03:04:00,KXMLBGAME-25AUG11AZTEX-AZ,Arizona at Texas Winner? (Yes: Arizona),yes,26,200,taker,no
+2025-08-14 02:25:51,KXMLBGAME-25AUG13SEABAL-SEA,Seattle at Baltimore Winner? (Yes: Seattle),yes,27,70,taker,no
+2025-08-15 23:22:35,KXMLBGAME-25AUG15BALHOU-BAL,Baltimore at Houston Winner? (Yes: Baltimore),no,67,10,maker,yes
+2025-08-19 02:51:55,KXMLBGAME-25AUG18LADCOL-COL,Los Angeles D at Colorado Winner? (Yes: Colorado),yes,41,24,taker,yes
+2025-08-20 19:54:04,KXMLBGAME-25AUG20CLEAZ-AZ,Cleveland at Arizona Winner? (Yes: Arizona),no,58,10,maker,yes
+2025-08-21 14:32:41,KXMLBGAME-25AUG21MILCHC-CHC,Milwaukee at Chicago C Winner? (Yes: Chicago C),no,44,34,maker,no
+2025-08-22 23:55:25,KXNFLGAME-25SEP07BALBUF-BUF,Baltimore vs Buffalo Winner? (Yes: Buffalo),no,47,50,maker,yes
+2025-08-24 02:03:49,KXNCAAFGAME-25AUG23STANHAW-STAN,Stanford vs Hawai'i Winner? (Yes: Stanford),yes,28,100,taker,no
+2025-08-24 02:50:44,KXNCAAFGAME-25AUG23STANHAW-HAW,Stanford vs Hawai'i Winner? (Yes: Hawai'i),no,60,70,taker,yes
+2025-08-27 01:46:55,KXMLBGAME-25AUG26KCCWS-KC,Kansas City at Chicago WS Winner? (Yes: Kansas City),yes,7,145,taker,yes
+2025-08-28 00:32:54,KXMLBGAME-25AUG27BOSBAL-BOS,Boston at Baltimore Winner? (Yes: Boston),no,46,126,maker,yes
+2025-08-28 23:47:35,KXNCAAFGAME-25AUG28BSUUSF-BSU,Boise St. vs South Florida Winner? (Yes: Boise St.),yes,44,72,taker,no
+2025-08-29 00:28:16,KXNCAAFGAME-25AUG28ECUNCST-NCST,East Carolina vs North Carolina St. Winner? (Yes: North Carolina St.),yes,95,51,taker,yes
+2025-08-29 14:09:31,KXNCAAFGAME-25AUG30MSSTUSM-MSST,Mississippi St. vs Southern Miss Winner? (Yes: Mississippi St.),no,18,65,maker,yes
+2025-08-29 23:35:06,KXNCAAFGAME-25AUG29KENNWAKE-KENN,Kennesaw St. vs Wake Forest Winner? (Yes: Kennesaw St.),yes,10,61,maker,no
+2025-08-30 03:06:39,KXNCAAFGAME-25AUG29GTCOLO-GT,Georgia Tech vs Colorado Winner? (Yes: Georgia Tech),no,54,20,maker,yes
+2025-08-30 13:03:36,KXNCAAFGAME-25AUG30TEXOSU-TEX,Texas vs Ohio St. Winner? (Yes: Texas),yes,50,96,taker,no
+2025-08-30 15:57:13,KXNCAAFGAME-25AUG30TEXOSU-TEX,Texas vs Ohio St. Winner? (Yes: Texas),no,51,23,maker,no
+2025-08-30 18:05:18,KXNCAAFGAME-25AUG30TEXOSU-TEX,Texas vs Ohio St. Winner? (Yes: Texas),no,63,20,taker,no
+2025-08-30 22:31:08,KXNCAAFGAME-25AUG30ALAFSU-FSU,Alabama vs Florida St. Winner? (Yes: Florida St.),yes,80,50,taker,yes
+2025-08-31 00:59:24,KXNCAAFGAME-25AUG30CALORST-ORST,California vs Oregon St. Winner? (Yes: Oregon St.),no,49,100,maker,no
+2025-08-31 02:03:52,KXMLBGAME-25AUG30NYYCWS-CWS,New York Y at Chicago WS Winner? (Yes: Chicago WS),yes,79,54,taker,no
+2025-08-31 20:47:11,KXNCAAFGAME-25AUG31VTSCAR-SCAR,Virginia Tech vs South Carolina Winner? (Yes: South Carolina),no,25,78,maker,yes

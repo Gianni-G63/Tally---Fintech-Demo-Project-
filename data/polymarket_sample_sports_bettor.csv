@@ -1,0 +1,121 @@
+trade_time,ticker,market_title,side,price_cents,contracts,role,result
+2025-09-07 22:59:42,nfl-hou-la-2025-09-07-spread-home-3pt5,Spread: Rams (-3.5),Rams,99.0,83.33,taker,Rams
+2025-09-09 02:10:40,mlb-bos-oak-2025-09-08,Red Sox vs. Athletics,Athletics,38.0,120.01,taker,Red Sox
+2025-09-09 10:14:40,league-of-legends-invictus-gaming-vs-bilibili-gaming-614,League of Legends: Invictus Gaming vs. Bilibili Gaming,Bilibili Gaming,54.0,16.0,taker,Bilibili Gaming
+2025-09-13 20:49:58,cfb-uga-tenn-2025-09-13,Georgia vs. Tennessee,Tennessee,62.0,24.8,taker,Georgia
+2025-09-18 18:12:41,nfl-hou-jax-2025-09-21,Texans vs. Jaguars,Jaguars,54.0,124.0,taker,Jaguars
+2025-09-21 17:03:10,epl-ars-mac-2025-09-21-ars,Will Arsenal win on 2025-09-21?,No,89.0,10.0,taker,No
+2025-09-29 20:33:18,epl-eve-wes-2025-09-29-wes,Will West Ham win on 2025-09-29?,No,85.0,10.0,taker,No
+2025-09-30 15:33:58,ucl-gal-liv-2025-09-30-liv,Will Liverpool win on 2025-09-30?,No,38.0,32.26,maker,No
+2025-10-01 16:54:03,ucl-ars-oly-2025-10-01-ars,Will Arsenal win on 2025-10-01?,No,16.0,100.0,maker,Yes
+2025-10-03 02:46:18,nfl-sf-la-2025-10-02,49ers vs. Rams,Rams,77.0,23.7,taker,49ers
+2025-10-11 09:15:48,cfb-umass-kentst-2025-10-11,UMass vs. Kent State Golden Flashes,Kent State Golden Flashes,55.0,36.49,taker,Kent State Golden Flashes
+2025-10-12 03:11:17,nfl-ten-lv-2025-10-12,Titans vs. Raiders,Raiders,67.0,147.05,taker,Raiders
+2025-10-12 14:19:21,will-the-washington-commanders-win-super-bowl-2026,Will the Washington Commanders win Super Bowl 2026?,No,96.9,20.37,taker,No
+2025-10-17 11:41:52,nba-den-okc-2025-10-17,Nuggets vs. Thunder,Thunder,62.0,190.66,taker,Thunder
+2025-10-20 03:17:05,nfl-tb-det-2025-10-20,Buccaneers vs. Lions,Lions,70.0,20.87,maker,Lions
+2025-10-21 11:50:07,ucl-lev-psg-2025-10-21-psg,Will Paris Saint-Germain FC win on 2025-10-21?,Yes,58.0,100.0,maker,Yes
+2025-10-22 23:49:13,nba-cle-nyk-2025-10-22,Cavaliers vs. Knicks,Cavaliers,30.0,24.42,maker,Knicks
+2025-10-23 00:07:43,nba-bkn-cha-2025-10-22,Nets vs. Hornets,Nets,31.0,75.0,maker,Hornets
+2025-10-29 00:32:09,nba-lac-gsw-2025-10-29-1h-total-111pt5,Clippers vs. Warriors: 1H O/U 111.5,Under,54.0,114.65,taker,Under
+2025-10-29 17:43:07,nba-mia-sas-2025-10-31,Heat vs. Spurs,Spurs,69.0,17.0,taker,Spurs
+2025-10-30 07:28:55,lol-g2-tes-2025-10-30-game1,LoL: G2 Esports vs Top Esports - Game 1 Winner,G2 Esports,15.0,1000.0,maker,Top Esports
+2025-11-02 10:58:25,nfl-car-gb-2025-11-02-spread-home-13pt5,Spread: Packers (-13.5),Panthers,53.0,150.0,taker,Panthers
+2025-11-02 15:50:39,epl-wes-new-2025-11-02-draw,Will West Ham vs. Newcastle end in a draw?,No,86.0,7.69,taker,No
+2025-11-02 18:33:05,nfl-ind-pit-2025-11-02,Colts vs. Steelers,Steelers,19.0,61.73,maker,Steelers
+2025-11-02 23:10:35,nfl-kc-buf-2025-11-02,Chiefs vs. Bills,Chiefs,28.0,294.0,taker,Bills
+2025-11-03 10:42:31,nba-lal-por-2025-11-04,Lakers vs. Trail Blazers,Lakers,42.0,44.0,taker,Lakers
+2025-11-04 04:44:27,nba-orl-atl-2025-11-05,Magic vs. Hawks,Magic,62.0,100.0,taker,Hawks
+2025-11-04 04:55:15,nhl-chi-sea-2025-11-03,Blackhawks vs. Kraken,Blackhawks,8.0,1489.2,taker,Kraken
+2025-11-04 05:53:23,ucl-nap-fra-2025-11-04-nap,Will SSC Napoli win on 2025-11-04?,Yes,60.0,108.17,taker,No
+2025-11-04 22:10:21,nhl-bos-nyi-2025-11-04-total-5pt5,Bruins vs. Islanders: O/U 5.5,Over,59.0,120.19,maker,Over
+2025-11-05 03:37:27,nba-okc-lac-2025-11-05,Thunder vs. Clippers,Clippers,26.0,49.0,maker,Thunder
+2025-11-05 19:47:37,ucl-int-kai-2025-11-05-int,Will FC Internazionale Milano win on 2025-11-05?,No,4.0,1472.0,maker,Yes
+2025-11-07 12:32:11,will-the-detroit-lions-win-super-bowl-2026,Will the Detroit Lions win Super Bowl 2026?,No,90.6,9.52,taker,No
+2025-11-11 11:40:57,nba-gsw-sas-2025-11-12,Warriors vs. Spurs,Warriors,35.0,390.0,taker,Warriors
+2025-11-13 01:53:00,nhl-nyr-tb-2025-11-12,Rangers vs. Lightning,Rangers,91.0,92.39,taker,Rangers
+2025-11-14 09:04:18,cs2-pssnua-pain-2025-11-14-game2,Counter-Strike: Passion UA vs paiN - Map 2 Winner,paiN,51.0,17.0,taker,paiN
+2025-11-14 09:05:34,cs2-pssnua-pain-2025-11-14-game2,Counter-Strike: Passion UA vs paiN - Map 2 Winner,paiN,44.0,50.0,taker,paiN
+2025-11-16 15:17:49,epl-bur-che-2025-11-22-bur,Will Burnley FC win on 2025-11-22?,No,85.0,11.0,taker,No
+2025-11-17 14:33:39,nba-gsw-orl-2025-11-18,Warriors vs. Magic,Magic,34.0,89.0,taker,Magic
+2025-11-18 04:27:13,nba-det-atl-2025-11-18,Pistons vs. Hawks,Hawks,44.0,40.0,maker,Pistons
+2025-11-20 16:12:31,dota2-og-bb4-2025-11-20,Dota 2: OG vs BetBoom Team (BO3),BetBoom Team,66.0,10.0,taker,OG
+2025-11-23 11:54:33,dota2-liquid-mouz-2025-11-23,Dota 2: Team Liquid vs MOUZ (BO3),Team Liquid,29.0,20.0,maker,MOUZ
+2025-11-24 11:43:27,nhl-buf-pit-2025-11-26,Sabres vs. Penguins,Sabres,44.0,21.07,taker,Penguins
+2025-11-25 17:04:13,epl-bur-cry-2025-12-03-bur,Will Burnley FC win on 2025-12-03?,No,80.0,81.0,taker,No
+2025-11-25 18:37:13,epl-lee-che-2025-12-03-lee,Will Leeds United win on 2025-12-03?,No,77.0,11.0,taker,Yes
+2025-11-26 15:23:37,ucl-oly1-rma1-2025-11-26-rma1,Will Real Madrid CF win on 2025-11-26?,No,39.0,32.0,taker,Yes
+2025-11-27 17:31:39,dota2-heroic-xctn-2025-11-27,Dota 2: Heroic vs Execration (BO1),Heroic,99.0,45.46,taker,Heroic
+2025-11-29 02:54:47,nba-chi-cha-2025-11-28,Bulls vs. Hornets,Bulls,1.0,5000.0,taker,Hornets
+2025-11-30 23:59:52,nba-atl-phi-2025-11-30,Hawks vs. 76ers,Hawks,40.0,31.31,taker,Hawks
+2025-12-03 15:12:25,epl-lee-che-2025-12-03-che,Will Chelsea win on 2025-12-03?,No,49.0,25.0,taker,No
+2025-12-04 13:16:43,nhl-pit-tb-2025-12-04,Penguins vs. Lightning,Penguins,36.0,30.44,taker,Penguins
+2025-12-04 14:45:01,nhl-sea-edm-2025-12-04,Kraken vs. Oilers,Kraken,33.0,200.0,taker,Oilers
+2025-12-04 16:57:23,nfl-dal-det-2025-12-04,Cowboys vs. Lions,Cowboys,39.0,159.98,maker,Lions
+2025-12-06 13:06:11,f1-abu-dhabi-grand-prix-driver-pole-position-norris-2025-12-06,Will Lando Norris get pole position at the 2025 F1 Abu Dhabi Grand Prix?,Yes,48.0,25.0,maker,No
+2025-12-06 13:08:51,epl-ast-ars-2025-12-06-ars,Will Arsenal win on 2025-12-06?,Yes,23.0,86.96,taker,No
+2025-12-06 16:19:57,cs2-b8-pain-2025-12-06-total-games-2pt5,Games Total: O/U 2.5,Over,42.0,15.0,taker,Under
+2025-12-07 01:19:35,ufc-far-naz-2025-12-06,"UFC 323: Ziam vs. Sadykhov (Lightweight, Prelims)",Sadykhov,15.0,100.0,maker,Ziam
+2025-12-07 13:16:43,nba-gsw-chi-2025-12-07,Warriors vs. Bulls,Warriors,50.0,34.32,taker,Warriors
+2025-12-07 20:10:21,will-the-detroit-lions-win-super-bowl-2026,Will the Detroit Lions win Super Bowl 2026?,No,95.8,59.55,maker,No
+2025-12-07 23:26:13,nfl-chi-gb-2025-12-07,Bears vs. Packers,Bears,14.0,242.24,taker,Packers
+2025-12-10 00:00:58,nba-nyk-tor-2025-12-09,Knicks vs. Raptors,Knicks,68.0,11.58,taker,Knicks
+2025-12-10 11:21:15,nba-sas-lal-2025-12-10,Spurs vs. Lakers,Spurs,33.0,50.0,taker,Spurs
+2025-12-11 05:55:51,nhl-dal-min-2025-12-12,Stars vs. Wild,Stars,57.0,100.0,taker,Wild
+2025-12-11 08:21:39,lol-hle1-t1-2025-12-11,LoL: Hanwha Life Esports vs T1 (BO3),T1,50.0,73.0,taker,Hanwha Life Esports
+2025-12-12 16:01:04,cs2-mouz-faze-2025-12-12-game1,Counter-Strike: MOUZ vs FaZe - Map 1 Winner,MOUZ,64.0,38.0,taker,FaZe
+2025-12-14 16:24:11,nba-mil-bkn-2025-12-14,Bucks vs. Nets,Nets,47.0,300.0,maker,Nets
+2025-12-17 11:06:20,euroleague-kaunas-efes-2025-12-17,Zalgiris Kaunas vs. Anadolu Efes,Anadolu Efes,31.0,21.0,taker,Anadolu Efes
+2025-12-17 14:32:03,nhl-lak-fla-2025-12-17,Kings vs. Panthers,Panthers,58.0,16.23,taker,Panthers
+2025-12-18 18:01:31,nba-gsw-phx-2025-12-18,Warriors vs. Suns,Suns,47.0,42.55,taker,Suns
+2025-12-20 04:20:42,nba-okc-min-2025-12-19,Thunder vs. Timberwolves,Thunder,47.0,68.49,maker,Timberwolves
+2025-12-20 14:36:06,cs2-fnc-ill-2025-12-20,Counter-Strike: fnatic vs illwill (BO3),illwill,14.0,67.14,taker,fnatic
+2025-12-20 23:02:45,cbb-loych-sanclr-2025-12-20,Loyola Chicago Ramblers vs. Santa Clara Broncos,Loyola Chicago Ramblers,14.0,70.0,maker,Loyola Chicago Ramblers
+2025-12-21 09:39:57,nba-sas-was-2025-12-21,Spurs vs. Wizards,Wizards,10.0,59.0,maker,Spurs
+2025-12-21 09:45:01,lol-lng-jdg-2025-12-21-game1,LoL: LNG Esports vs JD Gaming - Game 1 Winner,LNG Esports,36.0,33.33,taker,LNG Esports
+2025-12-21 22:22:48,nhl-col-min-2025-12-21,Avalanche vs. Wild,Avalanche,61.0,13.99,maker,Avalanche
+2025-12-22 01:13:04,nfl-ne-bal-2025-12-21,Patriots vs. Ravens,Patriots,35.0,24.97,taker,Patriots
+2025-12-22 19:07:57,nhl-sea-ana-2025-12-22,Kraken vs. Ducks,Ducks,61.0,100.0,taker,Kraken
+2025-12-23 11:39:49,nba-nyk-min-2025-12-23-total-227pt5,Knicks vs. Timberwolves: O/U 227.5,Over,51.0,62.46,taker,Under
+2025-12-26 14:42:49,nhl-ott-tor-2025-12-27,Senators vs. Maple Leafs,Maple Leafs,48.0,141.0,maker,Maple Leafs
+2025-12-27 18:52:19,epl-che-ast-2025-12-27-che,Will Chelsea FC win on 2025-12-27?,Yes,42.0,19.77,taker,No
+2025-12-28 15:11:37,nfl-phi-buf-2025-12-28,Eagles vs. Bills,Eagles,43.0,34.26,maker,Eagles
+2025-12-30 01:25:39,nba-min-chi-2025-12-29,Timberwolves vs. Bulls,Timberwolves,63.0,42.53,taker,Timberwolves
+2025-12-31 06:08:05,nba-por-okc-2025-12-31-total-233pt5,Trail Blazers vs. Thunder: O/U 233.5,Under,52.0,23.63,taker,Under
+2025-12-31 20:38:11,nhl-min-sj-2025-12-31,Wild vs. Sharks,Sharks,38.0,16.37,taker,Sharks
+2026-01-01 00:32:29,nba-nop-chi-2025-12-31,Pelicans vs. Bulls,Pelicans,36.0,100.0,maker,Bulls
+2026-01-01 15:58:33,epl-sun-mac-2026-01-01-spread-away-1pt5,Spread: Manchester City FC (-1.5),Manchester City FC,44.0,100.0,taker,Sunderland AFC
+2026-01-02 00:52:21,cfb-miss-ga-2026-01-01-spread-home-6pt5,Spread: Georgia (-6.5),Georgia,48.0,197.0,taker,Ole Miss
+2026-01-03 19:42:19,cbb-soumis-loulaf-2026-01-03,Southern Miss Golden Eagles vs. Louisiana-Lafayette Ragin' Cajuns,Louisiana-Lafayette Ragin' Cajuns,53.0,118.44,maker,Southern Miss Golden Eagles
+2026-01-03 20:01:13,fl1-lor-met-2026-01-04-total-3pt5,FC Lorient vs. FC Metz: O/U 3.5,Under,70.0,8.63,maker,Under
+2026-01-03 20:57:09,nfl-sea-sf-2026-01-04-spread-away-1pt5,Spread: Seahawks (-1.5),49ers,47.0,50.53,taker,Seahawks
+2026-01-03 21:00:07,nhl-buf-cbj-2026-01-03,Sabres vs. Blue Jackets,Sabres,18.0,77.39,taker,Blue Jackets
+2026-01-03 23:34:07,nba-phi-nyk-2026-01-03-spread-home-2pt5,Spread: Knicks (-2.5),Knicks,52.0,200.0,taker,76ers
+2026-01-04 03:27:35,nfl-sea-sf-2026-01-04,Seahawks vs. 49ers,Seahawks,95.0,21.05,taker,Seahawks
+2026-01-04 08:02:55,epl-eve-bre-2026-01-04-eve,Will Everton FC win on 2026-01-04?,No,61.0,12.82,maker,No
+2026-01-06 03:10:33,nba-den-phi-2026-01-05,Nuggets vs. 76ers,Nuggets,23.0,65.41,maker,Nuggets
+2026-01-07 21:00:57,epl-mac-bri-2026-01-07-bri,Will Brighton & Hove Albion FC win on 2026-01-07?,Yes,14.8,139.99,taker,No
+2026-01-07 22:23:55,lal-bet-vil-2026-01-17-draw,Will Real Betis Balompié vs. Villarreal CF end in a draw?,No,75.0,18.21,taker,No
+2026-01-08 00:51:25,nba-chi-det-2026-01-07,Bulls vs. Pistons,Pistons,73.0,25.0,taker,Pistons
+2026-01-10 23:05:08,nba-mia-ind-2026-01-10,Heat vs. Pacers,Pacers,31.0,36.0,maker,Pacers
+2026-01-11 05:48:10,nhl-lak-edm-2026-01-10,Kings vs. Oilers,Oilers,53.0,17.55,maker,Kings
+2026-01-11 08:55:16,atp-musetti-bublik-2026-01-11,Hong Kong Tennis Open: Lorenzo Musetti vs Alexander Bublik,Musetti,21.0,24.05,taker,Bublik
+2026-01-13 16:56:23,cs2-ast10-fnc-2026-01-13-game1,Counter-Strike: Astralis vs fnatic - Map 1 Winner,fnatic,49.0,149.96,taker,fnatic
+2026-01-13 17:13:33,nba-atl-lal-2026-01-13-spread-away-2pt5,Spread: Hawks (-2.5),Hawks,54.0,18.52,taker,Lakers
+2026-01-14 10:54:02,spl-qad-fay-2026-01-14-total-2pt5,Al Qadisiyah Saudi Club vs. Al Fayha Saudi Club: O/U 2.5,Over,55.0,10.56,taker,Over
+2026-01-14 22:18:06,will-jannik-sinner-win-the-2026-australian-open,Will Jannik Sinner win the 2026 Australian Open?,No,50.0,10.0,taker,No
+2026-01-15 03:29:58,nba-den-dal-2026-01-14,Nuggets vs. Mavericks,Nuggets,82.0,7.88,taker,Nuggets
+2026-01-15 04:53:32,will-the-san-francisco-49ers-win-super-bowl-2026,Will the San Francisco 49ers win Super Bowl 2026?,Yes,4.6,826.49,taker,No
+2026-01-15 17:25:46,nba-phx-det-2026-01-15,Suns vs. Pistons,Suns,36.0,23.61,taker,Pistons
+2026-01-15 23:22:54,nba-atl-por-2026-01-15-total-232pt5,Hawks vs. Trail Blazers: O/U 232.5,Under,57.0,33.0,taker,Under
+2026-01-18 00:56:14,nfl-buf-den-2026-01-17,Bills vs. Broncos,Bills,71.0,54.0,maker,Broncos
+2026-01-18 12:38:18,will-the-los-angeles-rams-win-super-bowl-2026,Will the Los Angeles Rams win Super Bowl 2026?,Yes,20.9,30.0,maker,No
+2026-01-18 21:52:04,nba-bkn-chi-2026-01-18-total-221pt5,Nets vs. Bulls: O/U 221.5,Over,53.0,50.0,taker,Over
+2026-01-18 21:52:26,nhl-ott-det-2026-01-18,Senators vs. Red Wings,Senators,47.0,28.51,maker,Red Wings
+2026-01-19 01:53:12,nba-tor-lal-2026-01-18-total-222pt5,Raptors vs. Lakers: O/U 222.5,Over,55.0,11.38,maker,Under
+2026-01-19 16:16:32,lol-navi-fnc-2026-01-19,LoL: Natus Vincere vs Fnatic (BO1),Fnatic,43.0,237.65,taker,Fnatic
+2026-01-20 22:18:30,nhl-nyr-lak-2026-01-20,Rangers vs. Kings,Kings,62.0,20.0,taker,Kings
+2026-01-22 07:38:20,cs2-red9-bsta-2026-01-22,Counter-Strike: RED Canids vs BESTIA Academy (BO3) - Circuit X Betboom Redemption Curitiba Group D,BESTIA Academy,14.0,40.0,taker,BESTIA Academy
+2026-01-24 11:12:58,bl2-ksc-ber-2026-01-24-total-3pt5,Karlsruher SC vs. Hertha BSC: O/U 3.5,Under,61.0,68.44,maker,Over
+2026-01-24 15:58:40,cbb-wake-duke-2026-01-24-spread-home-17pt5,Spread: Duke Blue Devils (-17.5),Wake Forest Demon Deacons,48.0,83.5,maker,Duke Blue Devils
+2026-01-24 22:15:22,sea-gen-bol-2026-01-25-total-1pt5,Genoa CFC vs. Bologna FC 1909: O/U 1.5,Over,67.0,9.25,taker,Over
